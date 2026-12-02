@@ -3,9 +3,9 @@
   "claim_id": "claim-011",
   "verdict": "FALSE",
   "confidence": 95,
-  "last_checked_at": "2026-11-15T13:29:05Z",
+  "last_checked_at": "2026-12-02T01:04:49Z",
   "last_changed_at": "2026-07-10T09:35:32Z",
-  "run_id": "run-2026-11-15T131954Z",
+  "run_id": "run-2026-12-02T005910Z",
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Monosodium_glutamate",
@@ -13,15 +13,7 @@
       "domain": "en.wikipedia.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "\"There is no convincing evidence that MSG is a significant factor in causing systemic reactions"
-    },
-    {
-      "url": "https://edition.cnn.com/2020/01/18/asia/chinese-restaurant-syndrome-msg-intl-hnk-scli/index.html",
-      "title": "MSG in Chinese restaurants isn’t unhealthy – you’re just racist...",
-      "domain": "edition.cnn.com",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "“Chinese Restaurant Syndrome isn’t just scientifically false — it’s xenophobic.”A 1969 scientific paper identified MSG"
+      "excerpt": "The U.S. Food and Drug Administration has given MSG its generally recognized as safe (GRAS)"
     },
     {
       "url": "https://www.verdik.co/claims/msg-causes-chinese-restaurant-syndrome-headaches-most-adults-typical-food-doses",
@@ -30,6 +22,14 @@
       "relevance": "medium",
       "supports_claim": true,
       "excerpt": "Review of alleged health hazards and preclinical studies; does not specifically address headaches or Chinese"
+    },
+    {
+      "url": "https://edition.cnn.com/2020/01/18/asia/chinese-restaurant-syndrome-msg-intl-hnk-scli/index.html",
+      "title": "MSG in Chinese restaurants isn’t unhealthy – you’re just racist...",
+      "domain": "edition.cnn.com",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "“Chinese Restaurant Syndrome isn’t just scientifically false — it’s xenophobic.”A 1969 scientific paper identified MSG"
     },
     {
       "url": "https://www.bbc.com/news/world-us-canada-51139005",
@@ -45,18 +45,18 @@
       "domain": "sciencenews.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "March 8, 1969 cover Chinese Restaurant syndrome varies —.In the Feb. 21 Science, [researchers] report"
+      "excerpt": "March 8, 1969 cover Chinese Restaurant syndrome varies —.21 Science, [researchers] report “evidence that it"
     },
     {
-      "url": "https://zoe.com/learn/msg",
-      "title": "MSG: All You Need To Know",
-      "domain": "zoe.com",
+      "url": "https://www.sciencehistory.org/stories/magazine/the-rotten-science-behind-the-msg-scare/",
+      "title": "The Rotten Science Behind the MSG Scare | Science History Institute",
+      "domain": "sciencehistory.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The term “Chinese restaurant syndrome” has racist connotations and, after some pressure from Ajinomoto via"
+      "excerpt": "As a result, the panic over Chinese Restaurant Syndrome kept building and building. Ralph Nader"
     }
   ],
-  "reasoning": "The claim that MSG causes headaches, numbness, and other symptoms associated with so-called \"Chinese restaurant syndrome\" has been thoroughly debunked by scientific research. The term originated in 1968 following an anecdotal letter sent to the New England Journal of Medicine. Since then, numerous rigorous, double-blind, placebo-controlled clinical trials have consistently failed to establish a causal link between dietary MSG consumption and these symptoms. Food safety and health authorities worldwide, including the U.S. Food and Drug Administration (FDA) and the World Health Organization (WHO), classify MSG as \"generally recognized as safe\" (GRAS). Chemically, the glutamate in MSG is identical to the glutamate naturally found in foods such as tomatoes, cheese, and mushrooms.",
+  "reasoning": "The claim that monosodium glutamate (MSG) causes headaches, numbness, and other symptoms associated with \"Chinese restaurant syndrome\" is a scientifically debunked misconception. Health authorities worldwide, including the U.S. Food and Drug Administration (FDA) and the World Health Organization (WHO), classify MSG as \"generally recognized as safe\" (GRAS). Decades of rigorous, double-blind, placebo-controlled studies have consistently failed to establish a causal relationship between dietary MSG consumption and these reported symptoms. The term originated from an anecdotal letter to the New England Journal of Medicine in 1968 rather than peer-reviewed clinical research.",
   "verdict_history": [
     {
       "verdict": "MISLEADING",
@@ -195,6 +195,12 @@
       "confidence": 95,
       "checked_at": "2026-11-08T12:54:25Z",
       "run_id": "run-2026-11-08T123844Z"
+    },
+    {
+      "verdict": "FALSE",
+      "confidence": 95,
+      "checked_at": "2026-11-15T13:29:05Z",
+      "run_id": "run-2026-11-15T131954Z"
     }
   ],
   "agent_flags": {
