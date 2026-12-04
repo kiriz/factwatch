@@ -3,18 +3,10 @@
   "claim_id": "claim-013",
   "verdict": "DISPUTED",
   "confidence": 85,
-  "last_checked_at": "2026-11-15T13:29:41Z",
+  "last_checked_at": "2026-12-04T14:20:39Z",
   "last_changed_at": "2026-11-08T12:56:44Z",
-  "run_id": "run-2026-11-15T131954Z",
+  "run_id": "run-2026-12-04T141322Z",
   "sources": [
-    {
-      "url": "https://www.leidenpsychologyblog.nl/articles/is-social-media-making-our-kids-depressed",
-      "title": "Is Social Media making our kids depressed? - Leiden Psychology Blog",
-      "domain": "leidenpsychologyblog.nl",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "Social Media The use of smartphones and social media apps in teenagers has skyrocketed since"
-    },
     {
       "url": "https://collegeessay.org/blog/inside-collegeessay/model-papers-vs-plagiarism",
       "title": "Model Papers vs. Plagiarism: What Students Must Know",
@@ -48,14 +40,6 @@
       "excerpt": "How does social media affect teens?Social media affects social skills by replacing some of kids’"
     },
     {
-      "url": "https://www.brightpathbh.com/teen-depression/",
-      "title": "Teen Depression: Causes, Symptoms and Treatment",
-      "domain": "brightpathbh.com",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "How Does Social Media Cause Depression in Teens?On social media, teenagers encounter negative comments, criticism,"
-    },
-    {
       "url": "https://eng110michael.commons.gc.cuny.edu/social-media-and-mental-illness/",
       "title": "Social Media And Mental Illness | ENG 110: Mapping New York City",
       "domain": "eng110michael.commons.gc.cuny.edu",
@@ -64,15 +48,23 @@
       "excerpt": "Young teenagers tend to feed their brain with unnecessary information from the media and that"
     },
     {
-      "url": "https://pulsetms.com/resources/social-media-depression/",
-      "title": "Social Media Depression - Pulse TMS",
-      "domain": "pulsetms.com",
+      "url": "https://famisafe.wondershare.com/blog/social-media-link-to-depression.html",
+      "title": "Negative effects of social media for kids",
+      "domain": "famisafe.wondershare.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Social Media Depression. Depression is a severe and common mental health disorder, affecting over 300"
+      "excerpt": "Does social media cause depression? A recent study concluded that there could be a link"
+    },
+    {
+      "url": "https://www.theguardian.com/media/2026/mar/22/study-children-social-media-anxiety-depression",
+      "title": "Study links children’s social media use with anxiety and depression...",
+      "domain": "theguardian.com",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "Children who are on social media for more than three hours a day are more"
     }
   ],
-  "reasoning": "The claim that social media use directly causes depression and anxiety in teenagers is a subject of significant ongoing scientific debate. While some prominent researchers (such as Jonathan Haidt and Jean Twenge) argue that increasing social media use is a primary driver of the rising rates of adolescent mental health issues, major systematic reviews, meta-analyses, and skeptical researchers (such as Amy Orben and Andrew Przybylski) emphasize that the majority of evidence is correlational, not causal. Large-scale analyses consistently find that the overall statistical effect sizes are very small, and the relationship is complex—confounded by preexisting vulnerabilities, socioeconomic factors, whether usage is passive or active, and reverse causality (depressed or anxious teens turning to social media). Reports from bodies like the National Academies of Sciences, Engineering, and Medicine and the U.S. Surgeon General conclude that while potential harms exist for certain vulnerable youth, evidence is insufficient to claim a blanket causal link.",
+  "reasoning": "The claim that social media use directly causes depression and anxiety in teenagers is an ongoing scientific debate characterized by correlation rather than established direct causation. Prominent researchers such as Jonathan Haidt and Jean Twenge argue that the timing of social media adoption and certain experimental/longitudinal studies suggest a causal relationship, particularly via sleep deprivation, upward social comparison, and cyberbullying. However, extensive systematic reviews and researchers like Amy Orben and Andrew Przybylski have demonstrated that observed associations are generally very small (explaining less than 1% of variance in well-being), often bi-directional (e.g., adolescents with pre-existing distress may turn to social media more frequently), and heavily dependent on specific usage patterns (passive scrolling versus active communication) rather than mere screen time. Because scientific literature remains divided on whether a definitive causal link exists, stating causation as a proven blanket fact is disputed.",
   "verdict_history": [
     {
       "verdict": "DISPUTED",
@@ -211,6 +203,12 @@
       "confidence": 90,
       "checked_at": "2026-11-08T12:56:44Z",
       "run_id": "run-2026-11-08T123844Z"
+    },
+    {
+      "verdict": "DISPUTED",
+      "confidence": 85,
+      "checked_at": "2026-11-15T13:29:41Z",
+      "run_id": "run-2026-11-15T131954Z"
     }
   ],
   "agent_flags": {

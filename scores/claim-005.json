@@ -3,25 +3,41 @@
   "claim_id": "claim-005",
   "verdict": "TRUE",
   "confidence": 95,
-  "last_checked_at": "2026-11-19T15:20:01Z",
+  "last_checked_at": "2026-12-04T14:29:12Z",
   "last_changed_at": "2026-11-19T15:20:01Z",
-  "run_id": "run-2026-11-19T150608Z",
+  "run_id": "run-2026-12-04T141322Z",
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/United_States_Congress",
-      "title": "United States Congress - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/United_States",
+      "title": "United States - Wikipedia",
       "domain": "en.wikipedia.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The United States Congress is the legislative branch of the federal government of the United"
+      "excerpt": "The United States of America (USA), also known as the United States (U.S.) or America,"
     },
     {
-      "url": "https://www.foxnews.com/opinion/sen-mike-enzi-my-plan-to-put-congress-on-a-diet-and-fix-our-broken-budget-process",
-      "title": "Sen. Mike Enzi: My plan to put Congress on a 'diet' and fix... | Fox N...",
-      "domain": "foxnews.com",
+      "url": "https://www.tiktok.com/discover/what-is-the-meaning-o-termminating-a-budget-on-congres",
+      "title": "What Is The Meaning O Termminating A Budget on Congres | TikTok",
+      "domain": "tiktok.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The congressional budget is easily ignored in the Senate because it takes the same number"
+      "excerpt": "The 27-Year Excuse — Why Congress Hasn’t Passed a Budget on Time Since 1997. They"
+    },
+    {
+      "url": "https://www.usa.gov/federal-budget-process",
+      "title": "The federal budget process | USAGov",
+      "domain": "usa.gov",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "Learn about the federal government’s budget process, from the president’s budget plan to Congress’s work"
+    },
+    {
+      "url": "https://www.cbo.gov/",
+      "title": "Congressional Budget Office",
+      "domain": "cbo.gov",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "United States Capitol Building in Washington, DC.The Congressional Budget Office's Request for Appropriations for Fiscal"
     },
     {
       "url": "https://www.britannica.com/topic/Congress-of-the-United-States",
@@ -32,31 +48,15 @@
       "excerpt": "Of common interest to both houses of Congress are also such matters as government printing,"
     },
     {
-      "url": "https://www.thedailybeast.com/mattis-no-enemy-has-done-more-harm-than-congress/",
+      "url": "https://www.thedailybeast.com/mattis-no-enemy-has-done-more-harm-than-congress/?via=newsletter&source=Weekend",
       "title": "Mattis: ‘No Enemy’ Has Done More Harm Than Congress",
       "domain": "thedailybeast.com",
       "relevance": "medium",
       "supports_claim": true,
       "excerpt": "Congress. Mattis blasted the legislative branch for failing to pass budgets on time and refusing"
-    },
-    {
-      "url": "https://www.theguardian.com/commentisfree/2013/apr/05/do-nothing-congress-america-jobs-crisis",
-      "title": "When will this do-nothing Congress wake up to... | The Guardian",
-      "domain": "theguardian.com",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "While the unemployment rate is dropping, and the number of jobs goes up and down,"
-    },
-    {
-      "url": "https://nlihc.org/resource/congress-passes-and-president-trump-signs-law-year-long-stopgap-funding-bill-underfunding",
-      "title": "Congress Passes and President Trump Signs into Law Year-Long...",
-      "domain": "nlihc.org",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "Congress passed and President Donald Trump signed into law a year-long stopgap funding bill, known"
     }
   ],
-  "reasoning": "According to historical records from the Congressional Research Service (CRS) and analyses by organizations such as the Pew Research Center, the last time Congress enacted all regular appropriations bills prior to the start of the fiscal year was for Fiscal Year 1997 (which began on October 1, 1996). Under the Congressional Budget Act of 1974, Congress is intended to pass all 12 regular appropriations bills by the October 1 deadline. Since FY 1997, Congress has consistently relied on continuing resolutions (stopgap spending measures) or omnibus packages passed well after the start of the fiscal year to fully fund the federal government.",
+  "reasoning": "According to Congressional Research Service (CRS) records and analysis by the Pew Research Center, Congress has not enacted all regular appropriations bills before the start of the fiscal year (October 1) since Fiscal Year 1997 (enacted in late 1996). Since the modern budget process took effect under the Congressional Budget Act of 1974, Congress has passed all of its regular appropriations bills on time in only four fiscal years: 1977, 1989, 1995, and 1997. Every fiscal year since then has relied on continuing resolutions (stopgap funding) or late-enacted omnibus packages past the October 1 deadline.",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -201,6 +201,12 @@
       "confidence": 0,
       "checked_at": "2026-11-12T14:52:47Z",
       "run_id": "run-2026-11-12T143058Z"
+    },
+    {
+      "verdict": "TRUE",
+      "confidence": 95,
+      "checked_at": "2026-11-19T15:20:01Z",
+      "run_id": "run-2026-11-19T150608Z"
     }
   ],
   "agent_flags": {

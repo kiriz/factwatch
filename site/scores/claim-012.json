@@ -3,18 +3,10 @@
   "claim_id": "claim-012",
   "verdict": "FALSE",
   "confidence": 100,
-  "last_checked_at": "2026-11-19T15:26:41Z",
+  "last_checked_at": "2026-12-04T14:33:41Z",
   "last_changed_at": "2026-06-09T23:47:23Z",
-  "run_id": "run-2026-11-19T150608Z",
+  "run_id": "run-2026-12-04T141322Z",
   "sources": [
-    {
-      "url": "https://learningenglish.voanews.com/a/lightning-never-strikes-the-same-place-twice-or-does-it-/5495172.html",
-      "title": "'Lightning Never Strikes the Same Place Twice'... Or Does It?",
-      "domain": "learningenglish.voanews.com",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "Anything that comes to represent something that people criticize can be called a lightning rod."
-    },
     {
       "url": "https://writingexplained.org/idiom-dictionary/lightning-never-strikes-the-same-place-twice",
       "title": "What Does Lightning Never Strikes The Same Place Twice Mean?",
@@ -24,20 +16,20 @@
       "excerpt": "lightning never strikes twice in the same place This idiom likely originated in the book"
     },
     {
-      "url": "https://idioms.thefreedictionary.com/lightning+never+strikes+twice+in+the+same+place",
-      "title": "Lightning never strikes twice in the same place - Idioms by The...",
+      "url": "https://idioms.thefreedictionary.com/lightning+never+strikes+(the+same+place)+twice",
+      "title": "Lightning never strikes (the same place) twice - Idioms by The Free...",
       "domain": "idioms.thefreedictionary.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Something that's very extraordinary and unlikely to happen will never happen to the same person"
+      "excerpt": "The same highly unlikely thing never happens to the same person twice. Jill: I'm scared"
     },
     {
-      "url": "https://www.britannica.com/story/can-lightning-strike-the-same-place-twice",
-      "title": "Can Lightning Strike the Same Place Twice? | Britannica",
-      "domain": "britannica.com",
+      "url": "https://learningenglish.voanews.com/a/lightning-never-strikes-the-same-place-twice-or-does-it-/5495172.html",
+      "title": "'Lightning Never Strikes the Same Place Twice'... Or Does It?",
+      "domain": "learningenglish.voanews.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "“Lightning never strikes the same place twice” is a common phrase you’ve probably heard before,"
+      "excerpt": "Anything that comes to represent something that people criticize can be called a lightning rod."
     },
     {
       "url": "https://dictionary.langeek.co/en/word/215698?entry=lightning+never+strikes+the+same+place+twice",
@@ -48,15 +40,23 @@
       "excerpt": "The origin of the proverb \"lightning never strikes the same place twice\" is believed to"
     },
     {
-      "url": "https://www.21voa.com/Special_English/lightning-never-strikes-the-same-place-twice-or-does-it-84930.html",
-      "title": "VOA Special English - 'Lightning Never Strikes the Same Place...",
-      "domain": "21voa.com",
+      "url": "https://weather.com/science/weather-explainers/news/2025-03-17-lightning-never-strikes-twice-fact-fiction",
+      "title": "Lightning Never Strikes Twice – Or Does It? | Weather.com",
+      "domain": "weather.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "You know, lightning never strikes twice!\" That probably will not make your head feel any"
+      "excerpt": "“Lightning never strikes the same place twice” is a common idiom used to mean that"
+    },
+    {
+      "url": "https://englishpluspodcast.com/dispelling-the-myth-lightning-strikes-the-same-place-twice/",
+      "title": "Dispelling the Myth: Lightning Strikes the Same Place Twice",
+      "domain": "englishpluspodcast.com",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "Myth 1: Lightning never strikes the same place twice.Lightning, with its dazzling displays of electric"
     }
   ],
-  "reasoning": "The claim that \"lightning never strikes the same place twice\" is a well-known scientific myth. According to atmospheric scientists, the National Weather Service (NWS), and NOAA, lightning frequently strikes the exact same location multiple times. Tall, isolated, and conductive objects (such as skyscrapers, towers, and trees) are struck repeatedly; for example, the Empire State Building is struck by lightning an average of 25 times each year. Furthermore, a single lightning flash often consists of multiple strokes following the identical ionized channel in rapid succession.",
+  "reasoning": "The claim that lightning never strikes the same place twice is a scientifically debunked myth. According to meteorologists and organizations like NOAA and the National Weather Service, lightning often strikes the same location repeatedly, particularly tall, isolated, or conductive structures. For example, the Empire State Building is struck by lightning an average of 25 times per year. Furthermore, cloud-to-ground lightning flashes frequently consist of multiple strokes that follow the exact same ionized channel to the ground within fractions of a second.",
   "verdict_history": [
     {
       "verdict": "FALSE",
@@ -189,6 +189,12 @@
       "confidence": 100,
       "checked_at": "2026-11-09T15:25:04Z",
       "run_id": "run-2026-11-09T145742Z"
+    },
+    {
+      "verdict": "FALSE",
+      "confidence": 100,
+      "checked_at": "2026-11-19T15:26:41Z",
+      "run_id": "run-2026-11-19T150608Z"
     }
   ],
   "agent_flags": {
