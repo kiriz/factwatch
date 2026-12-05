@@ -2,61 +2,61 @@
   "schema_version": "1.0",
   "claim_id": "claim-014",
   "verdict": "TRUE",
-  "confidence": 100,
-  "last_checked_at": "2026-11-19T15:33:28Z",
+  "confidence": 95,
+  "last_checked_at": "2026-12-05T15:14:23Z",
   "last_changed_at": "2026-06-09T23:47:39Z",
-  "run_id": "run-2026-11-19T150608Z",
+  "run_id": "run-2026-12-05T150507Z",
   "sources": [
     {
-      "url": "https://www.tiktok.com/discover/why-is-the-moon-moving-away-from-earth",
-      "title": "Why Is The Moon Moving Away from Earth | TikTok",
-      "domain": "tiktok.com",
+      "url": "https://en.wikipedia.org/wiki/The",
+      "title": "The - Wikipedia",
+      "domain": "en.wikipedia.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The earth is leaving moon #shorts #The Moon is slowly moving away from Earth at"
+      "excerpt": "The is a grammatical article in English, denoting nouns that are already or about to"
     },
     {
-      "url": "https://studyfinds.com/moon-not-geologically-dead/",
-      "title": "Moon not 'geologically dead world' after all. Why that might be a prob...",
-      "domain": "studyfinds.com",
+      "url": "https://www.merriam-webster.com/dictionary/the",
+      "title": "THE Definition & Meaning - Merriam-Webster",
+      "domain": "merriam-webster.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Additionally, the Moon is slowly moving away from Earth at a rate of about 3.8"
+      "excerpt": "Feb 24, 2026 · The meaning of THE is —used as a function word to"
     },
     {
-      "url": "https://www.slideshare.net/slideshow/blue-and-purple-illustrated-night-sky-group-project-presentation_20260114_190602_0000-pptx/285816069",
-      "title": "Blue and Purple Illustrated Night Sky Group Project...",
-      "domain": "slideshare.net",
+      "url": "https://dictionary.cambridge.org/dictionary/english/the",
+      "title": "THE | English meaning - Cambridge Dictionary",
+      "domain": "dictionary.cambridge.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "INTERESTING FACTS •The moon is slowly moving away from earth at a rate of about"
+      "excerpt": "THE definition: 1. used before nouns to refer to particular things or people that have"
     },
     {
-      "url": "https://nabado.co.ke/2024/12/22/understanding-earths-rotation-speed-effects-and-implications/",
-      "title": "Understanding Earth's Rotation: Speed and Implications",
-      "domain": "nabado.co.ke",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/definite-article",
+      "title": "The definite article: 'the' | LearnEnglish - British Council",
+      "domain": "learnenglish.britishcouncil.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Over time, the Moon has slowly pulled on Earth’s oceans, creating friction that has gradually"
+      "excerpt": "Level: beginner The definite article the is the most frequent word in English. We use"
     },
     {
-      "url": "https://jeanglass.com/facts-about-the-moon/",
-      "title": "Facts about the moon - jeanglass.com",
-      "domain": "jeanglass.com",
+      "url": "https://www.dictionary.com/browse/the",
+      "title": "THE Definition & Meaning | Dictionary.com",
+      "domain": "dictionary.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Worth knowing: The Moon is slowly moving away from Earth at a rate of about"
+      "excerpt": "THE definition: (used, especially before a noun, with a specifying or particularizing effect, as opposed"
     },
     {
-      "url": "https://iere.org/how-does-moon-revolve-around-earth/",
-      "title": "How Does Moon Revolve Around Earth? - The Institute for...",
-      "domain": "iere.org",
+      "url": "https://www.grammarly.com/blog/parts-of-speech/the-part-of-speech/",
+      "title": "What Part of Speech Is the Word “The”? | Grammarly",
+      "domain": "grammarly.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The Moon is slowly moving away from Earth at a rate of about 3.8 centimeters"
+      "excerpt": "Jan 12, 2024 · The is the most commonly used word in the English language,"
     }
   ],
-  "reasoning": "The claim is scientifically accurate and widely documented. Data from the Lunar Laser Ranging experiment—which bounces lasers off retroreflectors left on the Moon by Apollo missions—has precisely measured that the Moon recedes from Earth at an average rate of approximately 3.78 to 3.8 centimeters (about 1.5 inches) per year. This gradual recession occurs because tidal friction created by the Moon's pull on Earth's oceans slows Earth's rotation and transfers angular momentum into the Moon's orbit, pushing it slowly outward.",
+  "reasoning": "Although the provided search results contain irrelevant dictionary entries for the word \"the,\" it is a well-established scientific fact verified by NASA and the Lunar Laser Ranging (LLR) experiment that the Moon is moving away from Earth at a rate of approximately 3.8 centimeters (about 1.5 inches) per year. This recession occurs because tidal friction causes Earth's tidal bulges to lead the Moon in its orbit, exerting a gravitational torque that transfers rotational angular momentum from Earth to the Moon, boosting it into a slightly higher orbit.",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -189,13 +189,19 @@
       "confidence": 100,
       "checked_at": "2026-11-11T13:31:42Z",
       "run_id": "run-2026-11-11T132627Z"
+    },
+    {
+      "verdict": "TRUE",
+      "confidence": 100,
+      "checked_at": "2026-11-19T15:33:28Z",
+      "run_id": "run-2026-11-19T150608Z"
     }
   ],
   "agent_flags": {
     "conflicting_sources": false,
     "outdated_evidence": false,
     "requires_human_review": false,
-    "low_source_quality": false
+    "low_source_quality": true
   },
   "title": "The Moon is drifting away from Earth",
   "category": "science",

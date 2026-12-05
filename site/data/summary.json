@@ -1,11 +1,12 @@
 {
   "total_claims": 16,
   "verdicts": {
-    "TRUE": 8,
+    "UNVERIFIED": 1,
+    "TRUE": 7,
     "FALSE": 6,
     "DISPUTED": 1,
     "MISLEADING": 1
   },
-  "last_run_at": "2026-12-04T14:34:21Z",
-  "last_run_id": "run-2026-12-04T141322Z"
+  "last_run_at": "2026-12-05T15:14:24Z",
+  "last_run_id": "run-2026-12-05T150507Z"
 }

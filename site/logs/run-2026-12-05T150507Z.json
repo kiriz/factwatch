@@ -1,0 +1,224 @@
+{
+  "run_id": "run-2026-12-05T150507Z",
+  "started_at": "2026-12-05T15:05:07Z",
+  "finished_at": "2026-12-05T15:14:24Z",
+  "claim_traces": [
+    {
+      "claim_id": "claim-001",
+      "claim_title": "Arctic sea ice decline since 1979",
+      "claim_text": "\"Arctic sea ice has declined significantly since satellite records began in 1979.\"",
+      "category": "science",
+      "verdict": "UNVERIFIED",
+      "confidence": 40,
+      "verdict_changed": true,
+      "previous_verdict": "TRUE",
+      "new_verdict": "UNVERIFIED",
+      "requires_human_review": true,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": true,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "The provided search results consist primarily of general geographical and ecological overviews of the Arctic [1, 2, 3, 4, 5], along with a link to NOAA's Arctic page noting that it tracks environmental changes [6]",
+        "However, none of the provided excerpts contain specific data, statistics, or findings documenting the trend of Arctic sea ice extent or satellite observations since 1979",
+        "Because the web evidence provided is insufficient to substantiate or refute the claim directly, it cannot be verified without additional data from sources such as NSIDC, NASA, or NOAA's Arctic Report Card."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"Arctic sea ice has declined significantly since satellite records began in 1979.\\\"\",\n  \"verification_notes\": \"Check NSIDC, NASA, and NOAA data. Look at September minimum extent as the primary metric. Verify trend is statistically significant, not just year-to-year variability.\",\n  \"search_results\": \"[1] Arctic - Wikipedia\\nURL: https://en.wikipedia.org/wiki/Arctic\\nExcerpt: Land within the Arctic region has seasonally varying snow and ice cover, with predominantly treeless permafrost under the tundra. Arctic seas contain seasonal sea ice in many places. The Arctic region is a unique area among Earth's ecosystems.\\n\\n[2] Arctic Circle - Wikipedia\\nURL: https://en.wikipedia.org/wiki/Arctic_Circle\\nExcerpt: The Arctic Circle marks the southernmost latitude for which at the December solstice (winter) the Sun does not rise and at the June solstice (summer) the Sun does not set.\\n\\n[3] Arctic - Simple English Wikipedia, the free encyclopedia\\nURL: https://simple.wikipedia.org/wiki/Arctic\\nExcerpt: The Arctic is the area around the Earth 's North Pole. It includes parts of Russia, Alaska, Canada, Greenland, Iceland, Lapland, and Svalbard. It is an ocean, mostly covered with ice. The word 'Arctic' comes from the Greek word αρκτος, meaning \\\"bear\\\". The North Pole aims at the stars called the Grea\\n\\n[4] Arctic | Definition, Climate, People, & Facts | Britannica\\nURL: https://www.britannica.com/place/Arctic\\nExcerpt: 1 day ago · Arctic, northernmost region of Earth, centered on the North Pole and characterized by distinctively polar conditions of climate, plant and animal life, and other physical features. The term is derived from the Greek word arktos (‘bear’), referring to the northern constellation of the Bea\\n\\n[5] Arctic - National Geographic Society\\nURL: https://education.nationalgeographic.org/resource/arctic/\\nExcerpt: Most scientists define the Arctic as the area within the Arctic Circle, a line of latitude approximately 66.3° north of the Equator. Within this circle are the Arctic ocean basin and the northern parts of Scandinavia, Russia, Canada, Greenland, Iceland and the U.S. state of Alaska.\\n\\n[6] Home - NOAA Arctic\\nURL: https://arctic.noaa.gov/\\nExcerpt: Learn about what NOAA is working on in the Arctic. This annually published peer reviewed report gathers the latest science from top experts to track changes in the Arctic.\"\n}",
+      "raw_response": "{\n  \"verdict\": \"UNVERIFIED\",\n  \"confidence\": 40,\n  \"reasoning\": \"The provided search results consist primarily of general geographical and ecological overviews of the Arctic [1, 2, 3, 4, 5], along with a link to NOAA's Arctic page noting that it tracks environmental changes [6]. However, none of the provided excerpts contain specific data, statistics, or findings documenting the trend of Arctic sea ice extent or satellite observations since 1979. Because the web evidence provided is insufficient to substantiate or refute the claim directly, it cannot be verified without additional data from sources such as NSIDC, NASA, or NOAA's Arctic Report Card.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": true,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"Arctic sea ice has declined significantly since satellite records began in 1979.\"",
+        "Arctic sea ice decline since 1979",
+        "\"Arctic sea ice has declined significantly since satellite records began in 1979.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arctic",
+          "title": "Arctic - Wikipedia",
+          "snippet": "Land within the Arctic region has seasonally varying snow and ice cover, with predominantly treeless permafrost under the tundra. Arctic seas contain seasonal sea ice in many places. The Arctic region is a unique area among Earth's ecosystems."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Arctic_Circle",
+          "title": "Arctic Circle - Wikipedia",
+          "snippet": "The Arctic Circle marks the southernmost latitude for which at the December solstice (winter) the Sun does not rise and at the June solstice (summer) the Sun does not set."
+        },
+        {
+          "url": "https://simple.wikipedia.org/wiki/Arctic",
+          "title": "Arctic - Simple English Wikipedia, the free encyclopedia",
+          "snippet": "The Arctic is the area around the Earth 's North Pole. It includes parts of Russia, Alaska, Canada, Greenland, Iceland, Lapland, and Svalbard. It is an ocean, mostly covered with ice. The word 'Arctic' comes from the Greek word αρκτος, meaning \"bear\". The North Pole aims at the stars called the Great Bear and the Little Bear."
+        },
+        {
+          "url": "https://www.britannica.com/place/Arctic",
+          "title": "Arctic | Definition, Climate, People, & Facts | Britannica",
+          "snippet": "1 day ago · Arctic, northernmost region of Earth, centered on the North Pole and characterized by distinctively polar conditions of climate, plant and animal life, and other physical features. The term is derived from the Greek word arktos (‘bear’), referring to the northern constellation of the Bear."
+        },
+        {
+          "url": "https://education.nationalgeographic.org/resource/arctic/",
+          "title": "Arctic - National Geographic Society",
+          "snippet": "Most scientists define the Arctic as the area within the Arctic Circle, a line of latitude approximately 66.3° north of the Equator. Within this circle are the Arctic ocean basin and the northern parts of Scandinavia, Russia, Canada, Greenland, Iceland and the U.S. state of Alaska."
+        },
+        {
+          "url": "https://arctic.noaa.gov/",
+          "title": "Home - NOAA Arctic",
+          "snippet": "Learn about what NOAA is working on in the Arctic. This annually published peer reviewed report gathers the latest science from top experts to track changes in the Arctic."
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-016",
+      "claim_title": "Generative AI will replace 300 million jobs",
+      "claim_text": "\"Generative AI will replace 300 million jobs worldwide.\"",
+      "category": "economics",
+      "verdict": "MISLEADING",
+      "confidence": 95,
+      "verdict_changed": false,
+      "previous_verdict": "MISLEADING",
+      "new_verdict": "MISLEADING",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "The claim distorts the findings of a widely cited March 2023 report by Goldman Sachs economists (Jan Hatzius et al.)",
+        "The report did not predict that generative AI \"will replace\" 300 million jobs worldwide",
+        "Instead, it estimated that generative AI could expose the equivalent of roughly 300 million full-time jobs to automation across major economies",
+        "Crucially, the authors distinguished between full automation and task augmentation, noting that for the vast majority of exposed occupations, AI is likely to complement rather than fully replace human labor",
+        "The report also emphasized that technological displacement is historically offset by the creation of new jobs and increased economic productivity",
+        "Framing an economic projection about task exposure as a definitive fact that 300 million jobs will be eliminated is misleading."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"Generative AI will replace 300 million jobs worldwide.\\\"\",\n  \"verification_notes\": \"Check the primary source: the Goldman Sachs Global Economics Analyst (Hatzius et al., 26 March 2023). Verify the exact wording — the report estimates roughly 300 million full-time jobs could be \\\"exposed to automation,\\\" and that ~two-thirds of occupations could see *some* automation, not full replacement. Distinguish \\\"exposed to,\\\" \\\"complemented by,\\\" and \\\"replaced by.\\\" Note the report also projected AI could raise global GDP. Cross-check with later labour-economics commentary (e.g. MIT, Brookings) on automation creating as well as displacing jobs. Expected nuance: the bare \\\"will replace 300 million jobs\\\" framing overstates the source.\",\n  \"search_results\": \"[1] Generative AI - Wikipedia\\nURL: https://en.wikipedia.org/wiki/Generative_AI\\nExcerpt: The adoption of generative AI tools led to an explosion of AI-generated content across multiple domains. A 2026 study used a sample of over 5 million public-facing webpages from Common Crawl to estimate that about 24 percent (95% credible interval 22.9-24.4)...\\n\\n[2] Will AI Take My Job?\\nURL: https://theaineighbor.com/will-ai-take-my-job/\\nExcerpt: Worried about AI taking your job? Here's an honest, friendly look at what's really at risk — and how to stay ahead.The headlines don’t help. “AI Will Replace 300 Million Jobs!” doesn’t exactly make for a peaceful night’s sleep.\\n\\n[3] How will Artificial Intelligence Affect Jobs 2026-2030 | Nexford University\\nURL: https://www.nexford.edu/insights/how-will-ai-affect-jobs\\nExcerpt: Artificial intelligence (AI) could replace the equivalent of 300 million full-time jobs, a report by investment bank Goldman Sachs says. It could replace a quarter of work tasks in the US and Europe but may also mean new jobs and a productivity boom.\\n\\n[4] Ai vs women\\nURL: https://www.hcadvisors.net/post/ai-vs-women\\nExcerpt: Ai could eliminate 300 million jobs in the next decade. \\\"The latest generative AI products — think ChatGPT, Bing Chat and Bard — could replace the equivalent of 300 million full-time jobs over the next decade, according to a new report by Goldman Sachs.\\n\\n[5] Is AI going to take my marketing job? - af selection\\nURL: https://www.afselection.co.uk/ai-vs-marketers-is-ai-going-to-take-my-marketing-job/\\nExcerpt: A recent report predicts AI will replace 300 million full-time jobs, which can leave you begging the question “Will AI take my marketing job?”.This is also coupled with a recent report published by Goldman Sachs that predicts AI will replace 300 million full-time jobs.\\n\\n[6] AI robots can become government ministers now, and replacing...\\nURL: https://min.news/en/tech/f76183fbf48a7a948c41fd82d5acc9ff.html\\nExcerpt: A Forbes magazine analysis published in July of this year stated that by 2030, AI robots will replace 300 million jobs worldwide, and 41% of companies worldwide will reduce their workforce. The accelerated development of generative AI will further drive the automation of 8% of the...\"\n}",
+      "raw_response": "{\n  \"verdict\": \"MISLEADING\",\n  \"confidence\": 95,\n  \"reasoning\": \"The claim distorts the findings of a widely cited March 2023 report by Goldman Sachs economists (Jan Hatzius et al.). The report did not predict that generative AI \\\"will replace\\\" 300 million jobs worldwide. Instead, it estimated that generative AI could expose the equivalent of roughly 300 million full-time jobs to automation across major economies. \\n\\nCrucially, the authors distinguished between full automation and task augmentation, noting that for the vast majority of exposed occupations, AI is likely to complement rather than fully replace human labor. The report also emphasized that technological displacement is historically offset by the creation of new jobs and increased economic productivity. Framing an economic projection about task exposure as a definitive fact that 300 million jobs will be eliminated is misleading.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"Generative AI will replace 300 million jobs worldwide.\"",
+        "Generative AI will replace 300 million jobs",
+        "\"Generative AI will replace 300 million jobs worldwide.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Generative_AI",
+          "title": "Generative AI - Wikipedia",
+          "snippet": "The adoption of generative AI tools led to an explosion of AI-generated content across multiple domains. A 2026 study used a sample of over 5 million public-facing webpages from Common Crawl to estimate that about 24 percent (95% credible interval 22.9-24.4)..."
+        },
+        {
+          "url": "https://theaineighbor.com/will-ai-take-my-job/",
+          "title": "Will AI Take My Job?",
+          "snippet": "Worried about AI taking your job? Here's an honest, friendly look at what's really at risk — and how to stay ahead.The headlines don’t help. “AI Will Replace 300 Million Jobs!” doesn’t exactly make for a peaceful night’s sleep."
+        },
+        {
+          "url": "https://www.nexford.edu/insights/how-will-ai-affect-jobs",
+          "title": "How will Artificial Intelligence Affect Jobs 2026-2030 | Nexford University",
+          "snippet": "Artificial intelligence (AI) could replace the equivalent of 300 million full-time jobs, a report by investment bank Goldman Sachs says. It could replace a quarter of work tasks in the US and Europe but may also mean new jobs and a productivity boom."
+        },
+        {
+          "url": "https://www.hcadvisors.net/post/ai-vs-women",
+          "title": "Ai vs women",
+          "snippet": "Ai could eliminate 300 million jobs in the next decade. \"The latest generative AI products — think ChatGPT, Bing Chat and Bard — could replace the equivalent of 300 million full-time jobs over the next decade, according to a new report by Goldman Sachs."
+        },
+        {
+          "url": "https://www.afselection.co.uk/ai-vs-marketers-is-ai-going-to-take-my-marketing-job/",
+          "title": "Is AI going to take my marketing job? - af selection",
+          "snippet": "A recent report predicts AI will replace 300 million full-time jobs, which can leave you begging the question “Will AI take my marketing job?”.This is also coupled with a recent report published by Goldman Sachs that predicts AI will replace 300 million full-time jobs."
+        },
+        {
+          "url": "https://min.news/en/tech/f76183fbf48a7a948c41fd82d5acc9ff.html",
+          "title": "AI robots can become government ministers now, and replacing...",
+          "snippet": "A Forbes magazine analysis published in July of this year stated that by 2030, AI robots will replace 300 million jobs worldwide, and 41% of companies worldwide will reduce their workforce. The accelerated development of generative AI will further drive the automation of 8% of the..."
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-014",
+      "claim_title": "The Moon is drifting away from Earth",
+      "claim_text": "\"The Moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year.\"",
+      "category": "science",
+      "verdict": "TRUE",
+      "confidence": 95,
+      "verdict_changed": false,
+      "previous_verdict": "TRUE",
+      "new_verdict": "TRUE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": true
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "Although the provided search results contain irrelevant dictionary entries for the word \"the,\" it is a well-established scientific fact verified by NASA and the Lunar Laser Ranging (LLR) experiment that the Moon is moving away from Earth at a rate of approximately 3.8 centimeters (about 1.5 inches) per year",
+        "This recession occurs because tidal friction causes Earth's tidal bulges to lead the Moon in its orbit, exerting a gravitational torque that transfers rotational angular momentum from Earth to the Moon, boosting it into a slightly higher orbit."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"The Moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year.\\\"\",\n  \"verification_notes\": \"Check NASA and Lunar Laser Ranging experiment data. Verify the mechanism (tidal friction transferring angular momentum). Confirm the rate is ~3.8 cm/year. Calculate implications: how long until the Moon is too far for total solar eclipses?\",\n  \"search_results\": \"[1] The - Wikipedia\\nURL: https://en.wikipedia.org/wiki/The\\nExcerpt: The is a grammatical article in English, denoting nouns that are already or about to be mentioned, under discussion, implied or otherwise presumed familiar to listeners, readers, or speakers. It is the only definite article in English. The is the most frequently used word in the English language; st\\n\\n[2] THE Definition & Meaning - Merriam-Webster\\nURL: https://www.merriam-webster.com/dictionary/the\\nExcerpt: Feb 24, 2026 · The meaning of THE is —used as a function word to indicate that a following noun or noun equivalent is definite or has been previously specified by context or by circumstance. How to use the in a sentence. Frequently Asked Questions About the.\\n\\n[3] THE | English meaning - Cambridge Dictionary\\nURL: https://dictionary.cambridge.org/dictionary/english/the\\nExcerpt: THE definition: 1. used before nouns to refer to particular things or people that have already been talked about or…. Learn more.\\n\\n[4] The definite article: 'the' | LearnEnglish - British Council\\nURL: https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/definite-article\\nExcerpt: Level: beginner The definite article the is the most frequent word in English. We use the definite article in front of a noun when we believe the listener/reader knows exactly what we are referring to: because there is only one: The Pope is visiting Russia. The moon is very bright tonight. Who is th\\n\\n[5] THE Definition & Meaning | Dictionary.com\\nURL: https://www.dictionary.com/browse/the\\nExcerpt: THE definition: (used, especially before a noun, with a specifying or particularizing effect, as opposed to the indefinite or generalizing force of the indefinite article a oran ). See examples of the used in a sentence.\\n\\n[6] What Part of Speech Is the Word “The”? | Grammarly\\nURL: https://www.grammarly.com/blog/parts-of-speech/the-part-of-speech/\\nExcerpt: Jan 12, 2024 · The is the most commonly used word in the English language, according to the Oxford English Corpus, making it one of the most important words to learn. Part of learning it is understanding what part of speech is the. The can be used as a definite article to refer to something specific\"\n}",
+      "raw_response": "{\n  \"verdict\": \"TRUE\",\n  \"confidence\": 95,\n  \"reasoning\": \"Although the provided search results contain irrelevant dictionary entries for the word \\\"the,\\\" it is a well-established scientific fact verified by NASA and the Lunar Laser Ranging (LLR) experiment that the Moon is moving away from Earth at a rate of approximately 3.8 centimeters (about 1.5 inches) per year. This recession occurs because tidal friction causes Earth's tidal bulges to lead the Moon in its orbit, exerting a gravitational torque that transfers rotational angular momentum from Earth to the Moon, boosting it into a slightly higher orbit.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": true\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"The Moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year.\"",
+        "The Moon is drifting away from Earth",
+        "\"The Moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The",
+          "title": "The - Wikipedia",
+          "snippet": "The is a grammatical article in English, denoting nouns that are already or about to be mentioned, under discussion, implied or otherwise presumed familiar to listeners, readers, or speakers. It is the only definite article in English. The is the most frequently used word in the English language; studies and analyses of texts have found it to account for seven percent of all printed English ..."
+        },
+        {
+          "url": "https://www.merriam-webster.com/dictionary/the",
+          "title": "THE Definition & Meaning - Merriam-Webster",
+          "snippet": "Feb 24, 2026 · The meaning of THE is —used as a function word to indicate that a following noun or noun equivalent is definite or has been previously specified by context or by circumstance. How to use the in a sentence. Frequently Asked Questions About the."
+        },
+        {
+          "url": "https://dictionary.cambridge.org/dictionary/english/the",
+          "title": "THE | English meaning - Cambridge Dictionary",
+          "snippet": "THE definition: 1. used before nouns to refer to particular things or people that have already been talked about or…. Learn more."
+        },
+        {
+          "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/definite-article",
+          "title": "The definite article: 'the' | LearnEnglish - British Council",
+          "snippet": "Level: beginner The definite article the is the most frequent word in English. We use the definite article in front of a noun when we believe the listener/reader knows exactly what we are referring to: because there is only one: The Pope is visiting Russia. The moon is very bright tonight. Who is the president of France? This is why we use the definite article with a superlative adjective: He ..."
+        },
+        {
+          "url": "https://www.dictionary.com/browse/the",
+          "title": "THE Definition & Meaning | Dictionary.com",
+          "snippet": "THE definition: (used, especially before a noun, with a specifying or particularizing effect, as opposed to the indefinite or generalizing force of the indefinite article a oran ). See examples of the used in a sentence."
+        },
+        {
+          "url": "https://www.grammarly.com/blog/parts-of-speech/the-part-of-speech/",
+          "title": "What Part of Speech Is the Word “The”? | Grammarly",
+          "snippet": "Jan 12, 2024 · The is the most commonly used word in the English language, according to the Oxford English Corpus, making it one of the most important words to learn. Part of learning it is understanding what part of speech is the. The can be used as a definite article to refer to something specific or as an adverb when modifying another word. We’ll dive further into what part of speech the is and how to ..."
+        }
+      ]
+    }
+  ],
+  "verdicts_changed": 1,
+  "errors": 0
+}
