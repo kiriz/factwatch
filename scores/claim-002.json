@@ -2,69 +2,61 @@
   "schema_version": "1.0",
   "claim_id": "claim-002",
   "verdict": "TRUE",
-  "confidence": 100,
-  "last_checked_at": "2026-11-28T15:06:57Z",
+  "confidence": 95,
+  "last_checked_at": "2026-12-06T15:07:58Z",
   "last_changed_at": "2026-11-12T14:36:54Z",
-  "run_id": "run-2026-11-28T145634Z",
+  "run_id": "run-2026-12-06T150512Z",
   "sources": [
     {
-      "url": "https://www.tampafp.com/national-debt-soars-past-34-9-trillion-raising-economic-concerns/",
-      "title": "National Debt Soars Past $34.9 Trillion, Raising Economic Concerns...",
-      "domain": "tampafp.com",
+      "url": "https://www.phoenix-correspondence-commission.gov/2024/02/the-national-debt-has-now-surpassed-34-trillion-what-does-that-mean-see-infographic/",
+      "title": "The National Debt has now Surpassed $34 Trillion – What Does that...",
+      "domain": "phoenix-correspondence-commission.gov",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The United States national debt has surpassed $34.9 trillion for the first time, marking a"
+      "excerpt": "The $34 trillion gross federal debt includes debt held by the public as well as"
     },
     {
-      "url": "https://fiscaldata.treasury.gov/americas-finance-guide/national-debt/",
-      "title": "Understanding the National Debt | U.S. Treasury Fiscal Data",
-      "domain": "fiscaldata.treasury.gov",
+      "url": "https://gst.artofliberty.org/voluntaryist-news/us-federal-debt-hits-a-new-milestone/",
+      "title": "US federal debt hits a new milestone: $34 trillion",
+      "domain": "gst.artofliberty.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The National Debt Explained The national debt is the amount of money the federal government"
+      "excerpt": "The national debt – which measures what the U.S. owes its creditors — hit $34"
     },
     {
-      "url": "https://apnews.com/article/national-debt-deficits-biden-economy-inflation-record-b4258704f830c7f6e9c5e693748216cb",
-      "title": "US national debt hits record $34 trillion | AP News",
-      "domain": "apnews.com",
+      "url": "https://www.thefinancialdistrict.com.ph/post/u-s-debt-surpasses-34-trillion-due-to-trump-s-borrowing",
+      "title": "U.S. Debt Surpasses $34 Trillion Due To Trump's Borrowing",
+      "domain": "thefinancialdistrict.com.ph",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "WASHINGTON (AP) — The federal government’s gross national debt has surpassed $34 trillion, a record"
+      "excerpt": "The federal government’s gross national debt has exceeded $34 trillion, marking a record high that"
     },
     {
-      "url": "https://www.cbsnews.com/news/us-debt-exceeds-gdp-first-time-since-wwii/",
-      "title": "The U.S. debt now exceeds the country's GDP. Should we worry?",
-      "domain": "cbsnews.com",
+      "url": "https://www.linkedin.com/posts/alanmarrullier_americas-debt-tops-34-trillion-but-a-commission-activity-7194912577867399168-c8rj",
+      "title": "Alan Marrullier on LinkedIn: America's debt tops $34 trillion, but...",
+      "domain": "linkedin.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "May 5, 2026 · The nation's gross debt — which includes money the federal government"
+      "excerpt": "In 2024, the Federal government paid $1.16 trillion of interest on the national debt. This"
     },
     {
-      "url": "https://finance.yahoo.com/news/us-national-debt-hits-record-222459735.html?fr=sycsrp_catchall",
-      "title": "US national debt hits record $34 trillion as Congress gears ...",
-      "domain": "finance.yahoo.com",
+      "url": "https://vk.ru/wall-224329210_399",
+      "title": "The National Debt ShuffleLast week, the US national debt exceeded...",
+      "domain": "vk.ru",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Jan 2, 2024 · WASHINGTON (AP) — The federal government's gross national debt has surpassed"
+      "excerpt": "...slowing.The US Treasury Department revealed on Tuesday that recent data showed the US' national debt"
     },
     {
-      "url": "https://fred.stlouisfed.org/series/GFDEBTN",
-      "title": "Federal Debt: Total Public Debt - FRED | St. Louis Fed",
-      "domain": "fred.stlouisfed.org",
+      "url": "https://aheadoftheherd.com/34-trillion-and-climbing/",
+      "title": "$34 Trillion and Climbing – Ahead of the Herd",
+      "domain": "aheadoftheherd.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Oct 1, 2026 · Graph and download economic data for Federal Debt: Total Public Debt"
-    },
-    {
-      "url": "https://www.usatoday.com/story/news/politics/2026/08/19/us-national-debt-surpasses-40-trillion/91377595007/",
-      "title": "US national debt surpasses $40T after doubling under Trump ...",
-      "domain": "usatoday.com",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "Aug 19, 2026 · Total U.S. debt has topped $40 trillion for the first time,"
+      "excerpt": "Home. Articles. Politics. $34 Trillion and Climbing.Just before the start of 2024, the US Federal"
     }
   ],
-  "reasoning": "According to data released by the U.S. Department of the Treasury and reported by major news organizations such as the Associated Press, the gross national debt of the United States officially surpassed $34 trillion in early January 2024. Subsequent data indicates that total federal debt has continued to grow well beyond this threshold.",
+  "reasoning": "According to data released by the U.S. Department of the Treasury in late December 2023 and early January 2024, the U.S. gross federal debt officially surpassed the $34 trillion milestone. Sources citing official Treasury reports confirm that total gross national debt exceeded $34.001 trillion at that time, and it has continued to grow since.",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -221,6 +213,12 @@
       "confidence": 95,
       "checked_at": "2026-11-19T15:11:39Z",
       "run_id": "run-2026-11-19T150608Z"
+    },
+    {
+      "verdict": "TRUE",
+      "confidence": 100,
+      "checked_at": "2026-11-28T15:06:57Z",
+      "run_id": "run-2026-11-28T145634Z"
     }
   ],
   "agent_flags": {

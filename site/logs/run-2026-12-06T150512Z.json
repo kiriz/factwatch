@@ -1,0 +1,297 @@
+{
+  "run_id": "run-2026-12-06T150512Z",
+  "started_at": "2026-12-06T15:05:12Z",
+  "finished_at": "2026-12-06T15:15:13Z",
+  "claim_traces": [
+    {
+      "claim_id": "claim-002",
+      "claim_title": "US federal debt exceeds $34 trillion",
+      "claim_text": "\"The United States national debt has surpassed $34 trillion.\"",
+      "category": "economics",
+      "verdict": "TRUE",
+      "confidence": 95,
+      "verdict_changed": false,
+      "previous_verdict": "TRUE",
+      "new_verdict": "TRUE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "According to data released by the U.S",
+        "Department of the Treasury in late December 2023 and early January 2024, the U.S",
+        "gross federal debt officially surpassed the $34 trillion milestone",
+        "Sources citing official Treasury reports confirm that total gross national debt exceeded $34.001 trillion at that time, and it has continued to grow since."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"The United States national debt has surpassed $34 trillion.\\\"\",\n  \"verification_notes\": \"Check US Treasury Fiscal Data (fiscaldata.treasury.gov). Note distinction between gross debt and debt held by the public. Verify current figure — may have grown beyond $34T by time of verification.\",\n  \"search_results\": \"[1] The National Debt has now Surpassed $34 Trillion – What Does that...\\nURL: https://www.phoenix-correspondence-commission.gov/2024/02/the-national-debt-has-now-surpassed-34-trillion-what-does-that-mean-see-infographic/\\nExcerpt: The $34 trillion gross federal debt includes debt held by the public as well as debt held by federal trust funds and other government accounts.\\n\\n[2] US federal debt hits a new milestone: $34 trillion\\nURL: https://gst.artofliberty.org/voluntaryist-news/us-federal-debt-hits-a-new-milestone/\\nExcerpt: The national debt – which measures what the U.S. owes its creditors — hit $34 trillion as of Friday afternoon, according to new data published by the Treasury Department. By comparison, just four decades ago, the national debt hovered around $907 billion.\\n\\n[3] U.S. Debt Surpasses $34 Trillion Due To Trump's Borrowing\\nURL: https://www.thefinancialdistrict.com.ph/post/u-s-debt-surpasses-34-trillion-due-to-trump-s-borrowing\\nExcerpt: The federal government’s gross national debt has exceeded $34 trillion, marking a record high that signals impending political and economic challenges to improve America’s balance sheet in the coming years, Fatima Hussein and Josh Boak reported for the Associated Press (AP).\\n\\n[4] Alan Marrullier on LinkedIn: America's debt tops $34 trillion, but...\\nURL: https://www.linkedin.com/posts/alanmarrullier_americas-debt-tops-34-trillion-but-a-commission-activity-7194912577867399168-c8rj\\nExcerpt: In 2024, the Federal government paid $1.16 trillion of interest on the national debt. This was 64% of the $1.8 trillion deficit spending for 2024. The amount of interest payments is only going to increase since interest rates have gone up.\\n\\n[5] The National Debt ShuffleLast week, the US national debt exceeded...\\nURL: https://vk.ru/wall-224329210_399\\nExcerpt: ...slowing.The US Treasury Department revealed on Tuesday that recent data showed the US' national debt level had exceeded $34.001 trillion just months after having topped $33 trillion.Meanwhile, Congress needs to pass a funding bill before January 19 or a.\\n\\n[6] $34 Trillion and Climbing – Ahead of the Herd\\nURL: https://aheadoftheherd.com/34-trillion-and-climbing/\\nExcerpt: Home. Articles. Politics. $34 Trillion and Climbing.Just before the start of 2024, the US Federal debt surpassed a new milestone: $34 trillion. In 2023 the US added $2.65 trillion in debt, the second largest annual increase in history after the 2020 increase of $4.5 trillion.\"\n}",
+      "raw_response": "{\n  \"verdict\": \"TRUE\",\n  \"confidence\": 95,\n  \"reasoning\": \"According to data released by the U.S. Department of the Treasury in late December 2023 and early January 2024, the U.S. gross federal debt officially surpassed the $34 trillion milestone. Sources citing official Treasury reports confirm that total gross national debt exceeded $34.001 trillion at that time, and it has continued to grow since.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"The United States national debt has surpassed $34 trillion.\"",
+        "US federal debt exceeds $34 trillion",
+        "\"The United States national debt has surpassed $34 trillion.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://www.phoenix-correspondence-commission.gov/2024/02/the-national-debt-has-now-surpassed-34-trillion-what-does-that-mean-see-infographic/",
+          "title": "The National Debt has now Surpassed $34 Trillion – What Does that...",
+          "snippet": "The $34 trillion gross federal debt includes debt held by the public as well as debt held by federal trust funds and other government accounts."
+        },
+        {
+          "url": "https://gst.artofliberty.org/voluntaryist-news/us-federal-debt-hits-a-new-milestone/",
+          "title": "US federal debt hits a new milestone: $34 trillion",
+          "snippet": "The national debt – which measures what the U.S. owes its creditors — hit $34 trillion as of Friday afternoon, according to new data published by the Treasury Department. By comparison, just four decades ago, the national debt hovered around $907 billion."
+        },
+        {
+          "url": "https://www.thefinancialdistrict.com.ph/post/u-s-debt-surpasses-34-trillion-due-to-trump-s-borrowing",
+          "title": "U.S. Debt Surpasses $34 Trillion Due To Trump's Borrowing",
+          "snippet": "The federal government’s gross national debt has exceeded $34 trillion, marking a record high that signals impending political and economic challenges to improve America’s balance sheet in the coming years, Fatima Hussein and Josh Boak reported for the Associated Press (AP)."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/alanmarrullier_americas-debt-tops-34-trillion-but-a-commission-activity-7194912577867399168-c8rj",
+          "title": "Alan Marrullier on LinkedIn: America's debt tops $34 trillion, but...",
+          "snippet": "In 2024, the Federal government paid $1.16 trillion of interest on the national debt. This was 64% of the $1.8 trillion deficit spending for 2024. The amount of interest payments is only going to increase since interest rates have gone up."
+        },
+        {
+          "url": "https://vk.ru/wall-224329210_399",
+          "title": "The National Debt ShuffleLast week, the US national debt exceeded...",
+          "snippet": "...slowing.The US Treasury Department revealed on Tuesday that recent data showed the US' national debt level had exceeded $34.001 trillion just months after having topped $33 trillion.Meanwhile, Congress needs to pass a funding bill before January 19 or a."
+        },
+        {
+          "url": "https://aheadoftheherd.com/34-trillion-and-climbing/",
+          "title": "$34 Trillion and Climbing – Ahead of the Herd",
+          "snippet": "Home. Articles. Politics. $34 Trillion and Climbing.Just before the start of 2024, the US Federal debt surpassed a new milestone: $34 trillion. In 2023 the US added $2.65 trillion in debt, the second largest annual increase in history after the 2020 increase of $4.5 trillion."
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-006",
+      "claim_title": "Humans only use 10% of their brains",
+      "claim_text": "\"Humans only use 10% of their brain capacity — the other 90% remains dormant and untapped.\"",
+      "category": "health",
+      "verdict": "FALSE",
+      "confidence": 99,
+      "verdict_changed": false,
+      "previous_verdict": "FALSE",
+      "new_verdict": "FALSE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "The claim that humans only use 10% of their brain capacity is a well-known scientific myth",
+        "Neuroimaging techniques such as functional magnetic resonance imaging (fMRI) and positron emission tomography (PET) scans show that virtually all parts of the brain have active functions, and almost the entire brain is used over the course of a day",
+        "Furthermore, damage to even small, localized areas of the brain can cause severe cognitive and physical impairments, which would not occur if 90% of the organ were dormant or untapped",
+        "Evolutionary biology also notes that the brain consumes roughly 20% of the body's energy despite accounting for only 2% of its mass, making the evolutionary survival of a 90% unused organ biologically impossible."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"Humans only use 10% of their brain capacity — the other 90% remains dormant and untapped.\\\"\",\n  \"verification_notes\": \"Check neuroimaging studies (fMRI, PET). Verify whether any region of the brain is truly inactive. Look at what happens to brain tissue when it's genuinely unused (it atrophies). Check scientific consensus from neuroscience organizations.\",\n  \"search_results\": \"[1] Миф об использовании мозга на 10 % — Википедия\\nURL: https://ru.wikipedia.org/wiki/Миф_об_использовании_мозга_на_10_%\\nExcerpt: ↑ Do People Only Use 10 Percent Of Their Brains .↑ Carpenter’s Human Neuroanatomy, Ch. 1. ↑ Rosenberg, K.R., 'The Evolution of Modern Childbirth' in American Journal of Physical Anthropology 35, 1992, p. 89—124. ↑ All You Need To Know About the 10 Percent Brain Myth, in 60...\\n\\n[2] Do People Only Use 10 Percent of Their Brains? | Scientific American\\nURL: https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/\\nExcerpt: Adding to that mystery is the contention that humans \\\"only\\\" employ 10 percent of their brain.This is a false assumption. What is correct, however, is that at certain moments in anyone's life, such as when we are simply at rest and thinking, we may be using only 10 percent of our brains.\\n\\n[3] How Much of Our Brain Do We Use | TikTok\\nURL: https://www.tiktok.com/discover/how-much-of-our-brain-do-we-use\\nExcerpt: Humans use 10% of their brains.You’ve probably heard that humans only use 10% of their brains—but is that actually true? In this video, we bust this popular myth and uncover the real science behind how our brains function. Spoiler: You’re using way more than 10%!\\n\\n[4] Use prompts to complete the text using\\nURL: https://studyx.ai/questions/4lui7gq/use-prompts-to-complete-the-text-using-passive-structures-it-often-report-that-we-only\\nExcerpt: It is formed using a form of \\\"to be\\\" + past participle. Tense Consistency: Maintaining consistent tense throughout a passage is crucial for clarity. Modal Verbs in Passive Voice: Modal verbs (can, might, should, etc.) are followed by \\\"be\\\" + past participle in the passive voice.\\n\\n[5] All You Need To Know About the 10 Percent Brain Myth, in... | WIRED\\nURL: https://www.wired.com/2014/07/everything-you-need-to-know-about-the-10-brain-myth-explained-in-60-seconds/\\nExcerpt: It's based on the premise that we use only 10 percent of our brains. That's not true, but it's a myth that just won't die.\\\"It is estimated most human beings use only 10 percent of the brain's capacity,\\\" he says, \\\"Imagine if we could access 100 percent.\\\"\\n\\n[6] 7 myths about the human body that are often mistaken as facts\\nURL: https://www.irishnews.com/magazine/science/2018/09/04/news/7-myths-about-the-human-body-that-are-often-mistaken-as-facts-1424633/\\nExcerpt: 1. We only use 10% of our brains.It seems clear from scans that all regions of the brain are in use at some point during the day. It’s currently impossible to monitor every single brain cell (after all, there are billions of them), so we can’t know exactly how many are active at any given time.\"\n}",
+      "raw_response": "{\n  \"verdict\": \"FALSE\",\n  \"confidence\": 99,\n  \"reasoning\": \"The claim that humans only use 10% of their brain capacity is a well-known scientific myth. Neuroimaging techniques such as functional magnetic resonance imaging (fMRI) and positron emission tomography (PET) scans show that virtually all parts of the brain have active functions, and almost the entire brain is used over the course of a day. Furthermore, damage to even small, localized areas of the brain can cause severe cognitive and physical impairments, which would not occur if 90% of the organ were dormant or untapped. Evolutionary biology also notes that the brain consumes roughly 20% of the body's energy despite accounting for only 2% of its mass, making the evolutionary survival of a 90% unused organ biologically impossible.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"Humans only use 10% of their brain capacity — the other 90% remains dormant and untapped.\"",
+        "Humans only use 10% of their brains",
+        "\"Humans only use 10% of their brain capacity — the other 90% remains dormant and untapped.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://ru.wikipedia.org/wiki/Миф_об_использовании_мозга_на_10_%",
+          "title": "Миф об использовании мозга на 10 % — Википедия",
+          "snippet": "↑ Do People Only Use 10 Percent Of Their Brains .↑ Carpenter’s Human Neuroanatomy, Ch. 1. ↑ Rosenberg, K.R., 'The Evolution of Modern Childbirth' in American Journal of Physical Anthropology 35, 1992, p. 89—124. ↑ All You Need To Know About the 10 Percent Brain Myth, in 60..."
+        },
+        {
+          "url": "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/",
+          "title": "Do People Only Use 10 Percent of Their Brains? | Scientific American",
+          "snippet": "Adding to that mystery is the contention that humans \"only\" employ 10 percent of their brain.This is a false assumption. What is correct, however, is that at certain moments in anyone's life, such as when we are simply at rest and thinking, we may be using only 10 percent of our brains."
+        },
+        {
+          "url": "https://www.tiktok.com/discover/how-much-of-our-brain-do-we-use",
+          "title": "How Much of Our Brain Do We Use | TikTok",
+          "snippet": "Humans use 10% of their brains.You’ve probably heard that humans only use 10% of their brains—but is that actually true? In this video, we bust this popular myth and uncover the real science behind how our brains function. Spoiler: You’re using way more than 10%!"
+        },
+        {
+          "url": "https://studyx.ai/questions/4lui7gq/use-prompts-to-complete-the-text-using-passive-structures-it-often-report-that-we-only",
+          "title": "Use prompts to complete the text using",
+          "snippet": "It is formed using a form of \"to be\" + past participle. Tense Consistency: Maintaining consistent tense throughout a passage is crucial for clarity. Modal Verbs in Passive Voice: Modal verbs (can, might, should, etc.) are followed by \"be\" + past participle in the passive voice."
+        },
+        {
+          "url": "https://www.wired.com/2014/07/everything-you-need-to-know-about-the-10-brain-myth-explained-in-60-seconds/",
+          "title": "All You Need To Know About the 10 Percent Brain Myth, in... | WIRED",
+          "snippet": "It's based on the premise that we use only 10 percent of our brains. That's not true, but it's a myth that just won't die.\"It is estimated most human beings use only 10 percent of the brain's capacity,\" he says, \"Imagine if we could access 100 percent.\""
+        },
+        {
+          "url": "https://www.irishnews.com/magazine/science/2018/09/04/news/7-myths-about-the-human-body-that-are-often-mistaken-as-facts-1424633/",
+          "title": "7 myths about the human body that are often mistaken as facts",
+          "snippet": "1. We only use 10% of our brains.It seems clear from scans that all regions of the brain are in use at some point during the day. It’s currently impossible to monitor every single brain cell (after all, there are billions of them), so we can’t know exactly how many are active at any given time."
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-007",
+      "claim_title": "Great Wall of China visible from space",
+      "claim_text": "\"The Great Wall of China is the only man-made structure visible from space with the naked eye.\"",
+      "category": "history",
+      "verdict": "FALSE",
+      "confidence": 99,
+      "verdict_changed": false,
+      "previous_verdict": "FALSE",
+      "new_verdict": "FALSE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "The claim that the Great Wall of China is the only man-made structure visible from space with the naked eye is a well-documented myth",
+        "According to NASA and astronaut accounts, the Great Wall is practically impossible to see with the unaided eye from low Earth orbit because it is relatively narrow (typically less than 10 meters wide) and constructed from local stone and soil that blend into the natural terrain",
+        "Furthermore, many other human-made structures with high contrast or large footprints—such as city lights at night, major highways, large dams, and airports—are visible from low Earth orbit with the naked eye, directly contradicting the claim that the wall is unique in this regard."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"The Great Wall of China is the only man-made structure visible from space with the naked eye.\\\"\",\n  \"verification_notes\": \"Check astronaut accounts, NASA statements, and optical physics. The wall is roughly 9 meters wide — compare to road widths. Verify what actually IS visible from low Earth orbit with the naked eye.\",\n  \"search_results\": \"[1] Is China's Great Wall Visible from Space? - Scientific American\\nURL: https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/\\nExcerpt: Feb 21, 2008 · Choose a legend: The Great Wall of China is the one of the few man-made structures visible from orbit. Or, more remarkably, it's the only human artifact on Earth visible from the moon. Both are...\\n\\n[2] Can you see the Great Wall of China from space?\\nURL: https://www.skyatnightmagazine.com/space-science/can-you-see-great-wall-china-from-space\\nExcerpt: Feb 27, 2024 · One space-based myth that we all have heard is the idea the Great Wall of China is the only human-made structure that can be seen from space. Grand Canyon from space captured by the European Space Agency's Envisat satellite. Credit: ESA.\\n\\n[3] Debunked: Is the Great Wall of China Visible From Space?\\nURL: https://blog.historiqly.com/blog/debunked-great-wall-visible-from-space\\nExcerpt: Jul 5, 2026 · Ask a classroom of schoolchildren to name one fact about the Great Wall of China and a good number of them will tell you it is the only man-made structure visible from space. It is a satisfying piece of trivia, repeated in textbooks, trivia nights, and tour guide scripts for generation\\n\\n[4] Is the Great Wall of China really visible from space?\\nURL: https://www.sciencefocus.com/planet-earth/is-the-great-wall-of-china-really-visible-from-space\\nExcerpt: Contrary to popular belief, the Great Wall of China is a thin structure that blends in well with the surrounding landscape, making it very hard to spot. Asked by: Chris Tuttle, Edinburgh. No. Even from low Earth orbit the Great Wall of China is extremely hard to spot with the naked eye.\\n\\n[5] Can you see the Great Wall of China from space? | Britannica\\nURL: https://www.britannica.com/question/Can-you-see-the-Great-Wall-of-China-from-space\\nExcerpt: You typically can’t see the Great Wall of China from space. A popular myth, the claim was disproved when astronauts stated that the Great Wall of China was not visible with the naked eye from the Moon. Due to its coloration and pollution, the structure is only sometimes visible from low orbit and th\\n\\n[6] Great Wall - NASA\\nURL: https://www.nasa.gov/image-article/great-wall/\\nExcerpt: Apr 2, 2009 · Despite myths to the contrary, the wall isn't visible from the moon, and is difficult or impossible to see from Earth orbit without the high-powered lenses used for this photo.\"\n}",
+      "raw_response": "{\n  \"verdict\": \"FALSE\",\n  \"confidence\": 99,\n  \"reasoning\": \"The claim that the Great Wall of China is the only man-made structure visible from space with the naked eye is a well-documented myth. According to NASA and astronaut accounts, the Great Wall is practically impossible to see with the unaided eye from low Earth orbit because it is relatively narrow (typically less than 10 meters wide) and constructed from local stone and soil that blend into the natural terrain. Furthermore, many other human-made structures with high contrast or large footprints—such as city lights at night, major highways, large dams, and airports—are visible from low Earth orbit with the naked eye, directly contradicting the claim that the wall is unique in this regard.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"The Great Wall of China is the only man-made structure visible from space with the naked eye.\"",
+        "Great Wall of China visible from space",
+        "\"The Great Wall of China is the only man-made structure visible from space with the naked eye.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
+          "title": "Is China's Great Wall Visible from Space? - Scientific American",
+          "snippet": "Feb 21, 2008 · Choose a legend: The Great Wall of China is the one of the few man-made structures visible from orbit. Or, more remarkably, it's the only human artifact on Earth visible from the moon. Both are..."
+        },
+        {
+          "url": "https://www.skyatnightmagazine.com/space-science/can-you-see-great-wall-china-from-space",
+          "title": "Can you see the Great Wall of China from space?",
+          "snippet": "Feb 27, 2024 · One space-based myth that we all have heard is the idea the Great Wall of China is the only human-made structure that can be seen from space. Grand Canyon from space captured by the European Space Agency's Envisat satellite. Credit: ESA."
+        },
+        {
+          "url": "https://blog.historiqly.com/blog/debunked-great-wall-visible-from-space",
+          "title": "Debunked: Is the Great Wall of China Visible From Space?",
+          "snippet": "Jul 5, 2026 · Ask a classroom of schoolchildren to name one fact about the Great Wall of China and a good number of them will tell you it is the only man-made structure visible from space. It is a satisfying piece of trivia, repeated in textbooks, trivia nights, and tour guide scripts for generations."
+        },
+        {
+          "url": "https://www.sciencefocus.com/planet-earth/is-the-great-wall-of-china-really-visible-from-space",
+          "title": "Is the Great Wall of China really visible from space?",
+          "snippet": "Contrary to popular belief, the Great Wall of China is a thin structure that blends in well with the surrounding landscape, making it very hard to spot. Asked by: Chris Tuttle, Edinburgh. No. Even from low Earth orbit the Great Wall of China is extremely hard to spot with the naked eye."
+        },
+        {
+          "url": "https://www.britannica.com/question/Can-you-see-the-Great-Wall-of-China-from-space",
+          "title": "Can you see the Great Wall of China from space? | Britannica",
+          "snippet": "You typically can’t see the Great Wall of China from space. A popular myth, the claim was disproved when astronauts stated that the Great Wall of China was not visible with the naked eye from the Moon. Due to its coloration and pollution, the structure is only sometimes visible from low orbit and the International Space Station."
+        },
+        {
+          "url": "https://www.nasa.gov/image-article/great-wall/",
+          "title": "Great Wall - NASA",
+          "snippet": "Apr 2, 2009 · Despite myths to the contrary, the wall isn't visible from the moon, and is difficult or impossible to see from Earth orbit without the high-powered lenses used for this photo."
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-009",
+      "claim_title": "Napoleon was unusually short",
+      "claim_text": "\"Napoleon Bonaparte was unusually short — around 5 feet 2 inches tall.\"",
+      "category": "history",
+      "verdict": "FALSE",
+      "confidence": 95,
+      "verdict_changed": false,
+      "previous_verdict": "FALSE",
+      "new_verdict": "FALSE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "The claim that Napoleon Bonaparte was unusually short and stood around 5 feet 2 inches tall is a well-known historical misconception",
+        "At his autopsy, Napoleon's height was recorded as 5 feet 2 inches in pre-metric French units (\"pieds de roi\")",
+        "Because a French inch (pouce) was longer than an English inch (approximately 2.7 cm versus 2.54 cm), his actual height converts to roughly 5 feet 6 inches to 5 feet 7 inches (around 1.68 m) in standard English measurements",
+        "In early 19th-century France, where the average male height ranged between 5 feet 2 inches and 5 feet 6 inches, Napoleon was of average or slightly above-average stature",
+        "The myth of his diminutive stature was further popularized by British propaganda caricatures (such as those by James Gillray) and his affectionate French nickname, \"le Petit Caporal.\""
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"Napoleon Bonaparte was unusually short — around 5 feet 2 inches tall.\\\"\",\n  \"verification_notes\": \"Check historical records of Napoleon's height in French inches vs English inches. Verify average male height in early 19th century France. Look at accounts from contemporaries and his physician's records. The British caricaturist James Gillray's role in perpetuating the myth is worth examining.\",\n  \"search_results\": \"[1] Was Napoleon Short? | Britannica\\nURL: https://www.britannica.com/story/was-napoleon-short\\nExcerpt: 5 days ago · Although the range may seem short by 21st-century standards, it was typical in the 19th century, when most Frenchmen stood between 5’2” and 5’6” (1.58 and 1.68 meters) tall. Napoleon was thus average or taller, no matter the interpretation.\\n\\n[2] Was Napoleon Short? Origins of the ‘Napoleon Complex’\\nURL: https://www.history.com/articles/napoleon-complex-short\\nExcerpt: Nov 13, 2019 · His supposedly small stature and fiery temper has inspired the term the Napoleon Complex, a popular belief that short men tend to compensate for their lack of height through domineering behavior...\\n\\n[3] Why Was Napoleon Considered Short? The Myth Explained\\nURL: https://historiacorner.com/people/was-napoleon-short/\\nExcerpt: Oct 4, 2026 · Why was Napoleon considered short? French and British units, caricatures, and his nickname turned an average-height emperor into a lasting myth.\\n\\n[4] Was Napoleon Really Short? The Truth Behind the Myth\\nURL: https://mythandmemory.org/military-history/was-napoleon-really-short/\\nExcerpt: Nov 28, 2026 · He was certainly not an unusually short man by the standards of his generation. For a ruler who regularly appeared alongside senior officers and soldiers, however, being average-sized did not necessarily mean looking impressive.\\n\\n[5] Was Napoleon Short? Here’s the Truth About His Height\\nURL: https://www.thecollector.com/how-tall-was-napoleon/\\nExcerpt: Apr 4, 2026 · Contrary to popular belief, Napoleon was not exceptionally short. Recent scholarly estimates place his height between 5’5″ and 5’7″, which was considered average for men of his time.\\n\\n[6] Napoleon was unusually short: False - debunked.info\\nURL: https://debunked.info/terms/napoleon-was-short/\\nExcerpt: Jun 1, 2026 · Napoleon Bonaparte was not unusually short for his era. His recorded height at autopsy was approximately 5 feet 6 or 7 inches by modern measurement, which was average or slightly above average for a 19th-century Frenchman.\"\n}",
+      "raw_response": "{\n  \"verdict\": \"FALSE\",\n  \"confidence\": 95,\n  \"reasoning\": \"The claim that Napoleon Bonaparte was unusually short and stood around 5 feet 2 inches tall is a well-known historical misconception. At his autopsy, Napoleon's height was recorded as 5 feet 2 inches in pre-metric French units (\\\"pieds de roi\\\"). Because a French inch (pouce) was longer than an English inch (approximately 2.7 cm versus 2.54 cm), his actual height converts to roughly 5 feet 6 inches to 5 feet 7 inches (around 1.68 m) in standard English measurements. In early 19th-century France, where the average male height ranged between 5 feet 2 inches and 5 feet 6 inches, Napoleon was of average or slightly above-average stature. The myth of his diminutive stature was further popularized by British propaganda caricatures (such as those by James Gillray) and his affectionate French nickname, \\\"le Petit Caporal.\\\"\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"Napoleon Bonaparte was unusually short — around 5 feet 2 inches tall.\"",
+        "Napoleon was unusually short",
+        "\"Napoleon Bonaparte was unusually short — around 5 feet 2 inches tall.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://www.britannica.com/story/was-napoleon-short",
+          "title": "Was Napoleon Short? | Britannica",
+          "snippet": "5 days ago · Although the range may seem short by 21st-century standards, it was typical in the 19th century, when most Frenchmen stood between 5’2” and 5’6” (1.58 and 1.68 meters) tall. Napoleon was thus average or taller, no matter the interpretation."
+        },
+        {
+          "url": "https://www.history.com/articles/napoleon-complex-short",
+          "title": "Was Napoleon Short? Origins of the ‘Napoleon Complex’",
+          "snippet": "Nov 13, 2019 · His supposedly small stature and fiery temper has inspired the term the Napoleon Complex, a popular belief that short men tend to compensate for their lack of height through domineering behavior..."
+        },
+        {
+          "url": "https://historiacorner.com/people/was-napoleon-short/",
+          "title": "Why Was Napoleon Considered Short? The Myth Explained",
+          "snippet": "Oct 4, 2026 · Why was Napoleon considered short? French and British units, caricatures, and his nickname turned an average-height emperor into a lasting myth."
+        },
+        {
+          "url": "https://mythandmemory.org/military-history/was-napoleon-really-short/",
+          "title": "Was Napoleon Really Short? The Truth Behind the Myth",
+          "snippet": "Nov 28, 2026 · He was certainly not an unusually short man by the standards of his generation. For a ruler who regularly appeared alongside senior officers and soldiers, however, being average-sized did not necessarily mean looking impressive."
+        },
+        {
+          "url": "https://www.thecollector.com/how-tall-was-napoleon/",
+          "title": "Was Napoleon Short? Here’s the Truth About His Height",
+          "snippet": "Apr 4, 2026 · Contrary to popular belief, Napoleon was not exceptionally short. Recent scholarly estimates place his height between 5’5″ and 5’7″, which was considered average for men of his time."
+        },
+        {
+          "url": "https://debunked.info/terms/napoleon-was-short/",
+          "title": "Napoleon was unusually short: False - debunked.info",
+          "snippet": "Jun 1, 2026 · Napoleon Bonaparte was not unusually short for his era. His recorded height at autopsy was approximately 5 feet 6 or 7 inches by modern measurement, which was average or slightly above average for a 19th-century Frenchman."
+        }
+      ]
+    }
+  ],
+  "verdicts_changed": 0,
+  "errors": 0
+}
