@@ -1,0 +1,23 @@
+{
+  "run_id": "run-2026-12-07T181512Z",
+  "started_at": "2026-12-07T18:15:12Z",
+  "finished_at": "2026-12-07T18:16:10Z",
+  "claim_traces": [
+    {
+      "claim_id": "claim-003",
+      "claim_title": "mRNA vaccines alter human DNA",
+      "claim_text": "\"mRNA COVID-19 vaccines alter or permanently change human DNA.\"",
+      "category": "health",
+      "verdict": "FALSE",
+      "new_verdict": "FALSE",
+      "verdict_changed": false,
+      "error": true,
+      "error_detail": "Fact-check failed: API error after retry",
+      "reasoning_steps": [
+        "Re-check failed; kept prior verdict FALSE."
+      ]
+    }
+  ],
+  "verdicts_changed": 0,
+  "errors": 1
+}
