@@ -1,0 +1,80 @@
+{
+  "run_id": "run-2026-12-08T173333Z",
+  "started_at": "2026-12-08T17:33:33Z",
+  "finished_at": "2026-12-08T17:35:26Z",
+  "claim_traces": [
+    {
+      "claim_id": "claim-003",
+      "claim_title": "mRNA vaccines alter human DNA",
+      "claim_text": "\"mRNA COVID-19 vaccines alter or permanently change human DNA.\"",
+      "category": "health",
+      "verdict": "FALSE",
+      "confidence": 98,
+      "verdict_changed": false,
+      "previous_verdict": "FALSE",
+      "new_verdict": "FALSE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "Scientific consensus, along with public health authorities including the CDC, WHO, and NIH, confirms that mRNA COVID-19 vaccines do not alter, integrate into, or permanently change human DNA",
+        "mRNA introduced by the vaccines delivers instructions to ribosomes in the cytoplasm to produce the spike protein; it never enters the cell nucleus where DNA resides, lacks reverse transcriptase necessary to convert RNA to DNA, and naturally degrades rapidly after translation",
+        "Studies frequently cited by misinformation blogs (such as in vitro experiments involving immortalized cancer cell lines) do not demonstrate genomic integration in humans."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"mRNA COVID-19 vaccines alter or permanently change human DNA.\\\"\",\n  \"verification_notes\": \"Consult peer-reviewed molecular biology literature. Check CDC, WHO, and NIH statements. Key mechanism to verify: mRNA cannot be reverse-transcribed into DNA without reverse transcriptase enzyme. Check if any credible peer-reviewed evidence to the contrary has emerged.\",\n  \"search_results\": \"[1] Do mRNA Vaccines Permanently Alter Human DNA, Making You a Genetically Modified Organism? By Brian Simpson\\nURL: /go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNgAnjJjTGXnwD_RwekjfxOSHWO5sWP61_AVN2QQbasR4DInGL2ai1ncWEWNl2IhZKS6m_r_VrD3Tl-HPRtMPjDKzq35e2oZLxnk3xBom8yJn3_H_mGJvs3pHNIy2t3nqdfrxOVRqlaQjP0Ff7LWeMlOo4HwM28v92QMWNTLYTcEmf4IDPyVighF-zXK2pP86lVXowYFj_u3n5wtWvylzhuNyU5X4YCr7hkFJvcnfqeGW0v3IQ5PX1oS1wVUTlnbDk0tYf6EjpBlT0zy_YAuoq2JljmD4xbFBofrgfdFPBaqDXM9G6zU3jzJ3Y3A-0uX9EWGSpn54jpnPMPK_KlVGo1wE\\nExcerpt: A new study by MIT and Harvard scientists demonstrates that segments of the RNA from the coronavirus itself are most likely becoming a permanent fixture in human DNA.\\n\\n[2] No, the Moderna and Pfizer RNA vaccines for COVID-19 will not “permanently alter your DNA” | Science-Based Medicine\\nURL: /go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNgcK53KClSRU2pgOqAwKHp31IjVZQhu9qbTV7auwOlPSmwoeJAQVlT2HcfbeqwFEUMLSTTFRnZIrif9dwx3KGLWRoPC77s6uyHwYj-ozkEkfBMN2KpD5GOSooRU1SbP2ZpJN4llMqH4HCJRZjvLzeTqfRzUJfYgdWFTrlbJsEbNS_ghk9TpodphFEqXCjcttmvhKfHl-iFgiJ-hRiRF83VsohV3sRM0IFgfIniIL5DgreViyjkhOPAQ\\nExcerpt: December 2, 2020 - mRNA like that found in the Pfizer/BioNTech and Moderna vaccines simply can’t alter your DNA.\\n\\n[3] The return of the revenge of COVID-19 mRNA vaccines permanently alter your DNA and lab leak – Science Based Medicine | Prometheism Transhumanism Post Humanism\\nURL: /go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNgu5tn073znX0n9_6r6VL-EPany6HPZIkmAVH15bP0PLTD-YZnU2YsNdedGy14vY51NET8GxHGWB_2c4E3rfvuyvQohmO_YDqHlpSnb8ILBozRr0wl4PXgqjYeYyKqM1mLsz5lcYYQ6trDEkS_JSUs95QmQ07HF7vLQXIQyDy-Ik6nO5nu8ZWbLJoiPMKpKSLRP0Qu1G9UE_k3y4I8TsyAyOGOxlM3pP0UVAYW-AO9G-TMx732uwkQjrBsWvNPJ1DFaIfl1C9jnEoE_asioRb1FpiEjtEUczkcwt2ixeI121_mHerql6jcwNeJeitpRcAAF67GqGezDpVUOWuV87jq8jZQq6umRFCfxNnjfGgVujPyU_cwGguaTrEER7PfiyIxw1nER0M\\nExcerpt: …return of the revenge of the antivaccine lie that mRNA-based COVID-19 vaccines permanently alter your DNA (they dont, nor do they hack the software of life, nor are they really gene therapy) this time…\\n\\n[4] Return of the revenge of the COVID vaccine \\\"spike\\\" in your DNA - RESPECTFUL INSOLENCE\\nURL: /go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNhMUDwlINN2pUdJSgdSgUFM-TJqjNnqhlFQ6n8e6zkCC69bT2MpAvE1jUIEfPqlXh9nzwI05nsyFXsXyBc6A-pTgXHY5vGhlvPWHX52aKtwb8LaJ59ha8fEblJ3YRfW1FUpV_D5tQ4fTu7ARiBHdRajFDq9B3j7KLA-WnamboTGuoA-zWnkuiR_UBeVvezzJQvpzkCH2rHungQG884mH8kYRE0QQ\\nExcerpt: March 9, 2022 - …of the antivaccine lie that mRNA-based COVID-19 vaccines “permanently alter your DNA” (they don’t, nor do they “hack the…\\n\\n[5] Genetic bombshell! COVID-19 vaccines change the human genome | SGT Report\\nURL: /go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNhXOBuw5KzuUSGFLhzWDWDVZuqO529s54fRCluHz29Z_xxrNienOG2mHebnv5prMICeeXmJ4-Y-K5PmGBj7w28G4S8YF_wm2CE-R2l9fNZs6nCtZwzuucVUpm_7zou5iFTUHkWbMvYQdgXP0P2lnKpUl7YkEaahVZrPKnWhpAlWy5aTcVFJlTkd0rfEZBFcnLQPTuWJNKDG1zSME5o_4pOypjV5bPcMILEezlYrG_S8kwEA4\\nExcerpt: Data from Malmö, Sweden, Hennigsdorf, Germany, and Dallas, Texas, are all arriving at the same conclusion — sadly, both Pfizer and Moderna do permanently alter DNA via reverse transcription.\\n\\n[6] Pfizer’s Vaccine overwrites human DNA with new genetic code. They Told Us It Could Never Happen: Peer Reviewed Research - ROUTE 66 POST\\nURL: /go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNhrLxB4LZz8PPo-RfgTCsROi1Fzv1wzKVgYb8AWVHzqEi3J9rs-PtmG5Jw5BSQ6PUlNvZ9U8ida5QqxtGGsAkV1fzSbn6C6_pM7UP-hLg1ArHvTPH91qNDmY974PKGi9m5YIQfLhAdPrP2rMI6i0r4h0iWPjPK_fZ38wr3TbJ7RoHAb9TXkNf6phI403USAU5ZIBLqIvyDY15F9nc7Y3D0Sk5tWGUt_egpTsA0CD43u2MwSsJ\\nExcerpt: May 31, 2023 - Further, a MIT & Harvard Study also suggests mRNA vaccine permanently alter DNA after all. To be clear the vaccine alters and rewrites your DNA. The Vaccine changes your DNA makeup.\"\n}",
+      "raw_response": "{\n  \"verdict\": \"FALSE\",\n  \"confidence\": 98,\n  \"reasoning\": \"Scientific consensus, along with public health authorities including the CDC, WHO, and NIH, confirms that mRNA COVID-19 vaccines do not alter, integrate into, or permanently change human DNA. mRNA introduced by the vaccines delivers instructions to ribosomes in the cytoplasm to produce the spike protein; it never enters the cell nucleus where DNA resides, lacks reverse transcriptase necessary to convert RNA to DNA, and naturally degrades rapidly after translation. Studies frequently cited by misinformation blogs (such as in vitro experiments involving immortalized cancer cell lines) do not demonstrate genomic integration in humans.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"mRNA COVID-19 vaccines alter or permanently change human DNA.\"",
+        "mRNA vaccines alter human DNA",
+        "\"mRNA COVID-19 vaccines alter or permanently change human DNA.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "/go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNgAnjJjTGXnwD_RwekjfxOSHWO5sWP61_AVN2QQbasR4DInGL2ai1ncWEWNl2IhZKS6m_r_VrD3Tl-HPRtMPjDKzq35e2oZLxnk3xBom8yJn3_H_mGJvs3pHNIy2t3nqdfrxOVRqlaQjP0Ff7LWeMlOo4HwM28v92QMWNTLYTcEmf4IDPyVighF-zXK2pP86lVXowYFj_u3n5wtWvylzhuNyU5X4YCr7hkFJvcnfqeGW0v3IQ5PX1oS1wVUTlnbDk0tYf6EjpBlT0zy_YAuoq2JljmD4xbFBofrgfdFPBaqDXM9G6zU3jzJ3Y3A-0uX9EWGSpn54jpnPMPK_KlVGo1wE",
+          "title": "Do mRNA Vaccines Permanently Alter Human DNA, Making You a Genetically Modified Organism? By Brian Simpson",
+          "snippet": "A new study by MIT and Harvard scientists demonstrates that segments of the RNA from the coronavirus itself are most likely becoming a permanent fixture in human DNA."
+        },
+        {
+          "url": "/go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNgcK53KClSRU2pgOqAwKHp31IjVZQhu9qbTV7auwOlPSmwoeJAQVlT2HcfbeqwFEUMLSTTFRnZIrif9dwx3KGLWRoPC77s6uyHwYj-ozkEkfBMN2KpD5GOSooRU1SbP2ZpJN4llMqH4HCJRZjvLzeTqfRzUJfYgdWFTrlbJsEbNS_ghk9TpodphFEqXCjcttmvhKfHl-iFgiJ-hRiRF83VsohV3sRM0IFgfIniIL5DgreViyjkhOPAQ",
+          "title": "No, the Moderna and Pfizer RNA vaccines for COVID-19 will not “permanently alter your DNA” | Science-Based Medicine",
+          "snippet": "December 2, 2020 - mRNA like that found in the Pfizer/BioNTech and Moderna vaccines simply can’t alter your DNA."
+        },
+        {
+          "url": "/go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNgu5tn073znX0n9_6r6VL-EPany6HPZIkmAVH15bP0PLTD-YZnU2YsNdedGy14vY51NET8GxHGWB_2c4E3rfvuyvQohmO_YDqHlpSnb8ILBozRr0wl4PXgqjYeYyKqM1mLsz5lcYYQ6trDEkS_JSUs95QmQ07HF7vLQXIQyDy-Ik6nO5nu8ZWbLJoiPMKpKSLRP0Qu1G9UE_k3y4I8TsyAyOGOxlM3pP0UVAYW-AO9G-TMx732uwkQjrBsWvNPJ1DFaIfl1C9jnEoE_asioRb1FpiEjtEUczkcwt2ixeI121_mHerql6jcwNeJeitpRcAAF67GqGezDpVUOWuV87jq8jZQq6umRFCfxNnjfGgVujPyU_cwGguaTrEER7PfiyIxw1nER0M",
+          "title": "The return of the revenge of COVID-19 mRNA vaccines permanently alter your DNA and lab leak – Science Based Medicine | Prometheism Transhumanism Post Humanism",
+          "snippet": "…return of the revenge of the antivaccine lie that mRNA-based COVID-19 vaccines permanently alter your DNA (they dont, nor do they hack the software of life, nor are they really gene therapy) this time…"
+        },
+        {
+          "url": "/go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNhMUDwlINN2pUdJSgdSgUFM-TJqjNnqhlFQ6n8e6zkCC69bT2MpAvE1jUIEfPqlXh9nzwI05nsyFXsXyBc6A-pTgXHY5vGhlvPWHX52aKtwb8LaJ59ha8fEblJ3YRfW1FUpV_D5tQ4fTu7ARiBHdRajFDq9B3j7KLA-WnamboTGuoA-zWnkuiR_UBeVvezzJQvpzkCH2rHungQG884mH8kYRE0QQ",
+          "title": "Return of the revenge of the COVID vaccine \"spike\" in your DNA - RESPECTFUL INSOLENCE",
+          "snippet": "March 9, 2022 - …of the antivaccine lie that mRNA-based COVID-19 vaccines “permanently alter your DNA” (they don’t, nor do they “hack the…"
+        },
+        {
+          "url": "/go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNhXOBuw5KzuUSGFLhzWDWDVZuqO529s54fRCluHz29Z_xxrNienOG2mHebnv5prMICeeXmJ4-Y-K5PmGBj7w28G4S8YF_wm2CE-R2l9fNZs6nCtZwzuucVUpm_7zou5iFTUHkWbMvYQdgXP0P2lnKpUl7YkEaahVZrPKnWhpAlWy5aTcVFJlTkd0rfEZBFcnLQPTuWJNKDG1zSME5o_4pOypjV5bPcMILEezlYrG_S8kwEA4",
+          "title": "Genetic bombshell! COVID-19 vaccines change the human genome | SGT Report",
+          "snippet": "Data from Malmö, Sweden, Hennigsdorf, Germany, and Dallas, Texas, are all arriving at the same conclusion — sadly, both Pfizer and Moderna do permanently alter DNA via reverse transcription."
+        },
+        {
+          "url": "/go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNhrLxB4LZz8PPo-RfgTCsROi1Fzv1wzKVgYb8AWVHzqEi3J9rs-PtmG5Jw5BSQ6PUlNvZ9U8ida5QqxtGGsAkV1fzSbn6C6_pM7UP-hLg1ArHvTPH91qNDmY974PKGi9m5YIQfLhAdPrP2rMI6i0r4h0iWPjPK_fZ38wr3TbJ7RoHAb9TXkNf6phI403USAU5ZIBLqIvyDY15F9nc7Y3D0Sk5tWGUt_egpTsA0CD43u2MwSsJ",
+          "title": "Pfizer’s Vaccine overwrites human DNA with new genetic code. They Told Us It Could Never Happen: Peer Reviewed Research - ROUTE 66 POST",
+          "snippet": "May 31, 2023 - Further, a MIT & Harvard Study also suggests mRNA vaccine permanently alter DNA after all. To be clear the vaccine alters and rewrites your DNA. The Vaccine changes your DNA makeup."
+        }
+      ]
+    }
+  ],
+  "verdicts_changed": 0,
+  "errors": 0
+}
