@@ -3,9 +3,9 @@
   "claim_id": "claim-011",
   "verdict": "FALSE",
   "confidence": 95,
-  "last_checked_at": "2026-12-02T01:04:49Z",
+  "last_checked_at": "2026-12-09T19:54:32Z",
   "last_changed_at": "2026-07-10T09:35:32Z",
-  "run_id": "run-2026-12-02T005910Z",
+  "run_id": "run-2026-12-09T195159Z",
   "sources": [
     {
       "url": "https://en.wikipedia.org/wiki/Monosodium_glutamate",
@@ -48,15 +48,15 @@
       "excerpt": "March 8, 1969 cover Chinese Restaurant syndrome varies —.21 Science, [researchers] report “evidence that it"
     },
     {
-      "url": "https://www.sciencehistory.org/stories/magazine/the-rotten-science-behind-the-msg-scare/",
-      "title": "The Rotten Science Behind the MSG Scare | Science History Institute",
-      "domain": "sciencehistory.org",
+      "url": "https://zoe.com/learn/msg",
+      "title": "MSG: All You Need To Know",
+      "domain": "zoe.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "As a result, the panic over Chinese Restaurant Syndrome kept building and building. Ralph Nader"
+      "excerpt": "One of the most common concerns about MSG is that it might cause headaches. However,"
     }
   ],
-  "reasoning": "The claim that monosodium glutamate (MSG) causes headaches, numbness, and other symptoms associated with \"Chinese restaurant syndrome\" is a scientifically debunked misconception. Health authorities worldwide, including the U.S. Food and Drug Administration (FDA) and the World Health Organization (WHO), classify MSG as \"generally recognized as safe\" (GRAS). Decades of rigorous, double-blind, placebo-controlled studies have consistently failed to establish a causal relationship between dietary MSG consumption and these reported symptoms. The term originated from an anecdotal letter to the New England Journal of Medicine in 1968 rather than peer-reviewed clinical research.",
+  "reasoning": "The claim that monosodium glutamate (MSG) causes headaches, numbness, and other symptoms associated with so-called \"Chinese restaurant syndrome\" is a well-documented myth. The U.S. Food and Drug Administration (FDA) designates MSG as \"generally recognized as safe\" (GRAS). Decades of rigorous, double-blind, placebo-controlled scientific studies have consistently failed to establish a causal relationship between dietary MSG intake and these reported adverse symptoms. The concept largely originated from an anecdotal 1968 letter to the New England Journal of Medicine rather than controlled clinical evidence.",
   "verdict_history": [
     {
       "verdict": "MISLEADING",
@@ -201,6 +201,12 @@
       "confidence": 95,
       "checked_at": "2026-11-15T13:29:05Z",
       "run_id": "run-2026-11-15T131954Z"
+    },
+    {
+      "verdict": "FALSE",
+      "confidence": 95,
+      "checked_at": "2026-12-02T01:04:49Z",
+      "run_id": "run-2026-12-02T005910Z"
     }
   ],
   "agent_flags": {
