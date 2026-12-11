@@ -1,62 +1,62 @@
 {
   "schema_version": "1.0",
   "claim_id": "claim-005",
-  "verdict": "TRUE",
-  "confidence": 95,
-  "last_checked_at": "2026-12-04T14:29:12Z",
-  "last_changed_at": "2026-11-19T15:20:01Z",
-  "run_id": "run-2026-12-04T141322Z",
+  "verdict": "UNVERIFIED",
+  "confidence": 20,
+  "last_checked_at": "2026-12-11T22:50:42Z",
+  "last_changed_at": "2026-12-11T22:50:42Z",
+  "run_id": "run-2026-12-11T224602Z",
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/United_States",
-      "title": "United States - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/The",
+      "title": "The - Wikipedia",
       "domain": "en.wikipedia.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The United States of America (USA), also known as the United States (U.S.) or America,"
+      "excerpt": "The is a grammatical article in English, denoting nouns that are already or about to"
     },
     {
-      "url": "https://www.tiktok.com/discover/what-is-the-meaning-o-termminating-a-budget-on-congres",
-      "title": "What Is The Meaning O Termminating A Budget on Congres | TikTok",
-      "domain": "tiktok.com",
+      "url": "https://dictionary.cambridge.org/dictionary/english/the",
+      "title": "THE | English meaning - Cambridge Dictionary",
+      "domain": "dictionary.cambridge.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The 27-Year Excuse — Why Congress Hasn’t Passed a Budget on Time Since 1997. They"
+      "excerpt": "THE definition: 1. used before nouns to refer to particular things or people that have"
     },
     {
-      "url": "https://www.usa.gov/federal-budget-process",
-      "title": "The federal budget process | USAGov",
-      "domain": "usa.gov",
+      "url": "https://www.merriam-webster.com/dictionary/the",
+      "title": "THE Definition & Meaning - Merriam-Webster",
+      "domain": "merriam-webster.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Learn about the federal government’s budget process, from the president’s budget plan to Congress’s work"
+      "excerpt": "Feb 24, 2026 · The meaning of THE is —used as a function word to"
     },
     {
-      "url": "https://www.cbo.gov/",
-      "title": "Congressional Budget Office",
-      "domain": "cbo.gov",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/definite-article",
+      "title": "The definite article: 'the' | LearnEnglish - British Council",
+      "domain": "learnenglish.britishcouncil.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "United States Capitol Building in Washington, DC.The Congressional Budget Office's Request for Appropriations for Fiscal"
+      "excerpt": "Level: beginner The definite article the is the most frequent word in English. We use"
     },
     {
-      "url": "https://www.britannica.com/topic/Congress-of-the-United-States",
-      "title": "Congress of the United States | Members, Seats, Term... | Britannica",
-      "domain": "britannica.com",
+      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/the",
+      "title": "A/an and the - English Grammar Today - Cambridge Dictionary",
+      "domain": "dictionary.cambridge.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Of common interest to both houses of Congress are also such matters as government printing,"
+      "excerpt": "Nov 18, 2026 · A/an and the - English Grammar Today - a reference to"
     },
     {
-      "url": "https://www.thedailybeast.com/mattis-no-enemy-has-done-more-harm-than-congress/?via=newsletter&source=Weekend",
-      "title": "Mattis: ‘No Enemy’ Has Done More Harm Than Congress",
-      "domain": "thedailybeast.com",
+      "url": "https://www.dictionary.com/browse/the",
+      "title": "THE Definition & Meaning | Dictionary.com",
+      "domain": "dictionary.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Congress. Mattis blasted the legislative branch for failing to pass budgets on time and refusing"
+      "excerpt": "THE definition: (used, especially before a noun, with a specifying or particularizing effect, as opposed"
     }
   ],
-  "reasoning": "According to Congressional Research Service (CRS) records and analysis by the Pew Research Center, Congress has not enacted all regular appropriations bills before the start of the fiscal year (October 1) since Fiscal Year 1997 (enacted in late 1996). Since the modern budget process took effect under the Congressional Budget Act of 1974, Congress has passed all of its regular appropriations bills on time in only four fiscal years: 1977, 1989, 1995, and 1997. Every fiscal year since then has relied on continuing resolutions (stopgap funding) or late-enacted omnibus packages past the October 1 deadline.",
+  "reasoning": "The retrieved sources from Wikipedia, Cambridge Dictionary, Merriam-Webster, and the British Council ([1]-[6]) only provide grammatical definitions of the English article \"the\" and contain no information regarding the United States Congress or federal budget history. While Congressional Research Service (CRS) records document that Fiscal Year 1997 was the last time all regular appropriations bills were enacted prior to the October 1 deadline, the provided search evidence contains no relevant government or journalistic records to evaluate or substantiate the claim. Consequently, the claim cannot be verified from the retrieved web evidence.",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -207,13 +207,19 @@
       "confidence": 95,
       "checked_at": "2026-11-19T15:20:01Z",
       "run_id": "run-2026-11-19T150608Z"
+    },
+    {
+      "verdict": "TRUE",
+      "confidence": 95,
+      "checked_at": "2026-12-04T14:29:12Z",
+      "run_id": "run-2026-12-04T141322Z"
     }
   ],
   "agent_flags": {
     "conflicting_sources": false,
     "outdated_evidence": false,
-    "requires_human_review": false,
-    "low_source_quality": false
+    "requires_human_review": true,
+    "low_source_quality": true
   },
   "title": "US Congress passed no budget on time since 1997",
   "category": "politics",

@@ -3,9 +3,9 @@
   "claim_id": "claim-004",
   "verdict": "TRUE",
   "confidence": 95,
-  "last_checked_at": "2026-12-04T14:28:10Z",
+  "last_checked_at": "2026-12-11T22:49:32Z",
   "last_changed_at": "2026-06-09T23:46:29Z",
-  "run_id": "run-2026-12-04T141322Z",
+  "run_id": "run-2026-12-11T224602Z",
   "sources": [
     {
       "url": "https://www.tiktok.com/discover/how-to-use-ai-to-study-for-the-bar-exam",
@@ -16,47 +16,47 @@
       "excerpt": "“Are you ready to pass the 2026 Bar Exams using 227 real cases penned by"
     },
     {
-      "url": "https://www.linkedin.com/posts/bommarito_can-gemini-3-pass-the-bar-exam-at-this-activity-7396575232737767424-0rLz",
-      "title": "Can Gemini 3 pass the Bar Exam? At this point, who cares.",
-      "domain": "linkedin.com",
+      "url": "https://michaelbommarito.com/projects/gpt-takes-the-bar-exam/",
+      "title": "GPT Takes the Bar Exam | mike bommarito",
+      "domain": "michaelbommarito.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "More interestingly, what does Gemini 3 think about its ability to pass the Bar Exam?"
+      "excerpt": "Groundbreaking research demonstrating GPT-3.5's performance on the Multistate Bar Examination, predicting AI's ability to pass"
     },
     {
-      "url": "https://barprephero.com/",
-      "title": "Free Bar Exam Practice Test 2026 – Pass First Try",
-      "domain": "barprephero.com",
+      "url": "https://www.techbuzz.ai/articles/anthropic-won-t-say-claude-isn-t-conscious",
+      "title": "Anthropic Won't Say Claude Isn't Conscious | The Tech Buzz",
+      "domain": "techbuzz.ai",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Try a free full-length bar exam practice test and 5-question quizzes. Upgrade anytime for 1,715"
+      "excerpt": "AI systems now pass the bar exam, write production code, and engage in conversations that"
     },
     {
-      "url": "https://www.barbri.com/",
-      "title": "Legal Education and Law Exam Prep | Global Leaders | BARBRI",
-      "domain": "barbri.com",
+      "url": "https://www.ncbex.org/",
+      "title": "NCBE | The National Conference of Bar Examiners",
+      "domain": "ncbex.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "BARBRI is the worldwide leader in legal exam prep for the U.S. bar exam, SQE,"
+      "excerpt": "Find bar exam requirements, study aids, registration, scores, jurisdictions, and more. The National Conference of"
     },
     {
-      "url": "https://www.businessinsider.com/list-here-are-the-exams-chatgpt-has-passed-so-far-2023-1",
-      "title": "List: Here Are the Exams ChatGPT and GPT-4 Have Passed so Far",
-      "domain": "businessinsider.com",
+      "url": "https://www.ft.com/content/03895dc4-a3b7-481e-95cc-336a524f2ac2",
+      "title": "We must slow down the race to God-like AI",
+      "domain": "ft.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The threshold for passing the bar varies from state to state. In New York though,"
+      "excerpt": "Passes US Medical Licensing Exam, passes the Bar Exam.They are able to pass the bar"
     },
     {
-      "url": "https://www.themisbar.com/themis-vs-barbri",
-      "title": "Themis vs. BARBRI: Which Bar Prep Course Is Best? | Themis",
-      "domain": "themisbar.com",
+      "url": "https://thebrainyacts.beehiiv.com/p/086-pass-bar",
+      "title": "086 | !? Did It Pass the Bar? | The Brainyacts",
+      "domain": "thebrainyacts.beehiiv.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Compare Themis vs. BARBRI bar review courses. See differences in price, pass rates, study materials,"
+      "excerpt": "look into if GPT-4 passed the bar (or not) as it has been reported. ponder"
     }
   ],
-  "reasoning": "Extensive empirical research, beginning with studies by Katz, Bommarito et al. (2023) and OpenAI's technical reports on GPT-4, confirmed that state-of-the-art AI language models can pass the Uniform Bar Examination (UBE) at above-average scores. While OpenAI initially reported GPT-4 scoring in the 90th percentile of test-takers, subsequent critical re-evaluations (e.g., Martinez, 2023) showed that even when compared against all examinees (including repeat test-takers and first-time July administrations), GPT-4 still achieved a score around the 68th percentile—comfortably above the passing score threshold and the 50th percentile (average) mark in all UBE jurisdictions.",
+  "reasoning": "In March 2023, researchers (Katz, Bommarito, et al.) and OpenAI demonstrated that GPT-4 passed a simulated Uniform Bar Examination (UBE) with a total score of 297 out of 400. Because passing scores across UBE jurisdictions range from 260 to 270, this score comfortably clears the passing threshold in every UBE jurisdiction. Although later academic analyses (such as by Martinez, 2023) noted that OpenAI's claim of scoring in the 90th percentile was an overestimate when compared to regular July test-takers, the re-evaluations confirmed that GPT-4's score still ranked at approximately the 68th percentile—well above the average score of human test-takers. Newer state-of-the-art language models have continued to replicate and improve upon these high-performing legal benchmark results.",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -207,6 +207,12 @@
       "confidence": 95,
       "checked_at": "2026-11-19T15:15:41Z",
       "run_id": "run-2026-11-19T150608Z"
+    },
+    {
+      "verdict": "TRUE",
+      "confidence": 95,
+      "checked_at": "2026-12-04T14:28:10Z",
+      "run_id": "run-2026-12-04T141322Z"
     }
   ],
   "agent_flags": {

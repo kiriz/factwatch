@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "claim_id": "claim-013",
   "verdict": "DISPUTED",
-  "confidence": 85,
-  "last_checked_at": "2026-12-04T14:20:39Z",
+  "confidence": 90,
+  "last_checked_at": "2026-12-11T22:47:18Z",
   "last_changed_at": "2026-11-08T12:56:44Z",
-  "run_id": "run-2026-12-04T141322Z",
+  "run_id": "run-2026-12-11T224602Z",
   "sources": [
     {
       "url": "https://collegeessay.org/blog/inside-collegeessay/model-papers-vs-plagiarism",
@@ -13,15 +13,7 @@
       "domain": "collegeessay.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "2. Student uses the model’s thesis: “Excessive social media use causes depression and anxiety in"
-    },
-    {
-      "url": "https://missionprephealthcare.com/mental-health-resources/depression/social-media-linked-to-teen-depression/",
-      "title": "Social Media: Cause of Depression for Teens? Learn More",
-      "domain": "missionprephealthcare.com",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "Learn about the social media cause of depression for teens, including the risks of social"
+      "excerpt": "Learn the real difference between model papers and plagiarism. Understand ethical use, avoid academic misconduct,"
     },
     {
       "url": "https://www.npr.org/sections/health-shots/2023/04/25/1171773181/social-media-teens-mental-health",
@@ -32,39 +24,47 @@
       "excerpt": "Is social media causing the mental health challenges? Finally, research can answer that question.Murky picture"
     },
     {
+      "url": "https://missionprephealthcare.com/mental-health-resources/depression/causes-and-risk-factors/",
+      "title": "Causes of Depression in Teens: Risk Factors & More",
+      "domain": "missionprephealthcare.com",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "All teenagers face a variety of challenges every day: school and peer pressure, changing hormones"
+    },
+    {
       "url": "https://childmind.org/article/how-using-social-media-affects-teenagers/",
       "title": "Effects of Social Media on Teenagers' Mental... - Child Mind Institute",
       "domain": "childmind.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "How does social media affect teens?Social media affects social skills by replacing some of kids’"
+      "excerpt": "How does social media affect teenagers’ mental health? Social media affects teenagers’ mental health negatively"
     },
     {
-      "url": "https://eng110michael.commons.gc.cuny.edu/social-media-and-mental-illness/",
-      "title": "Social Media And Mental Illness | ENG 110: Mapping New York City",
-      "domain": "eng110michael.commons.gc.cuny.edu",
+      "url": "https://www.newportacademy.com/resources/well-being/effect-of-social-media-on-teenagers/",
+      "title": "Effects of Social Media on Teens: A Complete Guide",
+      "domain": "newportacademy.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Young teenagers tend to feed their brain with unnecessary information from the media and that"
+      "excerpt": "How does social media affect teenagers? Discover the negative impact of social media on adolescents"
     },
     {
-      "url": "https://famisafe.wondershare.com/blog/social-media-link-to-depression.html",
-      "title": "Negative effects of social media for kids",
-      "domain": "famisafe.wondershare.com",
+      "url": "https://www.psypost.org/scientists-expected-social-media-to-link-to-teen-depression-and-anxiety-alike-it-didnt/",
+      "title": "Scientists expected social media to link to teen depression and...",
+      "domain": "psypost.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Does social media cause depression? A recent study concluded that there could be a link"
+      "excerpt": "The findings point to loss of control over social media habits, and to a teenager’s"
     },
     {
-      "url": "https://www.theguardian.com/media/2026/mar/22/study-children-social-media-anxiety-depression",
-      "title": "Study links children’s social media use with anxiety and depression...",
-      "domain": "theguardian.com",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10476631/",
+      "title": "The Impact of Social Media on the Mental Health of Adolescents and...",
+      "domain": "pmc.ncbi.nlm.nih.gov",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Children who are on social media for more than three hours a day are more"
+      "excerpt": "Nowadays, teenagers' use of social media is one of their most apparent characteristics. Being socially"
     }
   ],
-  "reasoning": "The claim that social media use directly causes depression and anxiety in teenagers is an ongoing scientific debate characterized by correlation rather than established direct causation. Prominent researchers such as Jonathan Haidt and Jean Twenge argue that the timing of social media adoption and certain experimental/longitudinal studies suggest a causal relationship, particularly via sleep deprivation, upward social comparison, and cyberbullying. However, extensive systematic reviews and researchers like Amy Orben and Andrew Przybylski have demonstrated that observed associations are generally very small (explaining less than 1% of variance in well-being), often bi-directional (e.g., adolescents with pre-existing distress may turn to social media more frequently), and heavily dependent on specific usage patterns (passive scrolling versus active communication) rather than mere screen time. Because scientific literature remains divided on whether a definitive causal link exists, stating causation as a proven blanket fact is disputed.",
+  "reasoning": "The claim that social media use directly causes depression and anxiety in teenagers is a subject of ongoing scientific and academic dispute. While numerous cross-sectional and longitudinal studies document an association between high screen/social media time and poorer adolescent mental health, establishing a direct causal relationship remains controversial among researchers. Proponents of a causal link (such as psychologists Jonathan Haidt and Jean Twenge) argue that experimental detoxes, cohort timing, and longitudinal data point to social media as a primary contributor to rising adolescent mood disorders. Conversely, researchers such as Amy Orben and Andrew Przybylski have demonstrated through large-scale specification-curve analyses that the overall statistical effect sizes are tiny, often practically negligible, and that observational studies cannot easily disentangle causation from reverse causality (e.g., unhappy adolescents spending more time online) or confounding factors like sleep disruption and pre-existing vulnerabilities. Major scientific and public health bodies, including the American Psychological Association (APA) and the U.S. Surgeon General, note that social media is not inherently beneficial or harmful; rather, its impact depends heavily on individual predispositions, pre-existing mental health, and the nature of usage (passive consumption vs. active social connection).",
   "verdict_history": [
     {
       "verdict": "DISPUTED",
@@ -209,6 +209,12 @@
       "confidence": 85,
       "checked_at": "2026-11-15T13:29:41Z",
       "run_id": "run-2026-11-15T131954Z"
+    },
+    {
+      "verdict": "DISPUTED",
+      "confidence": 85,
+      "checked_at": "2026-12-04T14:20:39Z",
+      "run_id": "run-2026-12-04T141322Z"
     }
   ],
   "agent_flags": {
