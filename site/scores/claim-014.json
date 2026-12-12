@@ -2,61 +2,61 @@
   "schema_version": "1.0",
   "claim_id": "claim-014",
   "verdict": "TRUE",
-  "confidence": 95,
-  "last_checked_at": "2026-12-05T15:14:23Z",
+  "confidence": 100,
+  "last_checked_at": "2026-12-12T21:29:05Z",
   "last_changed_at": "2026-06-09T23:47:39Z",
-  "run_id": "run-2026-12-05T150507Z",
+  "run_id": "run-2026-12-12T212728Z",
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/The",
-      "title": "The - Wikipedia",
-      "domain": "en.wikipedia.org",
+      "url": "/go/v1/AfFKYwwtq-Buax28YAEEB-0MtuMGytzs0sagN_nSgQkEXg9BAH4-gpBvAEJmZxaA1UimNK0xT16syTEc7tHMvFZkpRATlClwVw7zQpvQ7ui3jsfkviFADDN53m55iFMGqel6LHtNzDCWMz_pzsUeVcKpGiuAJNmleVu0t1cWTTC1JBvXekj7IdIT8Qbk1U6p-74abp6WTf7FPux-iZgh-PargSowjZYKGdg2bFapap_2ZG1q58JwPEa5H-un6YSQWq4Zc1KQgva1eAnaFSdj7ExWrQJCJDaeKe5d84773QAwCkOkoaTnYfs7Sh1VinLRX8BMYcz8mOkb6vF3-ERHrBmv8veoSVeVW4MQdDS1QfH3YSW2u_WVVU_MhLI_3JARfPGlmoRNt1PrBtT3aY5JOTwx3sBuU0_Mg5TGArYpxLRbfBmkjxA0FiLOZRBuMtL9uw8xK8QlkuzzNrMemrmQQXIhjgB-qHkhWi5Eu1RCuVtgeFYE",
+      "title": "Flexi answers - If the moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year, how might this affect total solar eclipses in the future? Can you explain your reasoning? | CK-12 Foundation",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The is a grammatical article in English, denoting nouns that are already or about to"
+      "excerpt": "September 11, 2025 - Over time, this could mean that the moon will no longer"
     },
     {
-      "url": "https://www.merriam-webster.com/dictionary/the",
-      "title": "THE Definition & Meaning - Merriam-Webster",
-      "domain": "merriam-webster.com",
+      "url": "https://www.tiktok.com/discover/why-is-the-moon-moving-away-from-earth",
+      "title": "Why Is The Moon Moving Away from Earth | TikTok",
+      "domain": "tiktok.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Feb 24, 2026 · The meaning of THE is —used as a function word to"
+      "excerpt": "The earth is leaving moon #shorts #The Moon is slowly moving away from Earth at"
     },
     {
-      "url": "https://dictionary.cambridge.org/dictionary/english/the",
-      "title": "THE | English meaning - Cambridge Dictionary",
-      "domain": "dictionary.cambridge.org",
+      "url": "https://studyfinds.org/moon-not-geologically-dead/",
+      "title": "Moon not 'geologically dead world' after all. Why that might be a prob...",
+      "domain": "studyfinds.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "THE definition: 1. used before nouns to refer to particular things or people that have"
+      "excerpt": "Additionally, the Moon is slowly moving away from Earth at a rate of about 3.8"
     },
     {
-      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/definite-article",
-      "title": "The definite article: 'the' | LearnEnglish - British Council",
-      "domain": "learnenglish.britishcouncil.org",
+      "url": "https://www.slideshare.net/slideshow/blue-and-purple-illustrated-night-sky-group-project-presentation_20260114_190602_0000-pptx/285816069",
+      "title": "Blue and Purple Illustrated Night Sky Group Project...",
+      "domain": "slideshare.net",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Level: beginner The definite article the is the most frequent word in English. We use"
+      "excerpt": "INTERESTING FACTS •The moon is slowly moving away from earth at a rate of about"
     },
     {
-      "url": "https://www.dictionary.com/browse/the",
-      "title": "THE Definition & Meaning | Dictionary.com",
-      "domain": "dictionary.com",
+      "url": "https://brainly.com/question/36789563",
+      "title": "[FREE] Is the moon long-lasting? - brainly.com",
+      "domain": "brainly.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "THE definition: (used, especially before a noun, with a specifying or particularizing effect, as opposed"
+      "excerpt": "Orbital Changes: The Moon is slowly moving away from Earth at a rate of about"
     },
     {
-      "url": "https://www.grammarly.com/blog/parts-of-speech/the-part-of-speech/",
-      "title": "What Part of Speech Is the Word “The”? | Grammarly",
-      "domain": "grammarly.com",
+      "url": "https://fliphtml5.com/ulbvw/agrm/The_moon/",
+      "title": "The moon - Flipbook by y5fliphtml5 Flip Book Year... | FlipHTML5",
+      "domain": "fliphtml5.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Jan 12, 2024 · The is the most commonly used word in the English language,"
+      "excerpt": "Read The moon from y5fliphtml5 Flip Book Year 5 Third Account here.similar to the scent."
     }
   ],
-  "reasoning": "Although the provided search results contain irrelevant dictionary entries for the word \"the,\" it is a well-established scientific fact verified by NASA and the Lunar Laser Ranging (LLR) experiment that the Moon is moving away from Earth at a rate of approximately 3.8 centimeters (about 1.5 inches) per year. This recession occurs because tidal friction causes Earth's tidal bulges to lead the Moon in its orbit, exerting a gravitational torque that transfers rotational angular momentum from Earth to the Moon, boosting it into a slightly higher orbit.",
+  "reasoning": "The claim is accurate and scientifically well-established. Data collected since the Apollo missions using Lunar Laser Ranging (bouncing lasers off retroreflectors placed on the lunar surface) confirms that the Moon is receding from Earth at a rate of approximately 3.8 centimeters (about 1.5 inches) per year. This orbital recession is caused by tidal acceleration resulting from gravitational and tidal interactions between the Earth and the Moon.",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -195,13 +195,19 @@
       "confidence": 100,
       "checked_at": "2026-11-19T15:33:28Z",
       "run_id": "run-2026-11-19T150608Z"
+    },
+    {
+      "verdict": "TRUE",
+      "confidence": 95,
+      "checked_at": "2026-12-05T15:14:23Z",
+      "run_id": "run-2026-12-05T150507Z"
     }
   ],
   "agent_flags": {
     "conflicting_sources": false,
     "outdated_evidence": false,
     "requires_human_review": false,
-    "low_source_quality": true
+    "low_source_quality": false
   },
   "title": "The Moon is drifting away from Earth",
   "category": "science",

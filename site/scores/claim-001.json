@@ -1,62 +1,62 @@
 {
   "schema_version": "1.0",
   "claim_id": "claim-001",
-  "verdict": "UNVERIFIED",
-  "confidence": 40,
-  "last_checked_at": "2026-12-05T15:08:25Z",
-  "last_changed_at": "2026-12-05T15:08:25Z",
-  "run_id": "run-2026-12-05T150507Z",
+  "verdict": "TRUE",
+  "confidence": 98,
+  "last_checked_at": "2026-12-12T21:28:03Z",
+  "last_changed_at": "2026-12-12T21:28:03Z",
+  "run_id": "run-2026-12-12T212728Z",
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Arctic",
-      "title": "Arctic - Wikipedia",
-      "domain": "en.wikipedia.org",
+      "url": "/go/v1/AbatWFr9DgFjax28JAEXPqYctgi_NxRHpLFLP3RKgL950s3_Zis1h31N7cnSVCCy524GSsgBONpF6OQdxMSg0gi8asetChF-Q40fiALt2E4nACHhG-rIz0MEn_IZUZYh1hr7aDUSTifCjfTcRVqGLGZXINXaJjQR7pTqgXkYiN0tJBWLkJwPh4kRjAb-ninmEbudRz0T6EZfvcOKEG4E_7DnlTaOVw8",
+      "title": "Arctic sea ice decline - Wikipedia",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Land within the Arctic region has seasonally varying snow and ice cover, with predominantly treeless"
+      "excerpt": "5 days ago - For January 2016, the satellite-based data showed the lowest overall Arctic"
     },
     {
-      "url": "https://en.wikipedia.org/wiki/Arctic_Circle",
-      "title": "Arctic Circle - Wikipedia",
-      "domain": "en.wikipedia.org",
+      "url": "/go/v1/AbatWFr9DgFjax28JAEXPqYctgi_NxRHpLFLP3RKgZ7i-EUL573OUvXebXJ-8Q38rKn0_7lWwuTyTGkY2hTsK77F3l0vEH2X0QtPYaa9x2dEqxH-_qUy7e5QnWXy1WacDP_ZV6mgWlPJ_ld8PbmZhjiRyHHj1_AgPkYpSL603WmSHUo8ukSskZjK6SEKhYDQRNJxegVoG_CNn3ilElkTeX1OOW248vaTx0ZQfhC_5Bty1Avn8Bb6CnZzy0AtwX2BeNFFAonhBlxTJ15GcpuvYxd2Iqsj_poNS6sB",
+      "title": "Climate Change: Arctic sea ice summer minimum | NOAA Climate.gov",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The Arctic Circle marks the southernmost latitude for which at the December solstice (winter) the"
+      "excerpt": "October 18, 2022 - The amount of sea ice that survives the Arctic summer has"
     },
     {
-      "url": "https://simple.wikipedia.org/wiki/Arctic",
-      "title": "Arctic - Simple English Wikipedia, the free encyclopedia",
-      "domain": "simple.wikipedia.org",
+      "url": "/go/v1/AbatWFr9DgFjax28JAEXPqYctgi_NxRHpLFLP3RKgunx1YNCwf5zkTEfFhcloLNlZz0eeQqT2UaGSedQzvqdg8SkZWpzm9W7typyUiozfg2DTq0kjUDIDQefU70Y4AZyjl7kRayIlrcX4hRWrJKsVyH3YDifjjCDesGnnyg38x-871SZu0HxRQfMcl4O7hXkKi2cAhnmW2eH1wyrSxYSnQwCyRoPCO4exTO8MotH1u8YAuF400wmmK-M7Tr2jETSWMW0dGwFxEi0JAk",
+      "title": "Climate change: Arctic sea ice | Climate.us",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The Arctic is the area around the Earth 's North Pole. It includes parts of"
+      "excerpt": "October 27, 2026 - The amount of sea ice that survives the Arctic summer has"
     },
     {
-      "url": "https://www.britannica.com/place/Arctic",
-      "title": "Arctic | Definition, Climate, People, & Facts | Britannica",
-      "domain": "britannica.com",
+      "url": "/go/v1/AbatWFr9DgFjax28JAEXPqYctgi_NxRHpLFLP3RKgyAgKNOPZJEmmHwsK9o7TXrJhuE-HbS2qZA_uHXEeD6LZtzxq_uAxRpWfbroQGautxzEoit9FYhym47CVy622gOmmqtyW7uctct_149fbprR6VakRVYz-JEc9Fazp_h9D3l8J71oWY9Sft2v0OBsPRhTLcNVgxW5q4j5QvVyl4wRtklcatuyj001LPoCSjYuydOSusf7IYRYrfzpbpkH",
+      "title": "Arctic and Baltic sea ice | Indicators | European Environment Agency (EEA)",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "1 day ago · Arctic, northernmost region of Earth, centered on the North Pole and"
+      "excerpt": "Arctic sea ice is rapidly declining. On average, the Arctic has lost an area of"
     },
     {
-      "url": "https://education.nationalgeographic.org/resource/arctic/",
-      "title": "Arctic - National Geographic Society",
-      "domain": "education.nationalgeographic.org",
+      "url": "/go/v1/AbatWFr9DgFjax28JAEXPqYctgi_NxRHpLFLP3RKhADIw2Xc-94FoutKTtFfmGKP1JqjL_BeaT4aJqcPhagEf63cnKOkjQvJZjE1foiU1rgdOFQUfo6mlEMa1uSVgIpQHTjvl291qE8sLa4U-LiHtX4N_DcyCvf1o18X8Mc4qP3yph4CBic99FGcDaXpIlgJxeOYdVIihIPrmNMJDEV1RIs01kBoWlKlC0gC",
+      "title": "Climate indicators — Sea ice",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Most scientists define the Arctic as the area within the Arctic Circle, a line of"
+      "excerpt": "April 22, 2024 - In the Arctic, sea ice extent has declined markedly since 1979,"
     },
     {
-      "url": "https://arctic.noaa.gov/",
-      "title": "Home - NOAA Arctic",
-      "domain": "arctic.noaa.gov",
+      "url": "/go/v1/AbatWFr9DgFjax28JAEXPqYctgi_NxRHpLFLP3RKhXsbQsaRsF_GXLRQdqjxscnEuFU4vAoZcJNoYZOks4SzBaCLIC_svh0IOwS8KcldskDCfXWIq3s-vnJVyI50gnoOsvwG51mVk_XG8HIlyYM8f2k0JimtN--z3b2GMGhyQ6ustx12QcAl_O5hhyeeOw-xWgdfmsJ_4vaMuh46X-6c8SPuPKOgJMbmC2DeRIA3K2yjzXmN_CHNyD8B0O8XsUVNTP-u5lfU3iMnzaXbWYY1uilCeM-oK9CBMQE",
+      "title": "Climate change: Arctic sea ice summer minimum | Climate.us",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Learn about what NOAA is working on in the Arctic. This annually published peer reviewed"
+      "excerpt": "June 9, 2026 - The amount of sea ice that survives the Arctic summer has"
     }
   ],
-  "reasoning": "The provided search results consist primarily of general geographical and ecological overviews of the Arctic [1, 2, 3, 4, 5], along with a link to NOAA's Arctic page noting that it tracks environmental changes [6]. However, none of the provided excerpts contain specific data, statistics, or findings documenting the trend of Arctic sea ice extent or satellite observations since 1979. Because the web evidence provided is insufficient to substantiate or refute the claim directly, it cannot be verified without additional data from sources such as NSIDC, NASA, or NOAA's Arctic Report Card.",
+  "reasoning": "Continuous satellite observation of polar sea ice began in late 1978/1979. Data from major scientific organizations including NOAA, NASA, the National Snow and Ice Data Center (NSIDC), and the European Environment Agency confirm that Arctic sea ice extent has experienced a statistically significant downward trend across all months since 1979, with the most pronounced decline occurring during the September summer minimum at a rate of approximately 12 to 13 percent per decade.",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -219,12 +219,18 @@
       "confidence": 98,
       "checked_at": "2026-11-28T15:01:35Z",
       "run_id": "run-2026-11-28T145634Z"
+    },
+    {
+      "verdict": "UNVERIFIED",
+      "confidence": 40,
+      "checked_at": "2026-12-05T15:08:25Z",
+      "run_id": "run-2026-12-05T150507Z"
     }
   ],
   "agent_flags": {
     "conflicting_sources": false,
     "outdated_evidence": false,
-    "requires_human_review": true,
+    "requires_human_review": false,
     "low_source_quality": false
   },
   "title": "Arctic sea ice decline since 1979",
