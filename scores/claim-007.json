@@ -2,11 +2,27 @@
   "schema_version": "1.0",
   "claim_id": "claim-007",
   "verdict": "FALSE",
-  "confidence": 99,
-  "last_checked_at": "2026-12-06T15:13:39Z",
+  "confidence": 98,
+  "last_checked_at": "2026-12-13T20:49:59Z",
   "last_changed_at": "2026-06-04T01:03:50Z",
-  "run_id": "run-2026-12-06T150512Z",
+  "run_id": "run-2026-12-13T204752Z",
   "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Artificial_structures_visible_from_space",
+      "title": "Artificial structures visible from space - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "The claim that the Great Wall of China is the only man-made object visible from"
+    },
+    {
+      "url": "https://www.skyatnightmagazine.com/space-science/can-you-see-great-wall-china-from-space",
+      "title": "Can you really see the Great Wall of China from space?",
+      "domain": "skyatnightmagazine.com",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "6 days ago · One of the biggest is the idea that the Great Wall"
+    },
     {
       "url": "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
       "title": "Is China's Great Wall Visible from Space? - Scientific American",
@@ -14,30 +30,6 @@
       "relevance": "medium",
       "supports_claim": true,
       "excerpt": "Feb 21, 2008 · Choose a legend: The Great Wall of China is the one"
-    },
-    {
-      "url": "https://www.skyatnightmagazine.com/space-science/can-you-see-great-wall-china-from-space",
-      "title": "Can you see the Great Wall of China from space?",
-      "domain": "skyatnightmagazine.com",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "Feb 27, 2024 · One space-based myth that we all have heard is the idea"
-    },
-    {
-      "url": "https://blog.historiqly.com/blog/debunked-great-wall-visible-from-space",
-      "title": "Debunked: Is the Great Wall of China Visible From Space?",
-      "domain": "blog.historiqly.com",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "Jul 5, 2026 · Ask a classroom of schoolchildren to name one fact about the"
-    },
-    {
-      "url": "https://www.sciencefocus.com/planet-earth/is-the-great-wall-of-china-really-visible-from-space",
-      "title": "Is the Great Wall of China really visible from space?",
-      "domain": "sciencefocus.com",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "Contrary to popular belief, the Great Wall of China is a thin structure that blends"
     },
     {
       "url": "https://www.britannica.com/question/Can-you-see-the-Great-Wall-of-China-from-space",
@@ -48,15 +40,23 @@
       "excerpt": "You typically can’t see the Great Wall of China from space. A popular myth, the"
     },
     {
+      "url": "https://blog.historiqly.com/blog/debunked-great-wall-visible-from-space",
+      "title": "Debunked: Is the Great Wall of China Visible From Space?",
+      "domain": "blog.historiqly.com",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "Jul 5, 2026 · Ask a classroom of schoolchildren to name one fact about the"
+    },
+    {
       "url": "https://www.nasa.gov/image-article/great-wall/",
       "title": "Great Wall - NASA",
       "domain": "nasa.gov",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Apr 2, 2009 · Despite myths to the contrary, the wall isn't visible from the"
+      "excerpt": "Apr 2, 2009 · The Great Wall of China and Inner Mongolia are featured in"
     }
   ],
-  "reasoning": "The claim that the Great Wall of China is the only man-made structure visible from space with the naked eye is a well-documented myth. According to NASA and astronaut accounts, the Great Wall is practically impossible to see with the unaided eye from low Earth orbit because it is relatively narrow (typically less than 10 meters wide) and constructed from local stone and soil that blend into the natural terrain. Furthermore, many other human-made structures with high contrast or large footprints—such as city lights at night, major highways, large dams, and airports—are visible from low Earth orbit with the naked eye, directly contradicting the claim that the wall is unique in this regard.",
+  "reasoning": "The claim that the Great Wall of China is the only man-made structure visible from space with the naked eye is a well-documented myth that has been repeatedly debunked by space agencies and astronauts. According to NASA and scientific analyses, the Great Wall is generally not distinguishable with the naked eye from low Earth orbit—and completely invisible from the Moon—because it is narrow (only a few meters wide) and made of materials that blend into the surrounding landscape. Furthermore, many other human-made structures, such as highways, airports, large dams, and illuminated cities at night, are far more easily visible from low Earth orbit than the Great Wall.",
   "verdict_history": [
     {
       "verdict": "FALSE",
@@ -207,6 +207,12 @@
       "confidence": 98,
       "checked_at": "2026-11-28T15:15:54Z",
       "run_id": "run-2026-11-28T145634Z"
+    },
+    {
+      "verdict": "FALSE",
+      "confidence": 99,
+      "checked_at": "2026-12-06T15:13:39Z",
+      "run_id": "run-2026-12-06T150512Z"
     }
   ],
   "agent_flags": {

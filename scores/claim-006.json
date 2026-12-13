@@ -3,60 +3,60 @@
   "claim_id": "claim-006",
   "verdict": "FALSE",
   "confidence": 99,
-  "last_checked_at": "2026-12-06T15:10:04Z",
+  "last_checked_at": "2026-12-13T20:49:12Z",
   "last_changed_at": "2026-06-09T23:43:44Z",
-  "run_id": "run-2026-12-06T150512Z",
+  "run_id": "run-2026-12-13T204752Z",
   "sources": [
     {
-      "url": "https://ru.wikipedia.org/wiki/Миф_об_использовании_мозга_на_10_%",
-      "title": "Миф об использовании мозга на 10 % — Википедия",
-      "domain": "ru.wikipedia.org",
+      "url": "/go/v1/AdNog1i_LyhSax8EgAG1pSKKf1skpxz-wyf2-VzDgD2hc-5-NPp8FhkqQlcuFalM77CsnihKWARQSxFGJJxpSseEfr_nHchb4SrCpsDINGAgKJ7ZV8DLaP2BtatasHwlcMFGhAD7qKNENS6vUdRGwxf7XS_KybplwSXtkcG-QJptAWMZokjDa6PeLcHqJwByJ9YucFfGSficzwZGKsxmwNyg57msym7vtpk300lxFjkmoE8O0tWCAtwLEXr3shuNDQ",
+      "title": "Do We Really Use Only 10 Percent of Our Brain? | Britannica",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "↑ Do People Only Use 10 Percent Of Their Brains .↑ Carpenter’s Human Neuroanatomy, Ch."
+      "excerpt": "3 weeks ago - It’s one of Hollywood’s favorite bits of pseudoscience: human beings use"
     },
     {
-      "url": "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/",
+      "url": "/go/v1/AdNog1i_LyhSax8EgAG1pSKKf1skpxz-wyf2-VzDgYG34Je9XBhv0BRf8OMMN1ytWfiHExCnRH-IMXSmOJkKo9aU4dl0NTWAwqq7_4GFxMlEPx5M-SJSERTLts7RAMcH7Kb1xMLir1rEo1EdqafxsuonmXDzJfDriYZI4jotvmF21Xz-imknLrd4WuuTCbJQDfv8ftElTmGPeo6ogp1783E_XTacwvEWgSRqEaQN",
+      "title": "Ten-percent-of-the-brain myth - Wikipedia",
+      "domain": "",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "2 weeks ago - Thus, \"large portions of the brain are never truly dormant, as"
+    },
+    {
+      "url": "/go/v1/AdNog1i_LyhSax8EgAG1pSKKf1skpxz-wyf2-VzDgl2NRQx_lyOj_XFVHWZ3RETOtp0sf1Nv9dmE3mJKewfcjbBXuEL_3tIeVy6oCNxcEab9evwObWels2rsp4T2YTPVlRwux9J0PYYfGHNblM8paB2nJcJtNUwTdow_Qed1vWVCZCSQfD-uvXv6lwHzlJslYsly4DnfyblXJWkxVq7DGx-0oHTT1E1v3UpsXk0wBRD8BPk0Dvl8Sg0OKsXIzZu3EAnHc1pKAPBB_GoP",
       "title": "Do People Only Use 10 Percent of Their Brains? | Scientific American",
-      "domain": "scientificamerican.com",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Adding to that mystery is the contention that humans \"only\" employ 10 percent of their"
+      "excerpt": "February 20, 2024 - …only 10 percent are neurons; the other 90 percent are glial"
     },
     {
-      "url": "https://www.tiktok.com/discover/how-much-of-our-brain-do-we-use",
-      "title": "How Much of Our Brain Do We Use | TikTok",
-      "domain": "tiktok.com",
+      "url": "/go/v1/AdNog1i_LyhSax8EgAG1pSKKf1skpxz-wyf2-VzDg3P35LSTObqy6_WGubs30ZTTCPVL-bymgcbly8-dpl7vmFJFt9JQzGzvijfm5od_DA0zm6i8nEC6wqvR0FONsfBQNGnj2xh0_3djzTmHqUTjZJlIpqBhwR5vCYUQqRkkPJfKZJyftfOxpzeaj5SOjqq1oWDgySl9qpGbNM6XggBQo2z93-8Qi6HCcSPCLCZEJvZWZnqEdxqVhhebXsZVBA",
+      "title": "Do we only use 10 percent of our brain? - MIT McGovern Institute",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Humans use 10% of their brains.You’ve probably heard that humans only use 10% of their"
+      "excerpt": "March 4, 2024 - But the idea that we use 10 percent of our brain"
     },
     {
-      "url": "https://studyx.ai/questions/4lui7gq/use-prompts-to-complete-the-text-using-passive-structures-it-often-report-that-we-only",
-      "title": "Use prompts to complete the text using",
-      "domain": "studyx.ai",
+      "url": "/go/v1/AdNog1i_LyhSax8EgAG1pSKKf1skpxz-wyf2-VzDhBkXfeIXbLAsd0gLIgimLHZ1lkrm9NzRgQyXzkqCiZBkx9q1bLik4LphoG_2ZrcJlEHgj8TI2sZLiwRY0_mpPJaPeIOQlXDpOqaqzOLUtxNw9eOZh5Nja4yOwbh6CRGV_PfSmR8nT-c6uns5Qb2OxKX4j6QwYGuzwHE1mzC5zzc1zsOse4dp0Mbc2oAcGxRc_WB2EJ5-uGAmDQ",
+      "title": "Do We Only Use 10% of Our Brain? The Truth Behind This Persistent Myth | Brain Zone",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "It is formed using a form of \"to be\" + past participle. Tense Consistency: Maintaining"
+      "excerpt": "January 6, 2026 - The real wonder of your brain has nothing to do with"
     },
     {
-      "url": "https://www.wired.com/2014/07/everything-you-need-to-know-about-the-10-brain-myth-explained-in-60-seconds/",
-      "title": "All You Need To Know About the 10 Percent Brain Myth, in... | WIRED",
-      "domain": "wired.com",
+      "url": "/go/v1/AdNog1i_LyhSax8EgAG1pSKKf1skpxz-wyf2-VzDhevoDrOOlxng5wEKXIu9bBdqp-IeCuRaEAkQknUB0jEEHzbcu2W1AjHrSFVNb6t8zml9DngaRJyurDPqgAWsImPueDHsEvcFFOdD7eMpZAAIGotS29CSHvisFQGAuOMG5N3nGe03lTCaqUaMrfEmStYtcrMxJPfBBnJvADstlPKgsjMUaXT0iQEOO8kE",
+      "title": "Do We Only Use 10% of our Brains? | Snopes.com",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "It's based on the premise that we use only 10 percent of our brains. That's"
-    },
-    {
-      "url": "https://www.irishnews.com/magazine/science/2018/09/04/news/7-myths-about-the-human-body-that-are-often-mistaken-as-facts-1424633/",
-      "title": "7 myths about the human body that are often mistaken as facts",
-      "domain": "irishnews.com",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "1. We only use 10% of our brains.It seems clear from scans that all regions"
+      "excerpt": "August 4, 2022 - In fact, most of us only use about 10 per cent"
     }
   ],
-  "reasoning": "The claim that humans only use 10% of their brain capacity is a well-known scientific myth. Neuroimaging techniques such as functional magnetic resonance imaging (fMRI) and positron emission tomography (PET) scans show that virtually all parts of the brain have active functions, and almost the entire brain is used over the course of a day. Furthermore, damage to even small, localized areas of the brain can cause severe cognitive and physical impairments, which would not occur if 90% of the organ were dormant or untapped. Evolutionary biology also notes that the brain consumes roughly 20% of the body's energy despite accounting for only 2% of its mass, making the evolutionary survival of a 90% unused organ biologically impossible.",
+  "reasoning": "The claim that humans only use 10% of their brain is a widely debunked neurological myth. Neuroimaging techniques such as fMRI and PET scans demonstrate that virtually all regions of the brain are active and utilized throughout the course of a day, even during sleep. Neurological research confirms that there is no dormant, untapped 90% of the brain; brain tissue that is unused or damaged typically degenerates or atrophies. Modern neuroscience unanimously categorizes this assertion as pseudoscience.",
   "verdict_history": [
     {
       "verdict": "FALSE",
@@ -207,6 +207,12 @@
       "confidence": 99,
       "checked_at": "2026-11-28T15:10:37Z",
       "run_id": "run-2026-11-28T145634Z"
+    },
+    {
+      "verdict": "FALSE",
+      "confidence": 99,
+      "checked_at": "2026-12-06T15:10:04Z",
+      "run_id": "run-2026-12-06T150512Z"
     }
   ],
   "agent_flags": {
