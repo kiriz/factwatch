@@ -2,13 +2,13 @@
   "schema_version": "1.0",
   "claim_id": "claim-003",
   "verdict": "FALSE",
-  "confidence": 98,
-  "last_checked_at": "2026-12-08T17:35:24Z",
+  "confidence": 95,
+  "last_checked_at": "2026-12-16T01:50:42Z",
   "last_changed_at": "2026-06-09T23:43:28Z",
-  "run_id": "run-2026-12-08T173333Z",
+  "run_id": "run-2026-12-16T015002Z",
   "sources": [
     {
-      "url": "/go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNgAnjJjTGXnwD_RwekjfxOSHWO5sWP61_AVN2QQbasR4DInGL2ai1ncWEWNl2IhZKS6m_r_VrD3Tl-HPRtMPjDKzq35e2oZLxnk3xBom8yJn3_H_mGJvs3pHNIy2t3nqdfrxOVRqlaQjP0Ff7LWeMlOo4HwM28v92QMWNTLYTcEmf4IDPyVighF-zXK2pP86lVXowYFj_u3n5wtWvylzhuNyU5X4YCr7hkFJvcnfqeGW0v3IQ5PX1oS1wVUTlnbDk0tYf6EjpBlT0zy_YAuoq2JljmD4xbFBofrgfdFPBaqDXM9G6zU3jzJ3Y3A-0uX9EWGSpn54jpnPMPK_KlVGo1wE",
+      "url": "/go/v1/Ab_x06r1KMByayHuSAFioY5s_cqJmMqnsHHgzsNDgIdc_AGQE1Nb4dV5FoqCuwfmV9etXObyQ7cPUEqiGGnS-QAEeuWJcMm0oU0WA9Lm23qbPB0pDuRB2xmMr3oFAS3KLD4uVxBLhyAQKNP49TLoXPdwKPB_Kzm4PWPC1g5sFYlyOCM5nCFGoDkqAdJzC1zhQfUMcNddEZ2dSTxHw58K2TkOv4V-TQVT9gPgiG-Pvt1IqoIfTtA3sO_y2-CpLH8g349HJhg-pSil5GscgzSKugQrb-LAmNBAQO7SvRXgfjaAvpyQPK-UWXrGuX03c53_2KhkpDXHe1Fi6GBlwWxrSQ00UyQiE7ZeBxLwO8coY95cLUuMZlUCf1FX43HcBAQ",
       "title": "Do mRNA Vaccines Permanently Alter Human DNA, Making You a Genetically Modified Organism? By Brian Simpson",
       "domain": "",
       "relevance": "medium",
@@ -16,7 +16,7 @@
       "excerpt": "A new study by MIT and Harvard scientists demonstrates that segments of the RNA from"
     },
     {
-      "url": "/go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNgcK53KClSRU2pgOqAwKHp31IjVZQhu9qbTV7auwOlPSmwoeJAQVlT2HcfbeqwFEUMLSTTFRnZIrif9dwx3KGLWRoPC77s6uyHwYj-ozkEkfBMN2KpD5GOSooRU1SbP2ZpJN4llMqH4HCJRZjvLzeTqfRzUJfYgdWFTrlbJsEbNS_ghk9TpodphFEqXCjcttmvhKfHl-iFgiJ-hRiRF83VsohV3sRM0IFgfIniIL5DgreViyjkhOPAQ",
+      "url": "/go/v1/Ab_x06r1KMByayHuSAFioY5s_cqJmMqnsHHgzsNDgTCEed6gSi_jTDiq4dqXmMX9dEOEgVbS5vqUXohO423vL3CX5LOVvPMDnqnFNHcGT2pZcar5jIWuLUFmVZS9vBZ4cBVMpKXpoP4EDnhCFgelbyaBde1KMUSleAN03U0YHBh0H0Y0V6agc1vdJA2EgK6QtMQUlwVsT_eGFNGGfR7wLHnX5rxjVj0oTNurwgGNhCCaTHWbFFdHhSivPyDjoF3N2UzJE5yzMLhYNOsapxO-fDMGP-kOBw",
       "title": "No, the Moderna and Pfizer RNA vaccines for COVID-19 will not “permanently alter your DNA” | Science-Based Medicine",
       "domain": "",
       "relevance": "medium",
@@ -24,15 +24,23 @@
       "excerpt": "December 2, 2020 - mRNA like that found in the Pfizer/BioNTech and Moderna vaccines simply"
     },
     {
-      "url": "/go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNgu5tn073znX0n9_6r6VL-EPany6HPZIkmAVH15bP0PLTD-YZnU2YsNdedGy14vY51NET8GxHGWB_2c4E3rfvuyvQohmO_YDqHlpSnb8ILBozRr0wl4PXgqjYeYyKqM1mLsz5lcYYQ6trDEkS_JSUs95QmQ07HF7vLQXIQyDy-Ik6nO5nu8ZWbLJoiPMKpKSLRP0Qu1G9UE_k3y4I8TsyAyOGOxlM3pP0UVAYW-AO9G-TMx732uwkQjrBsWvNPJ1DFaIfl1C9jnEoE_asioRb1FpiEjtEUczkcwt2ixeI121_mHerql6jcwNeJeitpRcAAF67GqGezDpVUOWuV87jq8jZQq6umRFCfxNnjfGgVujPyU_cwGguaTrEER7PfiyIxw1nER0M",
+      "url": "/go/v1/Ab_x06r1KMByayHuSAFioY5s_cqJmMqnsHHgzsNDgngyW7BGUv2SDsj0N4WSRdyBl8p6xkEhokkH6JmRT6mSwsxJBfLHnytZxhZdru7O9mhCZq9bxQ4YVY8dSuVtPYilu73578-W6TF5os1GoN3cbDxcBGATpRcfaOkcxHQZPZI-jx_SYawMw6g20_dPAAjaKFO8YHMU4CD453WE2LLENeqC5Me9TK-LONTnHaquSGhHdTt_sFIt4g9GrGiuIyjhOhSmFX-NIw1gSWI5EgkX52aYFrsZ0PbYTgEMu-Hi5HOw3iIQMKY4_Hjetio0X1HUA1unk7p15K0U540zbDgzLDE2-qNgb9AwDDCxeMAVxvKmphpNOGDVKUB09HudZAQ2ab3mLJfcO6tZNzXU_kgsxSW4A6op3t2MaxUN1s4JqiGGiQMO",
       "title": "The return of the revenge of COVID-19 mRNA vaccines permanently alter your DNA and lab leak – Science Based Medicine | Prometheism Transhumanism Post Humanism",
       "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "…return of the revenge of the antivaccine lie that mRNA-based COVID-19 vaccines permanently alter your"
+      "excerpt": "…of the revenge of the antivaccine lie that mRNA-based COVID-19 vaccines permanently alter your DNA"
     },
     {
-      "url": "/go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNhMUDwlINN2pUdJSgdSgUFM-TJqjNnqhlFQ6n8e6zkCC69bT2MpAvE1jUIEfPqlXh9nzwI05nsyFXsXyBc6A-pTgXHY5vGhlvPWHX52aKtwb8LaJ59ha8fEblJ3YRfW1FUpV_D5tQ4fTu7ARiBHdRajFDq9B3j7KLA-WnamboTGuoA-zWnkuiR_UBeVvezzJQvpzkCH2rHungQG884mH8kYRE0QQ",
+      "url": "/go/v1/Ab_x06r1KMByayHuSAFioY5s_cqJmMqnsHHgzsNDg6-JWydyQQcS6YV2Vp3qzj8i0NZF11D-TCzOqLMOAzQxdk8FNK0uAnMuhJ-xcfcaUIUeo4ufKhzNUCp5tSELFkQVrz_um_06Lz3Tmu9Fi9mhWOh9VPxNEPY7x5pnItiYX6VlzSiBUacK9SMy6ePFtSSvWrOXCM1MG495DaplrPl6rSvII6TydcN-nMaxNbXWlQjJrL8HguqUuSuRSeBcV9MncURNyH0rsAgB",
+      "title": "Tracing the myth that COVID-19 vaccines alter human DNA - DFRLab",
+      "domain": "",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "November 16, 2022 - At least four narratives falsely suggested that the Luciferase enzyme, which"
+    },
+    {
+      "url": "/go/v1/Ab_x06r1KMByayHuSAFioY5s_cqJmMqnsHHgzsNDhLNZbRV6W_RN8rJmgFKmTv52ZXyEd7oxY8b55zkWINTeyh2YPs9HVIyvIvBvQHZVelR7rO73SP05PXFC4_psdpBtqNtrBvW9-N1YkHLmrW--_XeyYCyT3Zf_yDRaK1iBpx3Fg6vNsmUqhru-mxc5qHNhmstpswIoUB55oW2Efeq75hviNFAQZXyj23mGBcq0jgxkfxKc1jsNCyZquXmc64iHMgM",
       "title": "Return of the revenge of the COVID vaccine \"spike\" in your DNA - RESPECTFUL INSOLENCE",
       "domain": "",
       "relevance": "medium",
@@ -40,23 +48,15 @@
       "excerpt": "March 9, 2022 - …of the antivaccine lie that mRNA-based COVID-19 vaccines “permanently alter your"
     },
     {
-      "url": "/go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNhXOBuw5KzuUSGFLhzWDWDVZuqO529s54fRCluHz29Z_xxrNienOG2mHebnv5prMICeeXmJ4-Y-K5PmGBj7w28G4S8YF_wm2CE-R2l9fNZs6nCtZwzuucVUpm_7zou5iFTUHkWbMvYQdgXP0P2lnKpUl7YkEaahVZrPKnWhpAlWy5aTcVFJlTkd0rfEZBFcnLQPTuWJNKDG1zSME5o_4pOypjV5bPcMILEezlYrG_S8kwEA4",
-      "title": "Genetic bombshell! COVID-19 vaccines change the human genome | SGT Report",
+      "url": "/go/v1/Ab_x06r1KMByayHuSAFioY5s_cqJmMqnsHHgzsNDhWUmzc0i3CG2iJVXOwimQoWdU3Ch0X_HIHIQh5DHqY7PF62j6qUsYwHeHxWVT_K54QTIu9yscnGVJsI5cRlhLJS8kuaEoRAFkkZ3M_t5NZeysTjeEqKWezwmgTHZxnJH-TMqpL0lNjM96Y5RWrc8J4YLpK-7CvEyR1dqrc2-i1sMhUiepREH",
+      "title": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice | Nature",
       "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Data from Malmö, Sweden, Hennigsdorf, Germany, and Dallas, Texas, are all arriving at the same"
-    },
-    {
-      "url": "/go/v1/AW8mCJZebxQeaxg_TAFm4qUZ1N3c-3c0YW4WIESNhrLxB4LZz8PPo-RfgTCsROi1Fzv1wzKVgYb8AWVHzqEi3J9rs-PtmG5Jw5BSQ6PUlNvZ9U8ida5QqxtGGsAkV1fzSbn6C6_pM7UP-hLg1ArHvTPH91qNDmY974PKGi9m5YIQfLhAdPrP2rMI6i0r4h0iWPjPK_fZ38wr3TbJ7RoHAb9TXkNf6phI403USAU5ZIBLqIvyDY15F9nc7Y3D0Sk5tWGUt_egpTsA0CD43u2MwSsJ",
-      "title": "Pfizer’s Vaccine overwrites human DNA with new genetic code. They Told Us It Could Never Happen: Peer Reviewed Research - ROUTE 66 POST",
-      "domain": "",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "May 31, 2023 - Further, a MIT & Harvard Study also suggests mRNA vaccine permanently"
+      "excerpt": "1 week ago - …variant neutralization and diminished antigen-specific T cell responses after COVID-19 mRNA"
     }
   ],
-  "reasoning": "Scientific consensus, along with public health authorities including the CDC, WHO, and NIH, confirms that mRNA COVID-19 vaccines do not alter, integrate into, or permanently change human DNA. mRNA introduced by the vaccines delivers instructions to ribosomes in the cytoplasm to produce the spike protein; it never enters the cell nucleus where DNA resides, lacks reverse transcriptase necessary to convert RNA to DNA, and naturally degrades rapidly after translation. Studies frequently cited by misinformation blogs (such as in vitro experiments involving immortalized cancer cell lines) do not demonstrate genomic integration in humans.",
+  "reasoning": "The claim that mRNA COVID-19 vaccines alter or permanently change human DNA is biologically impossible and scientifically false. mRNA vaccines deliver genetic instructions to the cell's cytoplasm to produce the harmless viral spike protein, prompting an immune response. The mRNA never enters the cell nucleus, where human DNA resides, and lacks the necessary enzymes (such as reverse transcriptase) to convert into DNA or integrate into the genome. Furthermore, the vaccine's mRNA is naturally degraded and cleared by the body's cellular machinery within days of injection. Major health agencies and scientific consensus, including the CDC, WHO, and peer-reviewed biomedical literature, confirm that mRNA vaccines cannot alter human DNA.",
   "verdict_history": [
     {
       "verdict": "FALSE",
@@ -219,6 +219,12 @@
       "confidence": 99,
       "checked_at": "2026-11-30T18:08:59Z",
       "run_id": "run-2026-11-30T180827Z"
+    },
+    {
+      "verdict": "FALSE",
+      "confidence": 98,
+      "checked_at": "2026-12-08T17:35:24Z",
+      "run_id": "run-2026-12-08T173333Z"
     }
   ],
   "agent_flags": {
