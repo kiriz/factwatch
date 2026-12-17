@@ -3,18 +3,10 @@
   "claim_id": "claim-011",
   "verdict": "FALSE",
   "confidence": 95,
-  "last_checked_at": "2026-12-09T19:54:32Z",
+  "last_checked_at": "2026-12-17T12:16:19Z",
   "last_changed_at": "2026-07-10T09:35:32Z",
-  "run_id": "run-2026-12-09T195159Z",
+  "run_id": "run-2026-12-17T121518Z",
   "sources": [
-    {
-      "url": "https://en.wikipedia.org/wiki/Monosodium_glutamate",
-      "title": "Monosodium glutamate - Wikipedia",
-      "domain": "en.wikipedia.org",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "The U.S. Food and Drug Administration has given MSG its generally recognized as safe (GRAS)"
-    },
     {
       "url": "https://www.verdik.co/claims/msg-causes-chinese-restaurant-syndrome-headaches-most-adults-typical-food-doses",
       "title": "Is it true that mSG causes 'Chinese restaurant syndrome... | Verdik",
@@ -24,39 +16,47 @@
       "excerpt": "Review of alleged health hazards and preclinical studies; does not specifically address headaches or Chinese"
     },
     {
-      "url": "https://edition.cnn.com/2020/01/18/asia/chinese-restaurant-syndrome-msg-intl-hnk-scli/index.html",
-      "title": "MSG in Chinese restaurants isn’t unhealthy – you’re just racist...",
-      "domain": "edition.cnn.com",
+      "url": "https://www.theguardian.com/lifeandstyle/2005/jul/10/foodanddrink.features3",
+      "title": "If MSG is so bad for you, why doesn't everyone in Asia... | The Guardian",
+      "domain": "theguardian.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "“Chinese Restaurant Syndrome isn’t just scientifically false — it’s xenophobic.”A 1969 scientific paper identified MSG"
+      "excerpt": "And so was born Chinese restaurant syndrome (CRS) and a medico-academic industry dedicated to the"
     },
     {
-      "url": "https://www.bbc.com/news/world-us-canada-51139005",
-      "title": "'Chinese Restaurant Syndrome' - what is it and is it racist?",
-      "domain": "bbc.com",
+      "url": "https://www.enumbers.org/guide/msg-truth",
+      "title": "The Truth About MSG: Separating Science from Myth | eNumbers.org",
+      "domain": "enumbers.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "What is 'Chinese Restaurant Syndrome'? Tucked between \"Chinese red\" and \"Chinese rose\", the disputed entry"
+      "excerpt": "The Origin of ‘Chinese Restaurant Syndrome’. What the Science Actually Shows.Confirmation bias: People who believe"
     },
     {
-      "url": "https://www.sciencenews.org/article/50-years-ago-msg-chinese-restaurant-syndrome",
-      "title": "50 years ago, MSG in Chinese food got a bad rap | Science News",
-      "domain": "sciencenews.org",
+      "url": "https://www.myheart.org.sg/heart-news/is-msg-the-king-of-flavour/",
+      "title": "Is MSG the King of Flavour? | Singapore Heart Foundation",
+      "domain": "myheart.org.sg",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "March 8, 1969 cover Chinese Restaurant syndrome varies —.21 Science, [researchers] report “evidence that it"
+      "excerpt": "In reality, there is no scientific evidence that MSG causes adverse reaction, commonly referred to"
     },
     {
-      "url": "https://zoe.com/learn/msg",
-      "title": "MSG: All You Need To Know",
-      "domain": "zoe.com",
+      "url": "https://blogs.csun.edu/nutritionexperts/2023/04/04/debunking-msg/",
+      "title": "Debunking MSG | Magaram Center Nutrition Experts Blog",
+      "domain": "blogs.csun.edu",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "One of the most common concerns about MSG is that it might cause headaches. However,"
+      "excerpt": "Myth #1: “MSG can cause ‘Chinese Restaurant Syndrome’ (CRS) allergic reactions, such as numbness, swelling,"
+    },
+    {
+      "url": "https://www.thrillist.com/eat/nation/anthony-bourdain-msg-in-food-is-not-bad-for-you",
+      "title": "Anthony Bourdain on MSG in Food and Why It's Not Bad for... - Thrillist",
+      "domain": "thrillist.com",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "MSG is almost definitely not bad for you -- double-blind studies show little correlation between"
     }
   ],
-  "reasoning": "The claim that monosodium glutamate (MSG) causes headaches, numbness, and other symptoms associated with so-called \"Chinese restaurant syndrome\" is a well-documented myth. The U.S. Food and Drug Administration (FDA) designates MSG as \"generally recognized as safe\" (GRAS). Decades of rigorous, double-blind, placebo-controlled scientific studies have consistently failed to establish a causal relationship between dietary MSG intake and these reported adverse symptoms. The concept largely originated from an anecdotal 1968 letter to the New England Journal of Medicine rather than controlled clinical evidence.",
+  "reasoning": "The claim that MSG causes headaches, numbness, and other symptoms known as \"Chinese restaurant syndrome\" (CRS) has been thoroughly debunked by scientific research. The term originated from an anecdotal 1968 letter in the New England Journal of Medicine, which sparked widespread public anxiety. However, numerous rigorous, double-blind, placebo-controlled clinical trials conducted over subsequent decades have repeatedly failed to demonstrate a consistent causal link between typical dietary intake of MSG and these reported symptoms. Major scientific, food safety, and regulatory bodies worldwide—including the U.S. Food and Drug Administration (FDA), which classifies MSG as \"generally recognized as safe\" (GRAS), as well as the Joint FAO/WHO Expert Committee on Food Additives (JECFA)—regard MSG as safe for consumption.",
   "verdict_history": [
     {
       "verdict": "MISLEADING",
@@ -207,6 +207,12 @@
       "confidence": 95,
       "checked_at": "2026-12-02T01:04:49Z",
       "run_id": "run-2026-12-02T005910Z"
+    },
+    {
+      "verdict": "FALSE",
+      "confidence": 95,
+      "checked_at": "2026-12-09T19:54:32Z",
+      "run_id": "run-2026-12-09T195159Z"
     }
   ],
   "agent_flags": {

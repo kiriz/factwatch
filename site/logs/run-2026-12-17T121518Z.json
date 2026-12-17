@@ -1,0 +1,82 @@
+{
+  "run_id": "run-2026-12-17T121518Z",
+  "started_at": "2026-12-17T12:15:18Z",
+  "finished_at": "2026-12-17T12:16:21Z",
+  "claim_traces": [
+    {
+      "claim_id": "claim-011",
+      "claim_title": "MSG causes headaches — 'Chinese restaurant syndrome'",
+      "claim_text": "\"MSG (monosodium glutamate) causes headaches, numbness, and other symptoms — so-called 'Chinese restaurant syndrome.'\"",
+      "category": "health",
+      "verdict": "FALSE",
+      "confidence": 95,
+      "verdict_changed": false,
+      "previous_verdict": "FALSE",
+      "new_verdict": "FALSE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "The claim that MSG causes headaches, numbness, and other symptoms known as \"Chinese restaurant syndrome\" (CRS) has been thoroughly debunked by scientific research",
+        "The term originated from an anecdotal 1968 letter in the New England Journal of Medicine, which sparked widespread public anxiety",
+        "However, numerous rigorous, double-blind, placebo-controlled clinical trials conducted over subsequent decades have repeatedly failed to demonstrate a consistent causal link between typical dietary intake of MSG and these reported symptoms",
+        "Major scientific, food safety, and regulatory bodies worldwide—including the U.S",
+        "Food and Drug Administration (FDA), which classifies MSG as \"generally recognized as safe\" (GRAS), as well as the Joint FAO/WHO Expert Committee on Food Additives (JECFA)—regard MSG as safe for consumption."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"MSG (monosodium glutamate) causes headaches, numbness, and other symptoms — so-called 'Chinese restaurant syndrome.'\\\"\",\n  \"verification_notes\": \"Check FDA classification of MSG (GRAS status). Look for double-blind studies on MSG sensitivity. Verify whether glutamate in MSG differs from glutamate naturally present in tomatoes, cheese, and mushrooms. Check the original 1968 NEJM letter and subsequent research.\",\n  \"search_results\": \"[1] Is it true that mSG causes 'Chinese restaurant syndrome... | Verdik\\nURL: https://www.verdik.co/claims/msg-causes-chinese-restaurant-syndrome-headaches-most-adults-typical-food-doses\\nExcerpt: Review of alleged health hazards and preclinical studies; does not specifically address headaches or Chinese restaurant syndrome in typical doses. Counter-evidence considered. Research that cuts against this verdict, shown rather than hidden.\\n\\n[2] If MSG is so bad for you, why doesn't everyone in Asia... | The Guardian\\nURL: https://www.theguardian.com/lifeandstyle/2005/jul/10/foodanddrink.features3\\nExcerpt: And so was born Chinese restaurant syndrome (CRS) and a medico-academic industry dedicated to the researching and publicising of the dangers of MSG - the foreign migrant contaminating American kitchens.\\n\\n[3] The Truth About MSG: Separating Science from Myth | eNumbers.org\\nURL: https://www.enumbers.org/guide/msg-truth\\nExcerpt: The Origin of ‘Chinese Restaurant Syndrome’. What the Science Actually Shows.Confirmation bias: People who believe MSG causes headaches may attribute any headache after Asian food to MSG, ignoring other factors (alcohol, high sodium, large meals, stress).\\n\\n[4] Is MSG the King of Flavour? | Singapore Heart Foundation\\nURL: https://www.myheart.org.sg/heart-news/is-msg-the-king-of-flavour/\\nExcerpt: In reality, there is no scientific evidence that MSG causes adverse reaction, commonly referred to as “Chinese Restaurant Syndrome”. MSG is the sodium salt of an amino acid, glutamic acid.\\n\\n[5] Debunking MSG | Magaram Center Nutrition Experts Blog\\nURL: https://blogs.csun.edu/nutritionexperts/2023/04/04/debunking-msg/\\nExcerpt: Myth #1: “MSG can cause ‘Chinese Restaurant Syndrome’ (CRS) allergic reactions, such as numbness, swelling, headaches, and flushing.” This is a misnomer and has created a stigma with Asian food.\\n\\n[6] Anthony Bourdain on MSG in Food and Why It's Not Bad for... - Thrillist\\nURL: https://www.thrillist.com/eat/nation/anthony-bourdain-msg-in-food-is-not-bad-for-you\\nExcerpt: MSG is almost definitely not bad for you -- double-blind studies show little correlation between it and adverse symptoms, meaning the so-called \\\"Chinese Restaurant Syndrome\\\" is in your head.\\\"You know what causes Chinese restaurant syndrome?\"\n}",
+      "raw_response": "{\n  \"verdict\": \"FALSE\",\n  \"confidence\": 95,\n  \"reasoning\": \"The claim that MSG causes headaches, numbness, and other symptoms known as \\\"Chinese restaurant syndrome\\\" (CRS) has been thoroughly debunked by scientific research. The term originated from an anecdotal 1968 letter in the New England Journal of Medicine, which sparked widespread public anxiety. However, numerous rigorous, double-blind, placebo-controlled clinical trials conducted over subsequent decades have repeatedly failed to demonstrate a consistent causal link between typical dietary intake of MSG and these reported symptoms. Major scientific, food safety, and regulatory bodies worldwide—including the U.S. Food and Drug Administration (FDA), which classifies MSG as \\\"generally recognized as safe\\\" (GRAS), as well as the Joint FAO/WHO Expert Committee on Food Additives (JECFA)—regard MSG as safe for consumption.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"MSG (monosodium glutamate) causes headaches, numbness, and other symptoms — so-called 'Chinese restaurant syndrome.'\"",
+        "MSG causes headaches — 'Chinese restaurant syndrome'",
+        "\"MSG (monosodium glutamate) causes headaches, numbness, and other symptoms — so-called 'Chinese restaurant syndrome.'\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://www.verdik.co/claims/msg-causes-chinese-restaurant-syndrome-headaches-most-adults-typical-food-doses",
+          "title": "Is it true that mSG causes 'Chinese restaurant syndrome... | Verdik",
+          "snippet": "Review of alleged health hazards and preclinical studies; does not specifically address headaches or Chinese restaurant syndrome in typical doses. Counter-evidence considered. Research that cuts against this verdict, shown rather than hidden."
+        },
+        {
+          "url": "https://www.theguardian.com/lifeandstyle/2005/jul/10/foodanddrink.features3",
+          "title": "If MSG is so bad for you, why doesn't everyone in Asia... | The Guardian",
+          "snippet": "And so was born Chinese restaurant syndrome (CRS) and a medico-academic industry dedicated to the researching and publicising of the dangers of MSG - the foreign migrant contaminating American kitchens."
+        },
+        {
+          "url": "https://www.enumbers.org/guide/msg-truth",
+          "title": "The Truth About MSG: Separating Science from Myth | eNumbers.org",
+          "snippet": "The Origin of ‘Chinese Restaurant Syndrome’. What the Science Actually Shows.Confirmation bias: People who believe MSG causes headaches may attribute any headache after Asian food to MSG, ignoring other factors (alcohol, high sodium, large meals, stress)."
+        },
+        {
+          "url": "https://www.myheart.org.sg/heart-news/is-msg-the-king-of-flavour/",
+          "title": "Is MSG the King of Flavour? | Singapore Heart Foundation",
+          "snippet": "In reality, there is no scientific evidence that MSG causes adverse reaction, commonly referred to as “Chinese Restaurant Syndrome”. MSG is the sodium salt of an amino acid, glutamic acid."
+        },
+        {
+          "url": "https://blogs.csun.edu/nutritionexperts/2023/04/04/debunking-msg/",
+          "title": "Debunking MSG | Magaram Center Nutrition Experts Blog",
+          "snippet": "Myth #1: “MSG can cause ‘Chinese Restaurant Syndrome’ (CRS) allergic reactions, such as numbness, swelling, headaches, and flushing.” This is a misnomer and has created a stigma with Asian food."
+        },
+        {
+          "url": "https://www.thrillist.com/eat/nation/anthony-bourdain-msg-in-food-is-not-bad-for-you",
+          "title": "Anthony Bourdain on MSG in Food and Why It's Not Bad for... - Thrillist",
+          "snippet": "MSG is almost definitely not bad for you -- double-blind studies show little correlation between it and adverse symptoms, meaning the so-called \"Chinese Restaurant Syndrome\" is in your head.\"You know what causes Chinese restaurant syndrome?"
+        }
+      ]
+    }
+  ],
+  "verdicts_changed": 0,
+  "errors": 0
+}
