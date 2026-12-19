@@ -3,60 +3,60 @@
   "claim_id": "claim-008",
   "verdict": "TRUE",
   "confidence": 100,
-  "last_checked_at": "2026-12-11T22:51:08Z",
+  "last_checked_at": "2026-12-19T11:32:41Z",
   "last_changed_at": "2026-06-09T23:47:06Z",
-  "run_id": "run-2026-12-11T224602Z",
+  "run_id": "run-2026-12-19T112357Z",
   "sources": [
     {
-      "url": "https://www.tiktok.com/discover/octopus-blood-real-life",
-      "title": "Octopus Blood Real Life | TikTok",
-      "domain": "tiktok.com",
+      "url": "https://www.scienceabc.com/nature/animals/why-do-octopuses-have-three-hearts",
+      "title": "Octopus Hearts: How Many Hearts Does An Octopus Have?",
+      "domain": "scienceabc.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Octopuses have three hearts and blue blood, and one of those hearts actually stops when"
+      "excerpt": "Feb 29, 2020 · Octopuses have three hearts: two branchial hearts that pump blood through"
     },
     {
-      "url": "https://timesofindia.indiatimes.com/etimes/trending/10-weird-and-funny-animal-facts-that-sound-fake-but-are-completely-real/articleshow/125381246.cms",
-      "title": "10 weird and funny animal facts that sound fake... - The Times of India",
-      "domain": "timesofindia.indiatimes.com",
+      "url": "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/",
+      "title": "Ten Wild Facts About Octopuses: They Have Three Hearts, Big ...",
+      "domain": "smithsonianmag.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Octopuses boast three hearts and blue blood, while cows form deep friendships.Two pump blood through"
+      "excerpt": "Mar 13, 2024 · Octopuses have three hearts. Two of the hearts work exclusively to"
     },
     {
-      "url": "https://www.weareteachers.com/weird-fun-facts/",
-      "title": "150 Weird but True Fun Facts To Amaze and Surprise Everyone",
-      "domain": "weareteachers.com",
+      "url": "https://www.sciencefocus.com/nature/why-does-an-octopus-have-more-than-one-heart",
+      "title": "How many hearts does an octopus have? - BBC Science Focus ...",
+      "domain": "sciencefocus.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Weird fun facts - Octopuses have three hearts. And their blood is blue! By the"
+      "excerpt": "Octopuses have three hearts: one pumps blood around the body; the other two pump blood"
     },
     {
-      "url": "https://mathcorps.org/tag/results/",
-      "title": "results Archives – Math Corps",
-      "domain": "mathcorps.org",
+      "url": "https://getsmalltalk.com/facts/2026/04/26/octopuses-three-hearts-their-blood-blue-uses-20260426",
+      "title": "Octopuses have three hearts, and their blood i… | Small Talk",
+      "domain": "getsmalltalk.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "In the summer of 2021, the Covid-19 pandemic had been ravaging the city of Detroit"
+      "excerpt": "Apr 26, 2026 · Octopuses possess three distinct hearts and circulate blue, copper-based blood known"
     },
     {
-      "url": "https://zipdo.co/unusual-statistics/",
-      "title": "Unusual Statistics Statistics: ZipDo Education Reports 2025",
-      "domain": "zipdo.co",
+      "url": "https://medium.com/did-you-know-short-fun-facts/did-you-know-octopuses-have-three-hearts-and-blue-blood-3dcbbf0f662d",
+      "title": "Did You Know… Octopuses Have Three Hearts and Blue Blood?",
+      "domain": "medium.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Octopuses have three hearts, and their blood is blue due to a copper-rich protein called"
+      "excerpt": "Aug 22, 2025 · So yes, octopuses have three hearts and blue blood. But maybe"
     },
     {
-      "url": "https://jeopardylabs.com/play/fact-or-fake-2",
-      "title": "FACT OR FAKE Jeopardy Template",
-      "domain": "jeopardylabs.com",
+      "url": "https://discoverwildscience.com/octopuses-have-three-hearts-and-nine-brains-heres-why-4-297069/",
+      "title": "Octopuses Have Three Hearts and Nine Brains—Here’s Why",
+      "domain": "discoverwildscience.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Humans only use 10% of their brains.Octopuses have three hearts and their blood is blue!"
+      "excerpt": "Nov 16, 2026 · Unlike humans, whose blood is red because of iron-based hemoglobin, octopus"
     }
   ],
-  "reasoning": "The claim is scientifically accurate. Octopuses possess three hearts: two branchial hearts that pump blood through the gills, and one systemic heart that circulates oxygenated blood to the rest of the body. Furthermore, their blood is blue because they use a copper-based protein called hemocyanin rather than iron-based hemoglobin to transport oxygen.",
+  "reasoning": "Octopuses possess three hearts and blue blood. Two branchial hearts pump blood through the gills to absorb oxygen, while a single systemic heart pumps oxygenated blood throughout the rest of the body. Their blood appears blue because it utilizes a copper-rich protein called hemocyanin to bind and transport oxygen, rather than the iron-based hemoglobin found in vertebrates. This is well-documented by reputable scientific institutions such as the Smithsonian Magazine and BBC Science Focus.",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -201,6 +201,12 @@
       "confidence": 100,
       "checked_at": "2026-12-04T14:31:37Z",
       "run_id": "run-2026-12-04T141322Z"
+    },
+    {
+      "verdict": "TRUE",
+      "confidence": 100,
+      "checked_at": "2026-12-11T22:51:08Z",
+      "run_id": "run-2026-12-11T224602Z"
     }
   ],
   "agent_flags": {

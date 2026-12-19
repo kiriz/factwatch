@@ -1,0 +1,509 @@
+{
+  "run_id": "run-2026-12-19T112357Z",
+  "started_at": "2026-12-19T11:23:57Z",
+  "finished_at": "2026-12-19T11:34:35Z",
+  "claim_traces": [
+    {
+      "claim_id": "claim-010",
+      "claim_title": "Bitcoin uses more electricity than Argentina",
+      "claim_text": "\"Bitcoin's annual electricity consumption exceeds that of entire countries like Argentina.\"",
+      "category": "economics",
+      "verdict": "TRUE",
+      "confidence": 95,
+      "verdict_changed": true,
+      "previous_verdict": "UNVERIFIED",
+      "new_verdict": "TRUE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "According to analysis by researchers at the University of Cambridge (via the Cambridge Bitcoin Electricity Consumption Index), Bitcoin's estimated annualized electricity consumption reached approximately 121.36 terawatt-hours (TWh), exceeding the annual electricity consumption of entire nations, including Argentina (which was estimated at around 121 TWh)",
+        "Multiple reputable sources, including BBC News, reported these findings confirming the comparison."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"Bitcoin's annual electricity consumption exceeds that of entire countries like Argentina.\\\"\",\n  \"verification_notes\": \"Check the Cambridge CBECI for current figures. Compare to IEA national electricity consumption data. Verify whether the comparison holds with current mining conditions. Note whether the claim refers to TWh/year.\",\n  \"search_results\": \"[1] Bitcoin consumes 'more electricity than Argentina' - BBC\\nURL: https://www.bbc.com/news/technology-56012952\\nExcerpt: Feb 10, 2021 · Bitcoin uses more electricity annually than the whole of Argentina, analysis by Cambridge University suggests. \\\"Mining\\\" for the cryptocurrency is power-hungry, involving heavy computer...\\n\\n[2] Bitcoin consumes ‘more electricity than Argentina’\\nURL: https://citinewsroom.com/2021/02/bitcoin-consumes-more-electricity-than-argentina/\\nExcerpt: Feb 11, 2021 · Bitcoin uses more electricity annually than the whole of Argentina, analysis by Cambridge University suggests. “Mining” for the cryptocurrency is power-hungry, involving heavy computer calculations to verify transactions.\\n\\n[3] Bitcoin Mining Uses More Electricity Than All of ArgentinaBitcoin Mining Now Uses More Electricity Than ArgentinaBitcoin consumes ‘more electricity than Argentina’Why Bitcoin Mining Consumes More Electricity Than Entire ...Bitcoin Uses More Electricity Than Many Countries. How Is ...\\nURL: https://www.popularmechanics.com/technology/a35482641/bitcoin-mining-electricity-consumption/\\nExcerpt: Feb 12, 2021 · It turns out bitcoin mining uses more electricity than entire countries, including Argentina. Making a more efficient bitcoin-mining algorithm would go against the spirit of bitcoin... Feb 11, 2021 · The most recent update suggests some mind-boggling statistics – Bitcoin now consumes\\n\\n[4] Bitcoin Mining Now Uses More Electricity Than Argentina\\nURL: https://www.iflscience.com/bitcoin-mining-now-uses-more-electricity-than-argentina-58710\\nExcerpt: Feb 11, 2021 · The most recent update suggests some mind-boggling statistics – Bitcoin now consumes 121.36 terawatt-hours worth of electricity every single year, a number that is now higher than Argentina’s...\\n\\n[5] Bitcoin consumes ‘more electricity than Argentina’\\nURL: https://www.myjoyonline.com/bitcoin-consumes-more-electricity-than-argentina/\\nExcerpt: Feb 11, 2021 · Bitcoin uses more electricity annually than the whole of Argentina, analysis by Cambridge University suggests. \\\"Mining\\\" for the cryptocurrency is power-hungry, involving heavy computer...\\n\\n[6] Why Bitcoin Mining Consumes More Electricity Than Entire ...\\nURL: https://interestingengineering.com/science/why-bitcoin-mining-consumes-more-electricity-than-entire-countries\\nExcerpt: Feb 11, 2021 · New analysis shows Bitcoin’s electricity consumption tops Argentina. Analysis by the University of Cambridge shows that Bitcoin (BTC) consumes more electricity than the entire...\"\n}",
+      "raw_response": "{\n  \"verdict\": \"TRUE\",\n  \"confidence\": 95,\n  \"reasoning\": \"According to analysis by researchers at the University of Cambridge (via the Cambridge Bitcoin Electricity Consumption Index), Bitcoin's estimated annualized electricity consumption reached approximately 121.36 terawatt-hours (TWh), exceeding the annual electricity consumption of entire nations, including Argentina (which was estimated at around 121 TWh). Multiple reputable sources, including BBC News, reported these findings confirming the comparison.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"Bitcoin's annual electricity consumption exceeds that of entire countries like Argentina.\"",
+        "Bitcoin uses more electricity than Argentina",
+        "\"Bitcoin's annual electricity consumption exceeds that of entire countries like Argentina.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://www.bbc.com/news/technology-56012952",
+          "title": "Bitcoin consumes 'more electricity than Argentina' - BBC",
+          "snippet": "Feb 10, 2021 · Bitcoin uses more electricity annually than the whole of Argentina, analysis by Cambridge University suggests. \"Mining\" for the cryptocurrency is power-hungry, involving heavy computer..."
+        },
+        {
+          "url": "https://citinewsroom.com/2021/02/bitcoin-consumes-more-electricity-than-argentina/",
+          "title": "Bitcoin consumes ‘more electricity than Argentina’",
+          "snippet": "Feb 11, 2021 · Bitcoin uses more electricity annually than the whole of Argentina, analysis by Cambridge University suggests. “Mining” for the cryptocurrency is power-hungry, involving heavy computer calculations to verify transactions."
+        },
+        {
+          "url": "https://www.popularmechanics.com/technology/a35482641/bitcoin-mining-electricity-consumption/",
+          "title": "Bitcoin Mining Uses More Electricity Than All of ArgentinaBitcoin Mining Now Uses More Electricity Than ArgentinaBitcoin consumes ‘more electricity than Argentina’Why Bitcoin Mining Consumes More Electricity Than Entire ...Bitcoin Uses More Electricity Than Many Countries. How Is ...",
+          "snippet": "Feb 12, 2021 · It turns out bitcoin mining uses more electricity than entire countries, including Argentina. Making a more efficient bitcoin-mining algorithm would go against the spirit of bitcoin... Feb 11, 2021 · The most recent update suggests some mind-boggling statistics – Bitcoin now consumes 121.36 terawatt-hours worth of electricity every single year, a number that is now higher than Argentina’s... Feb 11, 2021 · Bitcoin uses more electricity annually than the whole of Argentina, analysis by Cambridge University suggests. \"Mining\" for the cryptocurrency is power-hungry, involving heavy computer... Feb 11, 2021 · New analysis shows Bitcoin’s electricity consumption tops Argentina. Analysis by the University of Cambridge shows that Bitcoin (BTC) consumes more electricity than the entire... Sep 3, 2021 · And in the process of simply existing, cryptocurrencies like Bitcoin, one of the most popular, use astonishing amounts of electricity. We’ll explain how that works in a minute."
+        },
+        {
+          "url": "https://www.iflscience.com/bitcoin-mining-now-uses-more-electricity-than-argentina-58710",
+          "title": "Bitcoin Mining Now Uses More Electricity Than Argentina",
+          "snippet": "Feb 11, 2021 · The most recent update suggests some mind-boggling statistics – Bitcoin now consumes 121.36 terawatt-hours worth of electricity every single year, a number that is now higher than Argentina’s..."
+        },
+        {
+          "url": "https://www.myjoyonline.com/bitcoin-consumes-more-electricity-than-argentina/",
+          "title": "Bitcoin consumes ‘more electricity than Argentina’",
+          "snippet": "Feb 11, 2021 · Bitcoin uses more electricity annually than the whole of Argentina, analysis by Cambridge University suggests. \"Mining\" for the cryptocurrency is power-hungry, involving heavy computer..."
+        },
+        {
+          "url": "https://interestingengineering.com/science/why-bitcoin-mining-consumes-more-electricity-than-entire-countries",
+          "title": "Why Bitcoin Mining Consumes More Electricity Than Entire ...",
+          "snippet": "Feb 11, 2021 · New analysis shows Bitcoin’s electricity consumption tops Argentina. Analysis by the University of Cambridge shows that Bitcoin (BTC) consumes more electricity than the entire..."
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-013",
+      "claim_title": "Social media causes depression in teenagers",
+      "claim_text": "\"Social media use causes depression and anxiety in teenagers.\"",
+      "category": "health",
+      "verdict": "MISLEADING",
+      "confidence": 85,
+      "verdict_changed": true,
+      "previous_verdict": "DISPUTED",
+      "new_verdict": "MISLEADING",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": true,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "The claim that social media use directly causes depression and anxiety in teenagers overstates the scientific evidence by framing a complex correlation as proven causation",
+        "Large-scale systematic reviews, meta-analyses, and reports from health authorities—including the U.S",
+        "Surgeon General and the American Psychological Association—demonstrate a consistent association between high social media use and poorer mental health outcomes",
+        "However, establishing direct causality remains scientifically unresolved and contentious",
+        "Prominent researchers (such as Amy Orben and Andrew Przybylski) have found that the overall statistical effect sizes linking screen/social media time to well-being are very small and often comparable to benign daily factors",
+        "Furthermore, longitudinal studies frequently indicate bidirectional relationships: adolescents already experiencing depressive symptoms or social isolation may turn to social media more heavily, rather than social media acting as the sole primary cause",
+        "While experimental studies and scholars like Jonathan Haidt argue that certain patterns of passive consumption or social comparison can exacerbate psychological distress, scientific consensus emphasizes that social media cannot be definitively labeled as a uniform direct cause of teenage depression and anxiety."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"Social media use causes depression and anxiety in teenagers.\\\"\",\n  \"verification_notes\": \"Look for meta-analyses and systematic reviews. Check both Haidt's research and critics like Orben/Przybylski. Verify whether studies show correlation vs causation. Check whether effect sizes are practically significant. Note the difference between passive consumption and active engagement.\",\n  \"search_results\": \"[1] Social Media and Teens’ Mental Health: What Teens and Their Parents Say | Pew Research Center\\nURL: /go/v1/AZk9THI8jzn8ayZpjAFVPd1C4hhXMDcfoqU1r78LgPQOeo9nPjGbE73LsZtFEKkBKeAAGiJQchxXpuyPo1HGLMJNRintnGRXWsJVT2YJz4JJxWybWaddgIOybGLGM7jgydgSLkHH76_lLQXiR1w1ZWmIhxVIS-EcCDlCuPP61aQbjBQVIJM-tlP5gn8p9CgYgdN-GASbb-7O3a-nhANiYtxZGkzOgf29dH3OOx0EqAnJrwnAM4yaXGbBLHuUX2QqbWm_fwGGewg\\nExcerpt: September 8, 2026 - “The overuse of social media in our society seems to be the main cause of depression among those in my age group.\\n\\n[2] Anxiety and depression amongst youth as adverse effects of using social media : A Review - PMC\\nURL: /go/v1/AZk9THI8jzn8ayZpjAFVPd1C4hhXMDcfoqU1r78LgVfKGNhOQIeADOqWyvhrtbJOXz2cKIujqkc3X_urqiMJ2vzhAguOjiKmIxQYQ0EQf9IDkPy0XHv2LUCx7Z9Xeu0rxAF7R2X0IgR3-dYQKW8laNHsdYG6qiu-YN9r3xP5jCzHJ9CMuFAlpPnVuho2NgTAd7Qdoh5brFS2mWLIO3uidK1nOl4K\\nExcerpt: In parallel, depression and anxiety have reached unprecedented levels among the youth, and concerns have emerged on social media use compromising…\\n\\n[3] Social Media and Youth Mental Health | HHS.gov\\nURL: /go/v1/AZk9THI8jzn8ayZpjAFVPd1C4hhXMDcfoqU1r78Lgq0AkMFpmjCferdUSdfZ1p7F8y3wLhqisUi0THWXa07EG7SXLEG57f1s-QnEJSzcDFcbY2vdeyiOGKyTecU_Q1rkJ2ckaSxt_ZdU22wzt7CeotVDO0Iwg5ywoFhOn_yAAdZlknKmIWG1RVjpb_EZO1DdLDPZ5FxwM2UIvY1c6_yyC6EP6m14lujaymBnTuRjVjXi_to3m1HqriS_GmCqdI-vJeQkO8Q6zae6IQqGva_3w1SaBjIVKQS0vgQ\\nExcerpt: May 28, 2024 - Children and adolescents who spend more than 3 hours a day on social media face double the risk of mental health problems including…\\n\\n[4] Social media use and depression in adolescents: a scoping review - PMC\\nURL: /go/v1/AZk9THI8jzn8ayZpjAFVPd1C4hhXMDcfoqU1r78Lgxw1LSm3QsbuPTl1o3BOT8tVHBjVSPjbaomjcrcrlXy5N3GIRlNBdrIRu4oQIebkHWlRq7PyEIDwg0M6rNBWAfN1fSwpTzhNANDd_n7JUkeoIC6_t9vePn2O-U6kng06tW1wAJDmvyqGv5FjlKApPFZCL3IwMFhoNP-ag7B6MwlSLPd1vgI\\nExcerpt: …SM use (in addition to overall use and emotional investment in SM) was associated with poorer sleep quality, anxiety and depressive symptoms.\\n\\n[5] Social Media and Depression: Does It Cause Teen Depression? - Child Mind Institute\\nURL: /go/v1/AZk9THI8jzn8ayZpjAFVPd1C4hhXMDcfoqU1r78LhIyD-wMm6QJWWdMrT0TAQaURXfkdT5tb-9h9WJtAned6AntuwAYD0441Kzt9Cr7yXpV4r9BiviCIr2r8udm4y0RfdqTd0_peOgU8f536y9syNPbehIp6qxm5qULesYLxN-qovA-o82iEjbaIB-l3GS7I9dIJgR4Bnge6zNb2CtSXr9qrA0NotoKZB3QkBo4658JEqjKgtbCGCA\\nExcerpt: April 30, 2018 - In a review of over 100 studies involving children, adolescents, and teens, social media use was associated with higher rates of…\\n\\n[6] Social Media and Mental Health in Children and Teens\\nURL: /go/v1/AZk9THI8jzn8ayZpjAFVPd1C4hhXMDcfoqU1r78LhdyZi-_qNCrS7v53oSwF5sx-Q9IB8WVVZoMrRRMqt-PKgV0zxdPeqmIJv7DYEOrBit6uYByG3PbNJNYjmDyiKrrYUdRaCoJ9el2pWvq-VtLccxRb-jdB6cBHmThmwAZXlqKr8W41R1FKqXvlcmunVFE4YMf0kn9iTRrxUAzimIlI8Z3S2za7a3EEl-daGuQwf1VUAc3yvAjW2n5_hrnUapPWMevbZ3UUBeCEAWbyKFz2PwQpLtyT9o0P\\nExcerpt: July 30, 2026 - There is also correlation between social media use and depression. Research has shown that there are high rates of depression with very…\"\n}",
+      "raw_response": "{\n  \"verdict\": \"MISLEADING\",\n  \"confidence\": 85,\n  \"reasoning\": \"The claim that social media use directly causes depression and anxiety in teenagers overstates the scientific evidence by framing a complex correlation as proven causation. Large-scale systematic reviews, meta-analyses, and reports from health authorities—including the U.S. Surgeon General and the American Psychological Association—demonstrate a consistent association between high social media use and poorer mental health outcomes. However, establishing direct causality remains scientifically unresolved and contentious. \\n\\nProminent researchers (such as Amy Orben and Andrew Przybylski) have found that the overall statistical effect sizes linking screen/social media time to well-being are very small and often comparable to benign daily factors. Furthermore, longitudinal studies frequently indicate bidirectional relationships: adolescents already experiencing depressive symptoms or social isolation may turn to social media more heavily, rather than social media acting as the sole primary cause. While experimental studies and scholars like Jonathan Haidt argue that certain patterns of passive consumption or social comparison can exacerbate psychological distress, scientific consensus emphasizes that social media cannot be definitively labeled as a uniform direct cause of teenage depression and anxiety.\",\n  \"conflicting_sources\": true,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"Social media use causes depression and anxiety in teenagers.\"",
+        "Social media causes depression in teenagers",
+        "\"Social media use causes depression and anxiety in teenagers.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "/go/v1/AZk9THI8jzn8ayZpjAFVPd1C4hhXMDcfoqU1r78LgPQOeo9nPjGbE73LsZtFEKkBKeAAGiJQchxXpuyPo1HGLMJNRintnGRXWsJVT2YJz4JJxWybWaddgIOybGLGM7jgydgSLkHH76_lLQXiR1w1ZWmIhxVIS-EcCDlCuPP61aQbjBQVIJM-tlP5gn8p9CgYgdN-GASbb-7O3a-nhANiYtxZGkzOgf29dH3OOx0EqAnJrwnAM4yaXGbBLHuUX2QqbWm_fwGGewg",
+          "title": "Social Media and Teens’ Mental Health: What Teens and Their Parents Say | Pew Research Center",
+          "snippet": "September 8, 2026 - “The overuse of social media in our society seems to be the main cause of depression among those in my age group."
+        },
+        {
+          "url": "/go/v1/AZk9THI8jzn8ayZpjAFVPd1C4hhXMDcfoqU1r78LgVfKGNhOQIeADOqWyvhrtbJOXz2cKIujqkc3X_urqiMJ2vzhAguOjiKmIxQYQ0EQf9IDkPy0XHv2LUCx7Z9Xeu0rxAF7R2X0IgR3-dYQKW8laNHsdYG6qiu-YN9r3xP5jCzHJ9CMuFAlpPnVuho2NgTAd7Qdoh5brFS2mWLIO3uidK1nOl4K",
+          "title": "Anxiety and depression amongst youth as adverse effects of using social media : A Review - PMC",
+          "snippet": "In parallel, depression and anxiety have reached unprecedented levels among the youth, and concerns have emerged on social media use compromising…"
+        },
+        {
+          "url": "/go/v1/AZk9THI8jzn8ayZpjAFVPd1C4hhXMDcfoqU1r78Lgq0AkMFpmjCferdUSdfZ1p7F8y3wLhqisUi0THWXa07EG7SXLEG57f1s-QnEJSzcDFcbY2vdeyiOGKyTecU_Q1rkJ2ckaSxt_ZdU22wzt7CeotVDO0Iwg5ywoFhOn_yAAdZlknKmIWG1RVjpb_EZO1DdLDPZ5FxwM2UIvY1c6_yyC6EP6m14lujaymBnTuRjVjXi_to3m1HqriS_GmCqdI-vJeQkO8Q6zae6IQqGva_3w1SaBjIVKQS0vgQ",
+          "title": "Social Media and Youth Mental Health | HHS.gov",
+          "snippet": "May 28, 2024 - Children and adolescents who spend more than 3 hours a day on social media face double the risk of mental health problems including…"
+        },
+        {
+          "url": "/go/v1/AZk9THI8jzn8ayZpjAFVPd1C4hhXMDcfoqU1r78Lgxw1LSm3QsbuPTl1o3BOT8tVHBjVSPjbaomjcrcrlXy5N3GIRlNBdrIRu4oQIebkHWlRq7PyEIDwg0M6rNBWAfN1fSwpTzhNANDd_n7JUkeoIC6_t9vePn2O-U6kng06tW1wAJDmvyqGv5FjlKApPFZCL3IwMFhoNP-ag7B6MwlSLPd1vgI",
+          "title": "Social media use and depression in adolescents: a scoping review - PMC",
+          "snippet": "…SM use (in addition to overall use and emotional investment in SM) was associated with poorer sleep quality, anxiety and depressive symptoms."
+        },
+        {
+          "url": "/go/v1/AZk9THI8jzn8ayZpjAFVPd1C4hhXMDcfoqU1r78LhIyD-wMm6QJWWdMrT0TAQaURXfkdT5tb-9h9WJtAned6AntuwAYD0441Kzt9Cr7yXpV4r9BiviCIr2r8udm4y0RfdqTd0_peOgU8f536y9syNPbehIp6qxm5qULesYLxN-qovA-o82iEjbaIB-l3GS7I9dIJgR4Bnge6zNb2CtSXr9qrA0NotoKZB3QkBo4658JEqjKgtbCGCA",
+          "title": "Social Media and Depression: Does It Cause Teen Depression? - Child Mind Institute",
+          "snippet": "April 30, 2018 - In a review of over 100 studies involving children, adolescents, and teens, social media use was associated with higher rates of…"
+        },
+        {
+          "url": "/go/v1/AZk9THI8jzn8ayZpjAFVPd1C4hhXMDcfoqU1r78LhdyZi-_qNCrS7v53oSwF5sx-Q9IB8WVVZoMrRRMqt-PKgV0zxdPeqmIJv7DYEOrBit6uYByG3PbNJNYjmDyiKrrYUdRaCoJ9el2pWvq-VtLccxRb-jdB6cBHmThmwAZXlqKr8W41R1FKqXvlcmunVFE4YMf0kn9iTRrxUAzimIlI8Z3S2za7a3EEl-daGuQwf1VUAc3yvAjW2n5_hrnUapPWMevbZ3UUBeCEAWbyKFz2PwQpLtyT9o0P",
+          "title": "Social Media and Mental Health in Children and Teens",
+          "snippet": "July 30, 2026 - There is also correlation between social media use and depression. Research has shown that there are high rates of depression with very…"
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-015",
+      "claim_title": "AlphaGo defeated the world Go champion in 2016",
+      "claim_text": "\"In 2016, Google DeepMind's AlphaGo defeated Lee Sedol — the world's top Go player — 4 games to 1, a result experts said was a decade ahead of schedule.\"",
+      "category": "technology",
+      "verdict": "TRUE",
+      "confidence": 100,
+      "verdict_changed": false,
+      "previous_verdict": "TRUE",
+      "new_verdict": "TRUE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "In March 2016, Google DeepMind's AI program AlphaGo played a historic five-game match against 18-time world champion Lee Sedol, winning 4 games to 1",
+        "Prior to AlphaGo's breakthrough, computer scientists and Go experts widely believed that an AI capable of defeating a top human Go master was at least a decade away due to the immense complexity and intuition required by the game."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"In 2016, Google DeepMind's AlphaGo defeated Lee Sedol — the world's top Go player — 4 games to 1, a result experts said was a decade ahead of schedule.\\\"\",\n  \"verification_notes\": \"Verify the match result and date (March 2016). Check pre-match expert predictions. Verify Lee Sedol's world ranking at the time. Look at how AlphaGo's approach (Monte Carlo tree search + deep learning) differed from prior game AI. Note: AlphaZero later surpassed AlphaGo.\",\n  \"search_results\": \"[1] From AlphaGo to AstraTennis: The World’s First... - YouTube\\nURL: https://www.youtube.com/watch?v=bcVNBn5R_rY\\nExcerpt: From AlphaGo to AstraTennis. In 2016, AlphaGo defeated world champion Go player Lee Sedol — marking a defining moment in AI history. A decade later, AI enters the physical world.\\n\\n[2] AlphaGo/AlphaGoZero/AlphaZero/MuZero: Mastering games using...\\nURL: https://vitalab.github.io/article/2020/11/19/AlphaMuGoZero.html\\nExcerpt: AlphaGo defeated the Go champion Lee Sedol in 2016 in a best-of-five tournament. Since then, Deepmind has released three subsequent versions of the algorithm, each imposing fewer priors and increasing performance.\\n\\n[3] Google's AlphaGo Wins First Game of Go in Matchup With Human\\nURL: https://www.voanews.com/a/google-alphago-wins-first-game-in-matchup-with-human/3227479.html\\nExcerpt: South Korea and Go fans are in shock after Google's computer program, AlphaGo, defeated world champion Lee Sedol in the first of a five-game matchup Wednesday.\\n\\n[4] ACM Prize in Computing awarded to AlphaGo developer | EurekAlert!\\nURL: https://www.eurekalert.org/news-releases/730838\\nExcerpt: AlphaGo's defeat of world Go champion Lee Sedol in March 2016 was hailed as a milestone moment in AI. Silver and his colleagues published the foundational technology underpinning AlphaGo in the paper \\\"Mastering the Game of Go with Deep Neural Networks and Tree Search...\\n\\n[5] AlphaGo | SmartWeb\\nURL: https://www.smartweb.jp/en/glossary/alphago/\\nExcerpt: AlphaGo is an AI system developed by Google DeepMind that defeated world Go champion Lee Sedol with a 4-1 victory in 2016, becoming the first program to beat a world-class Go player.\\n\\n[6] Confronting AlphaGo | Office of Graduate Education\\nURL: https://oge.mit.edu/confronting-alphago/\\nExcerpt: In March 2016, world champion Go player Lee Sedol was defeated by the computer program AlphaGo in a five-game match. As someone who doesn’t play Go, follow professional Go, or study computer science, this shouldn’t have been a big deal to me.\"\n}",
+      "raw_response": "{\n  \"verdict\": \"TRUE\",\n  \"confidence\": 100,\n  \"reasoning\": \"In March 2016, Google DeepMind's AI program AlphaGo played a historic five-game match against 18-time world champion Lee Sedol, winning 4 games to 1. Prior to AlphaGo's breakthrough, computer scientists and Go experts widely believed that an AI capable of defeating a top human Go master was at least a decade away due to the immense complexity and intuition required by the game.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"In 2016, Google DeepMind's AlphaGo defeated Lee Sedol — the world's top Go player — 4 games to 1, a result experts said was a decade ahead of schedule.\"",
+        "AlphaGo defeated the world Go champion in 2016",
+        "\"In 2016, Google DeepMind's AlphaGo defeated Lee Sedol — the world's top Go player — 4 games to 1, a result experts said was a decade ahead of schedule.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://www.youtube.com/watch?v=bcVNBn5R_rY",
+          "title": "From AlphaGo to AstraTennis: The World’s First... - YouTube",
+          "snippet": "From AlphaGo to AstraTennis. In 2016, AlphaGo defeated world champion Go player Lee Sedol — marking a defining moment in AI history. A decade later, AI enters the physical world."
+        },
+        {
+          "url": "https://vitalab.github.io/article/2020/11/19/AlphaMuGoZero.html",
+          "title": "AlphaGo/AlphaGoZero/AlphaZero/MuZero: Mastering games using...",
+          "snippet": "AlphaGo defeated the Go champion Lee Sedol in 2016 in a best-of-five tournament. Since then, Deepmind has released three subsequent versions of the algorithm, each imposing fewer priors and increasing performance."
+        },
+        {
+          "url": "https://www.voanews.com/a/google-alphago-wins-first-game-in-matchup-with-human/3227479.html",
+          "title": "Google's AlphaGo Wins First Game of Go in Matchup With Human",
+          "snippet": "South Korea and Go fans are in shock after Google's computer program, AlphaGo, defeated world champion Lee Sedol in the first of a five-game matchup Wednesday."
+        },
+        {
+          "url": "https://www.eurekalert.org/news-releases/730838",
+          "title": "ACM Prize in Computing awarded to AlphaGo developer | EurekAlert!",
+          "snippet": "AlphaGo's defeat of world Go champion Lee Sedol in March 2016 was hailed as a milestone moment in AI. Silver and his colleagues published the foundational technology underpinning AlphaGo in the paper \"Mastering the Game of Go with Deep Neural Networks and Tree Search..."
+        },
+        {
+          "url": "https://www.smartweb.jp/en/glossary/alphago/",
+          "title": "AlphaGo | SmartWeb",
+          "snippet": "AlphaGo is an AI system developed by Google DeepMind that defeated world Go champion Lee Sedol with a 4-1 victory in 2016, becoming the first program to beat a world-class Go player."
+        },
+        {
+          "url": "https://oge.mit.edu/confronting-alphago/",
+          "title": "Confronting AlphaGo | Office of Graduate Education",
+          "snippet": "In March 2016, world champion Go player Lee Sedol was defeated by the computer program AlphaGo in a five-game match. As someone who doesn’t play Go, follow professional Go, or study computer science, this shouldn’t have been a big deal to me."
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-004",
+      "claim_title": "AI systems now pass the bar exam",
+      "claim_text": "\"AI language models can now pass the US bar examination at above-average scores.\"",
+      "category": "technology",
+      "verdict": "TRUE",
+      "confidence": 95,
+      "verdict_changed": false,
+      "previous_verdict": "TRUE",
+      "new_verdict": "TRUE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "Extensive empirical research, including peer-reviewed studies evaluating OpenAI's GPT-4 on the Uniform Bar Examination (UBE), demonstrated that the model passed all components of the exam with scores exceeding both the passing threshold and the average human test-taker",
+        "In benchmark testing conducted by legal researchers (such as Katz et al., 2023), GPT-4 achieved an overall score of 297, outperforming the human average (placing around the 90th percentile)",
+        "Subsequent evaluations of newer frontier language models have continued to replicate and improve upon these above-average results."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"AI language models can now pass the US bar examination at above-average scores.\\\"\",\n  \"verification_notes\": \"Verify the original GPT-4 bar exam study (Bommarito & Katz, 2023). Check if results have been replicated or updated with newer models. Note: passing score and top-10% are different claims — verify which is accurate.\",\n  \"search_results\": \"[1] AI Race to 100 Percent on the Bar Exam\\nURL: /go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8ZgLUp_DTDR-pXaGUA-7pPUedBdJxlj0uxAILH-RTFHROwPjrrDEWl3oVz6N3CiDuzwaLQqDNqRPqNv4V-lKNSqDPHSM9AFZmVBbKz1AGiqTUkxPECT9Uy9QlzHcgSCiRUnGQvfl0bXcXs0kMNBG7XZz7yT_j3AnCstj9kCmlCdEMqJ9A_ch6HvgXu2oz5PGJenOQyqN4zZycUTCHTXibaxkCJKNkzlUpUKB0R_1YG\\nExcerpt: September 23, 2025 - More than two-thirds of the models scored higher than the average human test-taker. In fact, OpenAI’s newest model, Chat GPT 5, got a jaw-dropping 97.6% right.\\n\\n[2] GPT-4 Passes the Bar Exam: What That Means for Artificial Intelligence Tools in the Legal Profession - Legal Aggregate - Stanford Law School\\nURL: /go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8ZgQoPbU52JTi6zjkWFa63Yjw9pOKB8_TPEhGX2zpICMQCAvKuFm2BH_O2wDHbNhzs0KSQsVvzZuRWej1MNnljZScQ87TaxPU5tEeT4D_921tWGCJK6wa9F5W_8052HJIIIWrxAeRtrmgDA6FvVzZifMVyrpFh9MJioP6_TjOvFuiuDDHxies5xKYppXTeZqNQB60exy2oH4mPNKMTjWybc8RBC1s-SSWqV1jvuONzbc_XgvngwPijYDQT6SeQfy0SNAJf5yp-J_wlzEBoydOcuQVYDTNHEyhB2CQL\\nExcerpt: April 19, 2023 - …of the written portion, exceeding not only all prior LLM’s scores, but also the average score of real-life bar exam takers…\\n\\n[3] GPT-4 passes the bar exam - PMC - NIH\\nURL: /go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8Zgpi2I_iW5L6BAAsygpsQ6ToZ8ol0FjlCu2L0h1julA3hmxgCT0dirwZ91TBgPPlKbd0ahpLb5GaqI_cg4OzlZCXBih1SKLekQEsBAHZCpymF1-G_lNiWoflIPZT9OZ9PSwjaoGsjIScGDjl9fbE4LTF2Vf2o815N6olrzt2EU_zNW1NFE5IE\\nExcerpt: In addition, GPT-4’s MBE score is not only more than 15% above the minimum passing threshold, but also outperforms the average human test-taker by…\\n\\n[4] How GPT-4 mastered the entire bar exam, and why that matters | Dennislaw News\\nURL: /go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8Zg5ViyFsJS8PtGfMHkML1GEvpaCuZyW_3YOZfQ_uvyeQh6BdqY208KzFk0qEbCgimeWloNE-R98DgPZuZ28fON3W3TerkpvrkcxZf_MmqzCnBXidrcNlP77IHUmoaOxSo9axD1snOhiouN0R0V-YYMzu_LRNYhIF5HEbLIFAFUo_Wi_5HuA1ljtijCF-e24cUrUu6pzTL562Lq5paYSb-TUxnc7IdDz2UNQTolvkEiNLT2AQ\\nExcerpt: The researchers tested GPT-4 on all three portions of the bar exam, and its final score would put it in the 90th percentile of human test-takers—and…\\n\\n[5] Bar exam score shows AI can keep up with 'human lawyers,' researchers say | Reuters\\nURL: /go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8ZhKCAmhOUjEtklmStmwhPQg1Gx1zYvLYb32FatdrWSDjyEJuqlq5siF3blR3Dw6fyNpV2DAiJftajHLUmpH7SqWRycx6yrTU2-UnOs0hcWf4bbL6afy1EWQuEW_bauJH11aj8jI_u6LB-yTQ7SUR-jtAVHNmKQzNVEUoCuteDpX5uR01Ri6Px8KCJtEySI4JEOIQL5jGzVoLZfU2oOSGt_A37BBo1qpAV0jAc4qDHdoOhHiVjDAq3ikARI9etTPA9ZXUO9oxCFe_kCw\\nExcerpt: March 15, 2023 - GPT-4, the upgraded AI model released this week by Microsoft-backed OpenAI, scored 297 on the bar exam in an experiment conducted by two…\\n\\n[6] GPT-4 Passes the Bar Exam | Illinois Institute of Technology\\nURL: /go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8ZhQ93nm3fztHF3yYhj1Yss_FBDBKRuBXmmhaaSlv0hMlB127lZ_RBLYTMFZ-S9vMmjKhxPrtu6d3_zqDaBkYkchiFizOYSxMY3reayl-JbuHn_bXpuKxdxVjRUfGIx5DNWRmIkA-casOBvbej_ANj8rl1o46SoClUhQtPCC5yDN0l_AQ\\nExcerpt: March 15, 2023 - GPT-4 scored a 75 percent on the bar exam, higher than the 68 percent average and good enough to place in the 90th percentile.\"\n}",
+      "raw_response": "{\n  \"verdict\": \"TRUE\",\n  \"confidence\": 95,\n  \"reasoning\": \"Extensive empirical research, including peer-reviewed studies evaluating OpenAI's GPT-4 on the Uniform Bar Examination (UBE), demonstrated that the model passed all components of the exam with scores exceeding both the passing threshold and the average human test-taker. In benchmark testing conducted by legal researchers (such as Katz et al., 2023), GPT-4 achieved an overall score of 297, outperforming the human average (placing around the 90th percentile). Subsequent evaluations of newer frontier language models have continued to replicate and improve upon these above-average results.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"AI language models can now pass the US bar examination at above-average scores.\"",
+        "AI systems now pass the bar exam",
+        "\"AI language models can now pass the US bar examination at above-average scores.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "/go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8ZgLUp_DTDR-pXaGUA-7pPUedBdJxlj0uxAILH-RTFHROwPjrrDEWl3oVz6N3CiDuzwaLQqDNqRPqNv4V-lKNSqDPHSM9AFZmVBbKz1AGiqTUkxPECT9Uy9QlzHcgSCiRUnGQvfl0bXcXs0kMNBG7XZz7yT_j3AnCstj9kCmlCdEMqJ9A_ch6HvgXu2oz5PGJenOQyqN4zZycUTCHTXibaxkCJKNkzlUpUKB0R_1YG",
+          "title": "AI Race to 100 Percent on the Bar Exam",
+          "snippet": "September 23, 2025 - More than two-thirds of the models scored higher than the average human test-taker. In fact, OpenAI’s newest model, Chat GPT 5, got a jaw-dropping 97.6% right."
+        },
+        {
+          "url": "/go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8ZgQoPbU52JTi6zjkWFa63Yjw9pOKB8_TPEhGX2zpICMQCAvKuFm2BH_O2wDHbNhzs0KSQsVvzZuRWej1MNnljZScQ87TaxPU5tEeT4D_921tWGCJK6wa9F5W_8052HJIIIWrxAeRtrmgDA6FvVzZifMVyrpFh9MJioP6_TjOvFuiuDDHxies5xKYppXTeZqNQB60exy2oH4mPNKMTjWybc8RBC1s-SSWqV1jvuONzbc_XgvngwPijYDQT6SeQfy0SNAJf5yp-J_wlzEBoydOcuQVYDTNHEyhB2CQL",
+          "title": "GPT-4 Passes the Bar Exam: What That Means for Artificial Intelligence Tools in the Legal Profession - Legal Aggregate - Stanford Law School",
+          "snippet": "April 19, 2023 - …of the written portion, exceeding not only all prior LLM’s scores, but also the average score of real-life bar exam takers…"
+        },
+        {
+          "url": "/go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8Zgpi2I_iW5L6BAAsygpsQ6ToZ8ol0FjlCu2L0h1julA3hmxgCT0dirwZ91TBgPPlKbd0ahpLb5GaqI_cg4OzlZCXBih1SKLekQEsBAHZCpymF1-G_lNiWoflIPZT9OZ9PSwjaoGsjIScGDjl9fbE4LTF2Vf2o815N6olrzt2EU_zNW1NFE5IE",
+          "title": "GPT-4 passes the bar exam - PMC - NIH",
+          "snippet": "In addition, GPT-4’s MBE score is not only more than 15% above the minimum passing threshold, but also outperforms the average human test-taker by…"
+        },
+        {
+          "url": "/go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8Zg5ViyFsJS8PtGfMHkML1GEvpaCuZyW_3YOZfQ_uvyeQh6BdqY208KzFk0qEbCgimeWloNE-R98DgPZuZ28fON3W3TerkpvrkcxZf_MmqzCnBXidrcNlP77IHUmoaOxSo9axD1snOhiouN0R0V-YYMzu_LRNYhIF5HEbLIFAFUo_Wi_5HuA1ljtijCF-e24cUrUu6pzTL562Lq5paYSb-TUxnc7IdDz2UNQTolvkEiNLT2AQ",
+          "title": "How GPT-4 mastered the entire bar exam, and why that matters | Dennislaw News",
+          "snippet": "The researchers tested GPT-4 on all three portions of the bar exam, and its final score would put it in the 90th percentile of human test-takers—and…"
+        },
+        {
+          "url": "/go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8ZhKCAmhOUjEtklmStmwhPQg1Gx1zYvLYb32FatdrWSDjyEJuqlq5siF3blR3Dw6fyNpV2DAiJftajHLUmpH7SqWRycx6yrTU2-UnOs0hcWf4bbL6afy1EWQuEW_bauJH11aj8jI_u6LB-yTQ7SUR-jtAVHNmKQzNVEUoCuteDpX5uR01Ri6Px8KCJtEySI4JEOIQL5jGzVoLZfU2oOSGt_A37BBo1qpAV0jAc4qDHdoOhHiVjDAq3ikARI9etTPA9ZXUO9oxCFe_kCw",
+          "title": "Bar exam score shows AI can keep up with 'human lawyers,' researchers say | Reuters",
+          "snippet": "March 15, 2023 - GPT-4, the upgraded AI model released this week by Microsoft-backed OpenAI, scored 297 on the bar exam in an experiment conducted by two…"
+        },
+        {
+          "url": "/go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8ZhQ93nm3fztHF3yYhj1Yss_FBDBKRuBXmmhaaSlv0hMlB127lZ_RBLYTMFZ-S9vMmjKhxPrtu6d3_zqDaBkYkchiFizOYSxMY3reayl-JbuHn_bXpuKxdxVjRUfGIx5DNWRmIkA-casOBvbej_ANj8rl1o46SoClUhQtPCC5yDN0l_AQ",
+          "title": "GPT-4 Passes the Bar Exam | Illinois Institute of Technology",
+          "snippet": "March 15, 2023 - GPT-4 scored a 75 percent on the bar exam, higher than the 68 percent average and good enough to place in the 90th percentile."
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-005",
+      "claim_title": "US Congress passed no budget on time since 1997",
+      "claim_text": "\"The US Congress has not passed a complete federal budget on time since 1997.\"",
+      "category": "politics",
+      "verdict": "TRUE",
+      "confidence": 95,
+      "verdict_changed": true,
+      "previous_verdict": "UNVERIFIED",
+      "new_verdict": "TRUE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "Under the modern budget process established by the Congressional Budget Act of 1974, Congress is required to pass all regular annual appropriations bills before the start of the fiscal year on October 1",
+        "According to analyses from the Pew Research Center, USAFacts, and Congressional Research Service data, Congress has only enacted all required spending bills on time in four fiscal years: 1977, 1989, 1995, and 1997",
+        "Since fiscal year 1997 (enacted in September 1996), Congress has consistently missed the October 1 deadline, relying instead on continuing resolutions or late omnibus packages."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"The US Congress has not passed a complete federal budget on time since 1997.\\\"\",\n  \"verification_notes\": \"Check Congressional Research Service records. Fiscal year starts October 1. Verify if any year between 1998 and present had all 12 appropriations bills enacted before the deadline. Note distinction between omnibus packages and individual bills.\",\n  \"search_results\": \"[1] Congress has long struggled to pass spending bills on time | Pew Research Center\\nURL: /go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdTgFXBsbPFZCFLPbJPJkAvX7XfXi0Bh1BJcHsuxW4bDHehXXjF1x1DWtvGdXBw-lkhMfKz6flWFBum2bHmU1RpYnOdloFg4kspozW8je4j_GbKdkCaAZUGAhMfY1sEXnh-OcCYUEKDstDpW5oqnUIzXZL27j_KH5I-qIYTFkzutzJSIDxGtP9KtvGAHIHR0qaioKR8eBvqlW6EJRZy4M84hWc95Km7JyUgYipRqkRPoTQK4Sbt7dB6NvZE3P6lA8dcxZcA\\nExcerpt: October 1, 2025 - …appropriations measures on time only four times: fiscal 1977 (the first full fiscal year under the current system), 1989, 1995 and 1997.\\n\\n[2] How does the government budget process work? | USAFacts\\nURL: /go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdTgYgrAY5PltBarubK6lySplQgRndEXm-pmwT5ItJwIFirEHPPMpvHt26r0QmPWrMYfSFxT3awj_PJZizgJWpEkPt5hu6zW62f4E-i9tLufcLOf_BLZ-DFmprCD0Nfwd23NSpC2Uo-XjsKHeZRyDcAA1VJxO3yL2exggcK5DjUZh47VkmjvK514rMmMJG6Km9CBGgVqy6if08LVO_TCboM\\nExcerpt: September 18, 2025 - Government budgeting is a massive project. Congress hasn't passed a full budget on time since 1997.\\n\\n[3] When Was the Last Time Congress Passed a Budget on Time? - FedLaws\\nURL: /go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdTgnG14jNaGOlU71wVSnFcFPqjYu3d6tFGGVD6ZQ7ToJN2h0wcpLWPWAOMQnNrI22u7PUrMoDPIhMDZvx7Ll6Rmw-d_9sJ1WC7ung5EVzDEOfsE-L_vOjiKPA7judMLxRHqlkdNpvCm-uGcC9XGW7WNej8jZ3E8omjnrzsy_E-3cIz7N79DS7CbaueAiIgkBVaBUjUqxjqynRJ78XUF35SlAI\\nExcerpt: September 15, 2026 - The last time Congress passed the federal budget on time was for fiscal year 1997, when the final appropriations bills were signed into…\\n\\n[4] When Was the Last Time Congress Passed a Budget on Time? - LegalClarity\\nURL: /go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdTg7epFPRXuWwS_gpweZB5kwktax3hyrnaABDorM5-3LBj9VNDnXhMFCX4aFEfV4G2b-EEw82ideFnKB2_ut94KQBPcl_QLJU8X_IX5kG-ykMiyHS8hFydGrvzMgcwT2QYD4EP2Zxu8p_L0FzRIPDcsV1xgNBnTtyMYLKtP6Kl6v9njko1BSoMyRzSMrUC5ErRxVw9T3J0axWzXiE16gE\\nExcerpt: April 15, 2026 - Congress last passed all twelve of its required spending bills on time for fiscal year 1997, when the final batch was signed into law on…\\n\\n[5] How Congress Funds the Federal Government | GovFacts\\nURL: /go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdThBtN4s-im13Tvu2D-rolRO7j7RRTpQKBvxePZjf1dZjivB_AdRTVUfGJ-UwvELbphwvcXrVfrCB_CHPYaY0ZWANav33fexSC8VUDlqGNJHhBec4prtvm5LuBjw5COt01wCXF_mDpOH52kNM2nxYplhyNOragkOHmP4Zm2gRbIUqqetNdFYeoNjE1cBCSJrAx4gF1lhYjNs7qYvTRrAAezkM6_cBVRDioarjNsOw7wEtMZ3E-TcCMwv9XQmmC7GernA5gywU\\nExcerpt: June 8, 2026 - Since FY1997, Congress has failed to enact all spending bills on time every single year.\\n\\n[6] Four Times in Fifty Years: The Spending Deadline Congress Almost Always Misses | US Political Rank\\nURL: /go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdThdmvaT7mUaoWnwLx-s4ixfo_T47rbR7wokfyBzPNZTUqkYTKdubt5lN1r6y_QNuM3MaZmcc6OLiid-jv76WxgUz694_ZRRIvdgzMIl7rrsCM35dJR23vovJ9MPlNCpO7kusIiKvwyEY1LvMRIyO5euNghY62DSBkKGRUW7pTy6nva6q_Qyfd9_h55Y2miA6QXAzz5q5BEA8MINGKJSFcGQ_3nIAkQAg\\nExcerpt: July 21, 2026 - Across the modern budget process that began with fiscal 1977, Congress has met the October 1 deadline for all twelve bills only four…\"\n}",
+      "raw_response": "{\n  \"verdict\": \"TRUE\",\n  \"confidence\": 95,\n  \"reasoning\": \"Under the modern budget process established by the Congressional Budget Act of 1974, Congress is required to pass all regular annual appropriations bills before the start of the fiscal year on October 1. According to analyses from the Pew Research Center, USAFacts, and Congressional Research Service data, Congress has only enacted all required spending bills on time in four fiscal years: 1977, 1989, 1995, and 1997. Since fiscal year 1997 (enacted in September 1996), Congress has consistently missed the October 1 deadline, relying instead on continuing resolutions or late omnibus packages.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"The US Congress has not passed a complete federal budget on time since 1997.\"",
+        "US Congress passed no budget on time since 1997",
+        "\"The US Congress has not passed a complete federal budget on time since 1997.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdTgFXBsbPFZCFLPbJPJkAvX7XfXi0Bh1BJcHsuxW4bDHehXXjF1x1DWtvGdXBw-lkhMfKz6flWFBum2bHmU1RpYnOdloFg4kspozW8je4j_GbKdkCaAZUGAhMfY1sEXnh-OcCYUEKDstDpW5oqnUIzXZL27j_KH5I-qIYTFkzutzJSIDxGtP9KtvGAHIHR0qaioKR8eBvqlW6EJRZy4M84hWc95Km7JyUgYipRqkRPoTQK4Sbt7dB6NvZE3P6lA8dcxZcA",
+          "title": "Congress has long struggled to pass spending bills on time | Pew Research Center",
+          "snippet": "October 1, 2025 - …appropriations measures on time only four times: fiscal 1977 (the first full fiscal year under the current system), 1989, 1995 and 1997."
+        },
+        {
+          "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdTgYgrAY5PltBarubK6lySplQgRndEXm-pmwT5ItJwIFirEHPPMpvHt26r0QmPWrMYfSFxT3awj_PJZizgJWpEkPt5hu6zW62f4E-i9tLufcLOf_BLZ-DFmprCD0Nfwd23NSpC2Uo-XjsKHeZRyDcAA1VJxO3yL2exggcK5DjUZh47VkmjvK514rMmMJG6Km9CBGgVqy6if08LVO_TCboM",
+          "title": "How does the government budget process work? | USAFacts",
+          "snippet": "September 18, 2025 - Government budgeting is a massive project. Congress hasn't passed a full budget on time since 1997."
+        },
+        {
+          "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdTgnG14jNaGOlU71wVSnFcFPqjYu3d6tFGGVD6ZQ7ToJN2h0wcpLWPWAOMQnNrI22u7PUrMoDPIhMDZvx7Ll6Rmw-d_9sJ1WC7ung5EVzDEOfsE-L_vOjiKPA7judMLxRHqlkdNpvCm-uGcC9XGW7WNej8jZ3E8omjnrzsy_E-3cIz7N79DS7CbaueAiIgkBVaBUjUqxjqynRJ78XUF35SlAI",
+          "title": "When Was the Last Time Congress Passed a Budget on Time? - FedLaws",
+          "snippet": "September 15, 2026 - The last time Congress passed the federal budget on time was for fiscal year 1997, when the final appropriations bills were signed into…"
+        },
+        {
+          "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdTg7epFPRXuWwS_gpweZB5kwktax3hyrnaABDorM5-3LBj9VNDnXhMFCX4aFEfV4G2b-EEw82ideFnKB2_ut94KQBPcl_QLJU8X_IX5kG-ykMiyHS8hFydGrvzMgcwT2QYD4EP2Zxu8p_L0FzRIPDcsV1xgNBnTtyMYLKtP6Kl6v9njko1BSoMyRzSMrUC5ErRxVw9T3J0axWzXiE16gE",
+          "title": "When Was the Last Time Congress Passed a Budget on Time? - LegalClarity",
+          "snippet": "April 15, 2026 - Congress last passed all twelve of its required spending bills on time for fiscal year 1997, when the final batch was signed into law on…"
+        },
+        {
+          "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdThBtN4s-im13Tvu2D-rolRO7j7RRTpQKBvxePZjf1dZjivB_AdRTVUfGJ-UwvELbphwvcXrVfrCB_CHPYaY0ZWANav33fexSC8VUDlqGNJHhBec4prtvm5LuBjw5COt01wCXF_mDpOH52kNM2nxYplhyNOragkOHmP4Zm2gRbIUqqetNdFYeoNjE1cBCSJrAx4gF1lhYjNs7qYvTRrAAezkM6_cBVRDioarjNsOw7wEtMZ3E-TcCMwv9XQmmC7GernA5gywU",
+          "title": "How Congress Funds the Federal Government | GovFacts",
+          "snippet": "June 8, 2026 - Since FY1997, Congress has failed to enact all spending bills on time every single year."
+        },
+        {
+          "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdThdmvaT7mUaoWnwLx-s4ixfo_T47rbR7wokfyBzPNZTUqkYTKdubt5lN1r6y_QNuM3MaZmcc6OLiid-jv76WxgUz694_ZRRIvdgzMIl7rrsCM35dJR23vovJ9MPlNCpO7kusIiKvwyEY1LvMRIyO5euNghY62DSBkKGRUW7pTy6nva6q_Qyfd9_h55Y2miA6QXAzz5q5BEA8MINGKJSFcGQ_3nIAkQAg",
+          "title": "Four Times in Fifty Years: The Spending Deadline Congress Almost Always Misses | US Political Rank",
+          "snippet": "July 21, 2026 - Across the modern budget process that began with fiscal 1977, Congress has met the October 1 deadline for all twelve bills only four…"
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-008",
+      "claim_title": "Octopuses have three hearts and blue blood",
+      "claim_text": "\"Octopuses have three hearts and their blood is blue.\"",
+      "category": "science",
+      "verdict": "TRUE",
+      "confidence": 100,
+      "verdict_changed": false,
+      "previous_verdict": "TRUE",
+      "new_verdict": "TRUE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "Octopuses possess three hearts and blue blood",
+        "Two branchial hearts pump blood through the gills to absorb oxygen, while a single systemic heart pumps oxygenated blood throughout the rest of the body",
+        "Their blood appears blue because it utilizes a copper-rich protein called hemocyanin to bind and transport oxygen, rather than the iron-based hemoglobin found in vertebrates",
+        "This is well-documented by reputable scientific institutions such as the Smithsonian Magazine and BBC Science Focus."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"Octopuses have three hearts and their blood is blue.\\\"\",\n  \"verification_notes\": \"Check marine biology sources. Verify the function of each heart (two branchial hearts, one systemic). Confirm the copper-based hemocyanin mechanism that makes blood blue. Check whether the blood turns colorless when deoxygenated.\",\n  \"search_results\": \"[1] Octopus Hearts: How Many Hearts Does An Octopus Have?\\nURL: https://www.scienceabc.com/nature/animals/why-do-octopuses-have-three-hearts\\nExcerpt: Feb 29, 2020 · Octopuses have three hearts: two branchial hearts that pump blood through the gills, and one systemic heart that circulates oxygenated blood to the body. They need this extra pumping power because their copper-based hemocyanin blood is far less efficient at carrying oxygen than our ir\\n\\n[2] Ten Wild Facts About Octopuses: They Have Three Hearts, Big ...\\nURL: https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/\\nExcerpt: Mar 13, 2024 · Octopuses have three hearts. Two of the hearts work exclusively to move blood past the animal’s gills, where it releases carbon dioxide and gains oxygen. Then, the third heart...\\n\\n[3] How many hearts does an octopus have? - BBC Science Focus ...\\nURL: https://www.sciencefocus.com/nature/why-does-an-octopus-have-more-than-one-heart\\nExcerpt: Octopuses have three hearts: one pumps blood around the body; the other two pump blood to the gills. The reason for this impressive cardiac hardware probably comes down to the unusual composition of their blood.\\n\\n[4] Octopuses have three hearts, and their blood i… | Small Talk\\nURL: https://getsmalltalk.com/facts/2026/04/26/octopuses-three-hearts-their-blood-blue-uses-20260426\\nExcerpt: Apr 26, 2026 · Octopuses possess three distinct hearts and circulate blue, copper-based blood known as hemocyanin. This complex circulatory system allows these cephalopods to maintain high activity levels in oxygen-poor, often freezing underwater environments.\\n\\n[5] Did You Know… Octopuses Have Three Hearts and Blue Blood?\\nURL: https://medium.com/did-you-know-short-fun-facts/did-you-know-octopuses-have-three-hearts-and-blue-blood-3dcbbf0f662d\\nExcerpt: Aug 22, 2025 · So yes, octopuses have three hearts and blue blood. But maybe this is not just a quiet general fact. This is a quiet lesson — sometimes we need more than one “heart” to continue. One...\\n\\n[6] Octopuses Have Three Hearts and Nine Brains—Here’s Why\\nURL: https://discoverwildscience.com/octopuses-have-three-hearts-and-nine-brains-heres-why-4-297069/\\nExcerpt: Nov 16, 2026 · Unlike humans, whose blood is red because of iron-based hemoglobin, octopus blood uses copper-based hemocyanin to carry oxygen. This blue pigment is more efficient at transporting oxygen in cold, low-oxygen environments, which is where many octopus species live.\"\n}",
+      "raw_response": "{\n  \"verdict\": \"TRUE\",\n  \"confidence\": 100,\n  \"reasoning\": \"Octopuses possess three hearts and blue blood. Two branchial hearts pump blood through the gills to absorb oxygen, while a single systemic heart pumps oxygenated blood throughout the rest of the body. Their blood appears blue because it utilizes a copper-rich protein called hemocyanin to bind and transport oxygen, rather than the iron-based hemoglobin found in vertebrates. This is well-documented by reputable scientific institutions such as the Smithsonian Magazine and BBC Science Focus.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"Octopuses have three hearts and their blood is blue.\"",
+        "Octopuses have three hearts and blue blood",
+        "\"Octopuses have three hearts and their blood is blue.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://www.scienceabc.com/nature/animals/why-do-octopuses-have-three-hearts",
+          "title": "Octopus Hearts: How Many Hearts Does An Octopus Have?",
+          "snippet": "Feb 29, 2020 · Octopuses have three hearts: two branchial hearts that pump blood through the gills, and one systemic heart that circulates oxygenated blood to the body. They need this extra pumping power because their copper-based hemocyanin blood is far less efficient at carrying oxygen than our iron-based hemoglobin."
+        },
+        {
+          "url": "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/",
+          "title": "Ten Wild Facts About Octopuses: They Have Three Hearts, Big ...",
+          "snippet": "Mar 13, 2024 · Octopuses have three hearts. Two of the hearts work exclusively to move blood past the animal’s gills, where it releases carbon dioxide and gains oxygen. Then, the third heart..."
+        },
+        {
+          "url": "https://www.sciencefocus.com/nature/why-does-an-octopus-have-more-than-one-heart",
+          "title": "How many hearts does an octopus have? - BBC Science Focus ...",
+          "snippet": "Octopuses have three hearts: one pumps blood around the body; the other two pump blood to the gills. The reason for this impressive cardiac hardware probably comes down to the unusual composition of their blood."
+        },
+        {
+          "url": "https://getsmalltalk.com/facts/2026/04/26/octopuses-three-hearts-their-blood-blue-uses-20260426",
+          "title": "Octopuses have three hearts, and their blood i… | Small Talk",
+          "snippet": "Apr 26, 2026 · Octopuses possess three distinct hearts and circulate blue, copper-based blood known as hemocyanin. This complex circulatory system allows these cephalopods to maintain high activity levels in oxygen-poor, often freezing underwater environments."
+        },
+        {
+          "url": "https://medium.com/did-you-know-short-fun-facts/did-you-know-octopuses-have-three-hearts-and-blue-blood-3dcbbf0f662d",
+          "title": "Did You Know… Octopuses Have Three Hearts and Blue Blood?",
+          "snippet": "Aug 22, 2025 · So yes, octopuses have three hearts and blue blood. But maybe this is not just a quiet general fact. This is a quiet lesson — sometimes we need more than one “heart” to continue. One..."
+        },
+        {
+          "url": "https://discoverwildscience.com/octopuses-have-three-hearts-and-nine-brains-heres-why-4-297069/",
+          "title": "Octopuses Have Three Hearts and Nine Brains—Here’s Why",
+          "snippet": "Nov 16, 2026 · Unlike humans, whose blood is red because of iron-based hemoglobin, octopus blood uses copper-based hemocyanin to carry oxygen. This blue pigment is more efficient at transporting oxygen in cold, low-oxygen environments, which is where many octopus species live."
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-012",
+      "claim_title": "Lightning never strikes the same place twice",
+      "claim_text": "\"Lightning never strikes the same place twice.\"",
+      "category": "science",
+      "verdict": "FALSE",
+      "confidence": 100,
+      "verdict_changed": false,
+      "previous_verdict": "FALSE",
+      "new_verdict": "FALSE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "The claim that \"lightning never strikes the same place twice\" is a common myth and scientifically false",
+        "According to the National Weather Service (NWS), lightning frequently strikes the same location repeatedly, particularly tall, pointed, and isolated structures that offer an easier conductive path to ground",
+        "A classic example documented by the NWS is the Empire State Building, which is struck by lightning an average of 23 times per year."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"Lightning never strikes the same place twice.\\\"\",\n  \"verification_notes\": \"Check National Weather Service and NOAA data on lightning strike patterns. Verify how many times the Empire State Building is struck per year. Explain the physics of why tall conductors are repeatedly targeted.\",\n  \"search_results\": \"[1] 'Lightning Never Strikes the Same Place Twice'... Or Does It?\\nURL: https://learningenglish.voanews.com/a/lightning-never-strikes-the-same-place-twice-or-does-it-/5495172.html\\nExcerpt: Anything that comes to represent something that people criticize can be called a lightning rod. When speaking about lightning, we have another common expression: Lightning never strikes the same place twice.\\n\\n[2] Lightning never strikes (the same place) twice - Idioms by The Free...\\nURL: https://idioms.thefreedictionary.com/lightning+never+strikes+(the+same+place)+twice\\nExcerpt: The same highly unlikely thing never happens to the same person twice. Jill: I'm scared to drive ever since that truck hit my car. Alan: Don't worry.It's strange, but I feel safer since my apartment was robbed; I figure lightning never strikes the same place twice.\\n\\n[3] Lightning Myths\\nURL: https://www.weather.gov/safety/lightning-myths\\nExcerpt: Myth: Lightning never strikes the same place twice. Fact: Lightning often strikes the same place repeatedly, especially if it's a tall, pointy, isolated object. The Empire State Building is hit an average of 23 times a year.\\n\\n[4] VOA Special English - 'Lightning Never Strikes the Same Place...\\nURL: https://www.21voa.com/Special_English/lightning-never-strikes-the-same-place-twice-or-does-it-84930.html\\nExcerpt: Whoever said lightning never strikes twice in the same place. Whoever said miracles can't happen every day. Never felt anything quite like The way I'm feeling every night.\\n\\n[5] Definition & Meaning of \\\"Lightning never strikes the same place...\\\"...\\nURL: https://dictionary.langeek.co/en/word/215698?entry=lightning+never+strikes+the+same+place+twice\\nExcerpt: The origin of the proverb \\\"lightning never strikes the same place twice\\\" is believed to come from common folk wisdom and has been used in various cultures to explain the rarity of unusual events or accidents.\\n\\n[6] Lightning Never Strikes Twice – Or Does It? | Weather.com\\nURL: https://weather.com/science/weather-explainers/news/2025-03-17-lightning-never-strikes-twice-fact-fiction\\nExcerpt: “Lightning never strikes the same place twice” is a common idiom used to mean that unusual events don’t happen twice to the same person or in the same place. But unfortunately, it’s not a very good idiom, because it’s not true.\"\n}",
+      "raw_response": "{\n  \"verdict\": \"FALSE\",\n  \"confidence\": 100,\n  \"reasoning\": \"The claim that \\\"lightning never strikes the same place twice\\\" is a common myth and scientifically false. According to the National Weather Service (NWS), lightning frequently strikes the same location repeatedly, particularly tall, pointed, and isolated structures that offer an easier conductive path to ground. A classic example documented by the NWS is the Empire State Building, which is struck by lightning an average of 23 times per year.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"Lightning never strikes the same place twice.\"",
+        "Lightning never strikes the same place twice",
+        "\"Lightning never strikes the same place twice.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://learningenglish.voanews.com/a/lightning-never-strikes-the-same-place-twice-or-does-it-/5495172.html",
+          "title": "'Lightning Never Strikes the Same Place Twice'... Or Does It?",
+          "snippet": "Anything that comes to represent something that people criticize can be called a lightning rod. When speaking about lightning, we have another common expression: Lightning never strikes the same place twice."
+        },
+        {
+          "url": "https://idioms.thefreedictionary.com/lightning+never+strikes+(the+same+place)+twice",
+          "title": "Lightning never strikes (the same place) twice - Idioms by The Free...",
+          "snippet": "The same highly unlikely thing never happens to the same person twice. Jill: I'm scared to drive ever since that truck hit my car. Alan: Don't worry.It's strange, but I feel safer since my apartment was robbed; I figure lightning never strikes the same place twice."
+        },
+        {
+          "url": "https://www.weather.gov/safety/lightning-myths",
+          "title": "Lightning Myths",
+          "snippet": "Myth: Lightning never strikes the same place twice. Fact: Lightning often strikes the same place repeatedly, especially if it's a tall, pointy, isolated object. The Empire State Building is hit an average of 23 times a year."
+        },
+        {
+          "url": "https://www.21voa.com/Special_English/lightning-never-strikes-the-same-place-twice-or-does-it-84930.html",
+          "title": "VOA Special English - 'Lightning Never Strikes the Same Place...",
+          "snippet": "Whoever said lightning never strikes twice in the same place. Whoever said miracles can't happen every day. Never felt anything quite like The way I'm feeling every night."
+        },
+        {
+          "url": "https://dictionary.langeek.co/en/word/215698?entry=lightning+never+strikes+the+same+place+twice",
+          "title": "Definition & Meaning of \"Lightning never strikes the same place...\"...",
+          "snippet": "The origin of the proverb \"lightning never strikes the same place twice\" is believed to come from common folk wisdom and has been used in various cultures to explain the rarity of unusual events or accidents."
+        },
+        {
+          "url": "https://weather.com/science/weather-explainers/news/2025-03-17-lightning-never-strikes-twice-fact-fiction",
+          "title": "Lightning Never Strikes Twice – Or Does It? | Weather.com",
+          "snippet": "“Lightning never strikes the same place twice” is a common idiom used to mean that unusual events don’t happen twice to the same person or in the same place. But unfortunately, it’s not a very good idiom, because it’s not true."
+        }
+      ]
+    }
+  ],
+  "verdicts_changed": 3,
+  "errors": 0
+}

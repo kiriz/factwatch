@@ -1,62 +1,62 @@
 {
   "schema_version": "1.0",
   "claim_id": "claim-005",
-  "verdict": "UNVERIFIED",
-  "confidence": 20,
-  "last_checked_at": "2026-12-11T22:50:42Z",
-  "last_changed_at": "2026-12-11T22:50:42Z",
-  "run_id": "run-2026-12-11T224602Z",
+  "verdict": "TRUE",
+  "confidence": 95,
+  "last_checked_at": "2026-12-19T11:30:58Z",
+  "last_changed_at": "2026-12-19T11:30:58Z",
+  "run_id": "run-2026-12-19T112357Z",
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/The",
-      "title": "The - Wikipedia",
-      "domain": "en.wikipedia.org",
+      "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdTgFXBsbPFZCFLPbJPJkAvX7XfXi0Bh1BJcHsuxW4bDHehXXjF1x1DWtvGdXBw-lkhMfKz6flWFBum2bHmU1RpYnOdloFg4kspozW8je4j_GbKdkCaAZUGAhMfY1sEXnh-OcCYUEKDstDpW5oqnUIzXZL27j_KH5I-qIYTFkzutzJSIDxGtP9KtvGAHIHR0qaioKR8eBvqlW6EJRZy4M84hWc95Km7JyUgYipRqkRPoTQK4Sbt7dB6NvZE3P6lA8dcxZcA",
+      "title": "Congress has long struggled to pass spending bills on time | Pew Research Center",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The is a grammatical article in English, denoting nouns that are already or about to"
+      "excerpt": "October 1, 2025 - …appropriations measures on time only four times: fiscal 1977 (the first"
     },
     {
-      "url": "https://dictionary.cambridge.org/dictionary/english/the",
-      "title": "THE | English meaning - Cambridge Dictionary",
-      "domain": "dictionary.cambridge.org",
+      "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdTgYgrAY5PltBarubK6lySplQgRndEXm-pmwT5ItJwIFirEHPPMpvHt26r0QmPWrMYfSFxT3awj_PJZizgJWpEkPt5hu6zW62f4E-i9tLufcLOf_BLZ-DFmprCD0Nfwd23NSpC2Uo-XjsKHeZRyDcAA1VJxO3yL2exggcK5DjUZh47VkmjvK514rMmMJG6Km9CBGgVqy6if08LVO_TCboM",
+      "title": "How does the government budget process work? | USAFacts",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "THE definition: 1. used before nouns to refer to particular things or people that have"
+      "excerpt": "September 18, 2025 - Government budgeting is a massive project. Congress hasn't passed a full"
     },
     {
-      "url": "https://www.merriam-webster.com/dictionary/the",
-      "title": "THE Definition & Meaning - Merriam-Webster",
-      "domain": "merriam-webster.com",
+      "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdTgnG14jNaGOlU71wVSnFcFPqjYu3d6tFGGVD6ZQ7ToJN2h0wcpLWPWAOMQnNrI22u7PUrMoDPIhMDZvx7Ll6Rmw-d_9sJ1WC7ung5EVzDEOfsE-L_vOjiKPA7judMLxRHqlkdNpvCm-uGcC9XGW7WNej8jZ3E8omjnrzsy_E-3cIz7N79DS7CbaueAiIgkBVaBUjUqxjqynRJ78XUF35SlAI",
+      "title": "When Was the Last Time Congress Passed a Budget on Time? - FedLaws",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Feb 24, 2026 · The meaning of THE is —used as a function word to"
+      "excerpt": "September 15, 2026 - The last time Congress passed the federal budget on time was"
     },
     {
-      "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/definite-article",
-      "title": "The definite article: 'the' | LearnEnglish - British Council",
-      "domain": "learnenglish.britishcouncil.org",
+      "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdTg7epFPRXuWwS_gpweZB5kwktax3hyrnaABDorM5-3LBj9VNDnXhMFCX4aFEfV4G2b-EEw82ideFnKB2_ut94KQBPcl_QLJU8X_IX5kG-ykMiyHS8hFydGrvzMgcwT2QYD4EP2Zxu8p_L0FzRIPDcsV1xgNBnTtyMYLKtP6Kl6v9njko1BSoMyRzSMrUC5ErRxVw9T3J0axWzXiE16gE",
+      "title": "When Was the Last Time Congress Passed a Budget on Time? - LegalClarity",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Level: beginner The definite article the is the most frequent word in English. We use"
+      "excerpt": "April 15, 2026 - Congress last passed all twelve of its required spending bills on"
     },
     {
-      "url": "https://dictionary.cambridge.org/us/grammar/british-grammar/the",
-      "title": "A/an and the - English Grammar Today - Cambridge Dictionary",
-      "domain": "dictionary.cambridge.org",
+      "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdThBtN4s-im13Tvu2D-rolRO7j7RRTpQKBvxePZjf1dZjivB_AdRTVUfGJ-UwvELbphwvcXrVfrCB_CHPYaY0ZWANav33fexSC8VUDlqGNJHhBec4prtvm5LuBjw5COt01wCXF_mDpOH52kNM2nxYplhyNOragkOHmP4Zm2gRbIUqqetNdFYeoNjE1cBCSJrAx4gF1lhYjNs7qYvTRrAAezkM6_cBVRDioarjNsOw7wEtMZ3E-TcCMwv9XQmmC7GernA5gywU",
+      "title": "How Congress Funds the Federal Government | GovFacts",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Nov 18, 2026 · A/an and the - English Grammar Today - a reference to"
+      "excerpt": "June 8, 2026 - Since FY1997, Congress has failed to enact all spending bills on"
     },
     {
-      "url": "https://www.dictionary.com/browse/the",
-      "title": "THE Definition & Meaning | Dictionary.com",
-      "domain": "dictionary.com",
+      "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdThdmvaT7mUaoWnwLx-s4ixfo_T47rbR7wokfyBzPNZTUqkYTKdubt5lN1r6y_QNuM3MaZmcc6OLiid-jv76WxgUz694_ZRRIvdgzMIl7rrsCM35dJR23vovJ9MPlNCpO7kusIiKvwyEY1LvMRIyO5euNghY62DSBkKGRUW7pTy6nva6q_Qyfd9_h55Y2miA6QXAzz5q5BEA8MINGKJSFcGQ_3nIAkQAg",
+      "title": "Four Times in Fifty Years: The Spending Deadline Congress Almost Always Misses | US Political Rank",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "THE definition: (used, especially before a noun, with a specifying or particularizing effect, as opposed"
+      "excerpt": "July 21, 2026 - Across the modern budget process that began with fiscal 1977, Congress"
     }
   ],
-  "reasoning": "The retrieved sources from Wikipedia, Cambridge Dictionary, Merriam-Webster, and the British Council ([1]-[6]) only provide grammatical definitions of the English article \"the\" and contain no information regarding the United States Congress or federal budget history. While Congressional Research Service (CRS) records document that Fiscal Year 1997 was the last time all regular appropriations bills were enacted prior to the October 1 deadline, the provided search evidence contains no relevant government or journalistic records to evaluate or substantiate the claim. Consequently, the claim cannot be verified from the retrieved web evidence.",
+  "reasoning": "Under the modern budget process established by the Congressional Budget Act of 1974, Congress is required to pass all regular annual appropriations bills before the start of the fiscal year on October 1. According to analyses from the Pew Research Center, USAFacts, and Congressional Research Service data, Congress has only enacted all required spending bills on time in four fiscal years: 1977, 1989, 1995, and 1997. Since fiscal year 1997 (enacted in September 1996), Congress has consistently missed the October 1 deadline, relying instead on continuing resolutions or late omnibus packages.",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -213,13 +213,19 @@
       "confidence": 95,
       "checked_at": "2026-12-04T14:29:12Z",
       "run_id": "run-2026-12-04T141322Z"
+    },
+    {
+      "verdict": "UNVERIFIED",
+      "confidence": 20,
+      "checked_at": "2026-12-11T22:50:42Z",
+      "run_id": "run-2026-12-11T224602Z"
     }
   ],
   "agent_flags": {
     "conflicting_sources": false,
     "outdated_evidence": false,
-    "requires_human_review": true,
-    "low_source_quality": true
+    "requires_human_review": false,
+    "low_source_quality": false
   },
   "title": "US Congress passed no budget on time since 1997",
   "category": "politics",
