@@ -3,18 +3,10 @@
   "claim_id": "claim-014",
   "verdict": "TRUE",
   "confidence": 100,
-  "last_checked_at": "2026-12-12T21:29:05Z",
+  "last_checked_at": "2026-12-20T11:34:13Z",
   "last_changed_at": "2026-06-09T23:47:39Z",
-  "run_id": "run-2026-12-12T212728Z",
+  "run_id": "run-2026-12-20T113102Z",
   "sources": [
-    {
-      "url": "/go/v1/AfFKYwwtq-Buax28YAEEB-0MtuMGytzs0sagN_nSgQkEXg9BAH4-gpBvAEJmZxaA1UimNK0xT16syTEc7tHMvFZkpRATlClwVw7zQpvQ7ui3jsfkviFADDN53m55iFMGqel6LHtNzDCWMz_pzsUeVcKpGiuAJNmleVu0t1cWTTC1JBvXekj7IdIT8Qbk1U6p-74abp6WTf7FPux-iZgh-PargSowjZYKGdg2bFapap_2ZG1q58JwPEa5H-un6YSQWq4Zc1KQgva1eAnaFSdj7ExWrQJCJDaeKe5d84773QAwCkOkoaTnYfs7Sh1VinLRX8BMYcz8mOkb6vF3-ERHrBmv8veoSVeVW4MQdDS1QfH3YSW2u_WVVU_MhLI_3JARfPGlmoRNt1PrBtT3aY5JOTwx3sBuU0_Mg5TGArYpxLRbfBmkjxA0FiLOZRBuMtL9uw8xK8QlkuzzNrMemrmQQXIhjgB-qHkhWi5Eu1RCuVtgeFYE",
-      "title": "Flexi answers - If the moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year, how might this affect total solar eclipses in the future? Can you explain your reasoning? | CK-12 Foundation",
-      "domain": "",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "September 11, 2025 - Over time, this could mean that the moon will no longer"
-    },
     {
       "url": "https://www.tiktok.com/discover/why-is-the-moon-moving-away-from-earth",
       "title": "Why Is The Moon Moving Away from Earth | TikTok",
@@ -32,14 +24,6 @@
       "excerpt": "Additionally, the Moon is slowly moving away from Earth at a rate of about 3.8"
     },
     {
-      "url": "https://www.slideshare.net/slideshow/blue-and-purple-illustrated-night-sky-group-project-presentation_20260114_190602_0000-pptx/285816069",
-      "title": "Blue and Purple Illustrated Night Sky Group Project...",
-      "domain": "slideshare.net",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "INTERESTING FACTS •The moon is slowly moving away from earth at a rate of about"
-    },
-    {
       "url": "https://brainly.com/question/36789563",
       "title": "[FREE] Is the moon long-lasting? - brainly.com",
       "domain": "brainly.com",
@@ -54,9 +38,25 @@
       "relevance": "medium",
       "supports_claim": true,
       "excerpt": "Read The moon from y5fliphtml5 Flip Book Year 5 Third Account here.similar to the scent."
+    },
+    {
+      "url": "https://www.slideshare.net/slideshow/blue-and-purple-illustrated-night-sky-group-project-presentation_20260114_190602_0000-pptx/285816069",
+      "title": "Blue and Purple Illustrated Night Sky Group Project...",
+      "domain": "slideshare.net",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "INTERESTING FACTS •The moon is slowly moving away from earth at a rate of about"
+    },
+    {
+      "url": "https://nabado.co.ke/2024/12/22/understanding-earths-rotation-speed-effects-and-implications/",
+      "title": "Understanding Earth's Rotation: Speed and Implications",
+      "domain": "nabado.co.ke",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "Over time, the Moon has slowly pulled on Earth’s oceans, creating friction that has gradually"
     }
   ],
-  "reasoning": "The claim is accurate and scientifically well-established. Data collected since the Apollo missions using Lunar Laser Ranging (bouncing lasers off retroreflectors placed on the lunar surface) confirms that the Moon is receding from Earth at a rate of approximately 3.8 centimeters (about 1.5 inches) per year. This orbital recession is caused by tidal acceleration resulting from gravitational and tidal interactions between the Earth and the Moon.",
+  "reasoning": "The claim is scientifically accurate. Measurements from the Lunar Laser Ranging experiment, which utilizes retroreflectors left on the lunar surface during the Apollo and Lunokhod missions, have conclusively determined that the Moon is receding from Earth at a rate of approximately 3.8 centimeters (about 1.5 inches) per year. This recession is caused by tidal friction and the exchange of angular momentum between Earth's rotation and the Moon's orbit.",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -201,6 +201,12 @@
       "confidence": 95,
       "checked_at": "2026-12-05T15:14:23Z",
       "run_id": "run-2026-12-05T150507Z"
+    },
+    {
+      "verdict": "TRUE",
+      "confidence": 100,
+      "checked_at": "2026-12-12T21:29:05Z",
+      "run_id": "run-2026-12-12T212728Z"
     }
   ],
   "agent_flags": {

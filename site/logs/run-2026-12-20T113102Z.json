@@ -1,0 +1,223 @@
+{
+  "run_id": "run-2026-12-20T113102Z",
+  "started_at": "2026-12-20T11:31:02Z",
+  "finished_at": "2026-12-20T11:34:16Z",
+  "claim_traces": [
+    {
+      "claim_id": "claim-001",
+      "claim_title": "Arctic sea ice decline since 1979",
+      "claim_text": "\"Arctic sea ice has declined significantly since satellite records began in 1979.\"",
+      "category": "science",
+      "verdict": "TRUE",
+      "confidence": 98,
+      "verdict_changed": false,
+      "previous_verdict": "TRUE",
+      "new_verdict": "TRUE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "According to continuous satellite observations recorded by agencies including NOAA, NASA, the National Snow and Ice Data Center (NSIDC), and the European Environment Agency, Arctic sea ice extent has declined significantly since continuous satellite monitoring began in 1979",
+        "The Arctic summer minimum sea ice extent has decreased at a rate of approximately 12 to 13 percent per decade over this period, with substantial losses observed across all seasons."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"Arctic sea ice has declined significantly since satellite records began in 1979.\\\"\",\n  \"verification_notes\": \"Check NSIDC, NASA, and NOAA data. Look at September minimum extent as the primary metric. Verify trend is statistically significant, not just year-to-year variability.\",\n  \"search_results\": \"[1] Arctic sea ice decline - Wikipedia\\nURL: /go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46TjwgGx4XAYQmJYEQ9wjHw9e_FHsXWwz2XgHCpRiDeQdm_3E8CsP5gaP00bxegPNUTPiefWJ0_DPdGREnCO-q0noNwqZI66rms65TLzumBXJLw9hzRm0sB7P12m7wngc211EPelBELVDQXfFzqslEWvUgptCu-_gG3mrTpA6nGwHO9DuOYob9W0sPwc\\nExcerpt: 5 days ago - For January 2016, the satellite-based data showed the lowest overall Arctic sea ice extent of any January since records began…\\n\\n[2] Climate Change: Arctic sea ice summer minimum | NOAA Climate.gov\\nURL: /go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46TjwgfQBpmpHOMoQwoGLgZfT2awLxO-PDgxpJm5i0HeIlm2etR157yU9hKxBz8-34vbr2Iwcc21aTl0sPas0ocKuCHosV3V39KgGQMYmJgaw5MoEwZ0fkBzXfL5PeUrA6tCpzA3o10RlQDZCNma7QGm2A9uqRGwU9ikFm_1AddJ3cYJwpLfwyzvSnOM51ED_HxR-Hms3gnuZkaukoRG5P8pZwzYUbC0tsW2BdBF6VO9LZhcj1rRV8PXhZ0btqoII\\nExcerpt: October 18, 2022 - The amount of sea ice that survives the Arctic summer has declined by 13 percent per decade since the start of the 43-year…\\n\\n[3] Climate change: Arctic sea ice | Climate.us\\nURL: /go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46TjwgvTwx8uRA5zYSWK5BZFJEovlM-Nt0uhgHXJ3GnDlNm6v-8eWAiQ4sTQVZ8JpLHyneNQy0NBnFBPfW0Fx_mlJ4eDKtdaYflt2ArgsRZLkvQK6iuFxxb0KnvX1w0gGxASKUzyThBSfZ5O9MyFHpkSeK-YVs4txQN00spt-2cW-cvciCyIUxghSxKn8vlficqv_VdAwPevxtilBdSePbAJZFXlFJcrOlLeyXGk2FAg\\nExcerpt: October 27, 2026 - The amount of sea ice that survives the Arctic summer has declined by 12 percent per decade since the start of the satellite…\\n\\n[4] Arctic and Baltic sea ice | Indicators | European Environment Agency (EEA)\\nURL: /go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46Tjwg9-4Ei_6LlYjvz0i84MIQ-V0pxmDXnRzZWrv4mmhqyUd0RcSYIlG492KZAHgclwm-AldG8wJJYL4rbVPHQAvB_eGscqRBwjxtNPArae9zz6xMReQ_NPfZnJ7P_wylo_uGLOXly-WoDP2QAgadjHDMgzyMP0hgfkcLf1VivhPqlZdqY560wzwK6W09JcWTDrm-ICxBHIBM-YY3bweQiwL\\nExcerpt: November 18, 2025 - Arctic sea ice is rapidly declining. On average, the Arctic has lost an area of 71,000km2 of sea ice per year in summer and 31,000km2 per year in winter since 1979.\\n\\n[5] Sea ice | Copernicus\\nURL: /go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46TjwhJKSEx7sGFO2KUB9IzKvBP3hmh95LZBdl2FQ3-Z6WgMyRJ0tlHkhlbyNR5bLWacS2uxt5l11gllMBTNA3i8GUBaL8Es6d276VTaTbX1U4oFJqH2HxahWWi7ezy48cYG5DtYicIr3bocFkTbTJ2PaYhDtiYipXHz-Mi65112LO-X4RHTYiqea7KOZW2IK\\nExcerpt: April 22, 2024 - In the Arctic, sea ice extent has declined markedly since 1979, although the trend has levelled off since 2007.\\n\\n[6] Climate change: Arctic sea ice summer minimum | Climate.us\\nURL: /go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46TjwhUlzBlIpWST-1QjuGQIMT7bPscELGhTZ-v_co39njCW0cfsvX6Pc02avU9tswGY6qtCoMsCeGE1X3pcYC5GDPcMpDkxj6F3_tLMM3a1_f0cxZf1jznrz7LB9dMLWIvrAwX9AwzWfZ9mz24l1YyZX-CoElnx4_1CugF7PrG_Fufw8nQjc_VZGiGH8zpgA76yTt_Sv3ny8eftDZDBnQSfFU61wmkP0L793pACtY3mL14ME4Ftm3dqwFykODwQ\\nExcerpt: June 9, 2026 - The amount of sea ice that survives the Arctic summer has declined by 12 percent per decade since the start of the satellite…\"\n}",
+      "raw_response": "{\n  \"verdict\": \"TRUE\",\n  \"confidence\": 98,\n  \"reasoning\": \"According to continuous satellite observations recorded by agencies including NOAA, NASA, the National Snow and Ice Data Center (NSIDC), and the European Environment Agency, Arctic sea ice extent has declined significantly since continuous satellite monitoring began in 1979. The Arctic summer minimum sea ice extent has decreased at a rate of approximately 12 to 13 percent per decade over this period, with substantial losses observed across all seasons.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"Arctic sea ice has declined significantly since satellite records began in 1979.\"",
+        "Arctic sea ice decline since 1979",
+        "\"Arctic sea ice has declined significantly since satellite records began in 1979.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "/go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46TjwgGx4XAYQmJYEQ9wjHw9e_FHsXWwz2XgHCpRiDeQdm_3E8CsP5gaP00bxegPNUTPiefWJ0_DPdGREnCO-q0noNwqZI66rms65TLzumBXJLw9hzRm0sB7P12m7wngc211EPelBELVDQXfFzqslEWvUgptCu-_gG3mrTpA6nGwHO9DuOYob9W0sPwc",
+          "title": "Arctic sea ice decline - Wikipedia",
+          "snippet": "5 days ago - For January 2016, the satellite-based data showed the lowest overall Arctic sea ice extent of any January since records began…"
+        },
+        {
+          "url": "/go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46TjwgfQBpmpHOMoQwoGLgZfT2awLxO-PDgxpJm5i0HeIlm2etR157yU9hKxBz8-34vbr2Iwcc21aTl0sPas0ocKuCHosV3V39KgGQMYmJgaw5MoEwZ0fkBzXfL5PeUrA6tCpzA3o10RlQDZCNma7QGm2A9uqRGwU9ikFm_1AddJ3cYJwpLfwyzvSnOM51ED_HxR-Hms3gnuZkaukoRG5P8pZwzYUbC0tsW2BdBF6VO9LZhcj1rRV8PXhZ0btqoII",
+          "title": "Climate Change: Arctic sea ice summer minimum | NOAA Climate.gov",
+          "snippet": "October 18, 2022 - The amount of sea ice that survives the Arctic summer has declined by 13 percent per decade since the start of the 43-year…"
+        },
+        {
+          "url": "/go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46TjwgvTwx8uRA5zYSWK5BZFJEovlM-Nt0uhgHXJ3GnDlNm6v-8eWAiQ4sTQVZ8JpLHyneNQy0NBnFBPfW0Fx_mlJ4eDKtdaYflt2ArgsRZLkvQK6iuFxxb0KnvX1w0gGxASKUzyThBSfZ5O9MyFHpkSeK-YVs4txQN00spt-2cW-cvciCyIUxghSxKn8vlficqv_VdAwPevxtilBdSePbAJZFXlFJcrOlLeyXGk2FAg",
+          "title": "Climate change: Arctic sea ice | Climate.us",
+          "snippet": "October 27, 2026 - The amount of sea ice that survives the Arctic summer has declined by 12 percent per decade since the start of the satellite…"
+        },
+        {
+          "url": "/go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46Tjwg9-4Ei_6LlYjvz0i84MIQ-V0pxmDXnRzZWrv4mmhqyUd0RcSYIlG492KZAHgclwm-AldG8wJJYL4rbVPHQAvB_eGscqRBwjxtNPArae9zz6xMReQ_NPfZnJ7P_wylo_uGLOXly-WoDP2QAgadjHDMgzyMP0hgfkcLf1VivhPqlZdqY560wzwK6W09JcWTDrm-ICxBHIBM-YY3bweQiwL",
+          "title": "Arctic and Baltic sea ice | Indicators | European Environment Agency (EEA)",
+          "snippet": "November 18, 2025 - Arctic sea ice is rapidly declining. On average, the Arctic has lost an area of 71,000km2 of sea ice per year in summer and 31,000km2 per year in winter since 1979."
+        },
+        {
+          "url": "/go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46TjwhJKSEx7sGFO2KUB9IzKvBP3hmh95LZBdl2FQ3-Z6WgMyRJ0tlHkhlbyNR5bLWacS2uxt5l11gllMBTNA3i8GUBaL8Es6d276VTaTbX1U4oFJqH2HxahWWi7ezy48cYG5DtYicIr3bocFkTbTJ2PaYhDtiYipXHz-Mi65112LO-X4RHTYiqea7KOZW2IK",
+          "title": "Sea ice | Copernicus",
+          "snippet": "April 22, 2024 - In the Arctic, sea ice extent has declined markedly since 1979, although the trend has levelled off since 2007."
+        },
+        {
+          "url": "/go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46TjwhUlzBlIpWST-1QjuGQIMT7bPscELGhTZ-v_co39njCW0cfsvX6Pc02avU9tswGY6qtCoMsCeGE1X3pcYC5GDPcMpDkxj6F3_tLMM3a1_f0cxZf1jznrz7LB9dMLWIvrAwX9AwzWfZ9mz24l1YyZX-CoElnx4_1CugF7PrG_Fufw8nQjc_VZGiGH8zpgA76yTt_Sv3ny8eftDZDBnQSfFU61wmkP0L793pACtY3mL14ME4Ftm3dqwFykODwQ",
+          "title": "Climate change: Arctic sea ice summer minimum | Climate.us",
+          "snippet": "June 9, 2026 - The amount of sea ice that survives the Arctic summer has declined by 12 percent per decade since the start of the satellite…"
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-016",
+      "claim_title": "Generative AI will replace 300 million jobs",
+      "claim_text": "\"Generative AI will replace 300 million jobs worldwide.\"",
+      "category": "economics",
+      "verdict": "MISLEADING",
+      "confidence": 90,
+      "verdict_changed": false,
+      "previous_verdict": "MISLEADING",
+      "new_verdict": "MISLEADING",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "The claim stems from a widely circulated March 2023 report by Goldman Sachs economists, but mischaracterizes its findings",
+        "The report estimated that generative AI could \"expose\" roughly 300 million full-time jobs globally to automation, meaning a significant share of tasks within those jobs could be automated",
+        "Crucially, the authors emphasized that exposure does not equal total replacement: most affected roles are expected to be complemented rather than substituted by AI",
+        "In addition, economic forecasts from organizations such as the World Economic Forum highlight that technological automation typically creates new roles alongside those it displaces",
+        "Presenting a model estimate of task exposure as a definitive prediction that 300 million workers will lose their jobs is misleading."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"Generative AI will replace 300 million jobs worldwide.\\\"\",\n  \"verification_notes\": \"Check the primary source: the Goldman Sachs Global Economics Analyst (Hatzius et al., 26 March 2023). Verify the exact wording — the report estimates roughly 300 million full-time jobs could be \\\"exposed to automation,\\\" and that ~two-thirds of occupations could see *some* automation, not full replacement. Distinguish \\\"exposed to,\\\" \\\"complemented by,\\\" and \\\"replaced by.\\\" Note the report also projected AI could raise global GDP. Cross-check with later labour-economics commentary (e.g. MIT, Brookings) on automation creating as well as displacing jobs. Expected nuance: the bare \\\"will replace 300 million jobs\\\" framing overstates the source.\",\n  \"search_results\": \"[1] Will AI Take My Job?\\nURL: https://theaineighbor.com/will-ai-take-my-job/\\nExcerpt: Worried about AI taking your job? Here's an honest, friendly look at what's really at risk — and how to stay ahead.The headlines don’t help. “AI Will Replace 300 Million Jobs!” doesn’t exactly make for a peaceful night’s sleep.\\n\\n[2] AI may replace 300 million jobs! Don't panic, ordinary people, the...\\nURL: https://min.news/en/tech/d188f9f308a1334ecc839a78de64cf4e.html\\nExcerpt: Recently, the claim that ' AI will replace 300 million jobs' has gone viral online, causing widespread panic among office workers after seeing the data. Those in entry-level positions such as clerks, basic accountants, graphic designers...\\n\\n[3] How will AI affect workers? Tech waves of the past show how...\\nURL: https://theconversation.com/how-will-ai-affect-workers-tech-waves-of-the-past-show-how-unpredictable-the-path-can-be-205734\\nExcerpt: Up to 300 million jobs worldwide could be affected. The consulting firm McKinsey released its own study predicting an AI-powered boost of US$4.4 trillion to the global economy every year.\\n\\n[4] Generative AI Creates New Pressures On Early Career Workers\\nURL: https://www.greenbot.com/generative-ai-on-early-career-workers/\\nExcerpt: Goldman Sachs predicts AI could replace up to 300 million full-time jobs globally, more probably entry-level roles.Generative AI’s impact on the workforce is undeniable, presenting both risks and opportunities.\\n\\n[5] The impact of AI on jobs by 2032 | World Economic Forum\\nURL: https://www.weforum.org/stories/jobs-and-the-future-of-work/ai-impact-on-jobs-what-employers-expect-workers\\nExcerpt: Employers expect generative AI to create almost exactly as many jobs as it displaces by 2032,The Future of Jobs Report 2027 shows.\\n\\n[6] ‘Not your parents’ automation’: How generative AI will impact jobs in...\\nURL: https://www.route-fifty.com/artificial-intelligence/2025/02/not-your-parents-automation-how-generative-ai-will-impact-jobs-major-cities/403212/\\nExcerpt: Metro areas with the most jobs exposed to generative AI include those located in traditional tech powerhouses like Silicon Valley, Seattle, San Francisco and New York. It also includes places like Boulder, Colorado, and Salt Lake City, Utah...\"\n}",
+      "raw_response": "{\n  \"verdict\": \"MISLEADING\",\n  \"confidence\": 90,\n  \"reasoning\": \"The claim stems from a widely circulated March 2023 report by Goldman Sachs economists, but mischaracterizes its findings. The report estimated that generative AI could \\\"expose\\\" roughly 300 million full-time jobs globally to automation, meaning a significant share of tasks within those jobs could be automated. Crucially, the authors emphasized that exposure does not equal total replacement: most affected roles are expected to be complemented rather than substituted by AI. In addition, economic forecasts from organizations such as the World Economic Forum highlight that technological automation typically creates new roles alongside those it displaces. Presenting a model estimate of task exposure as a definitive prediction that 300 million workers will lose their jobs is misleading.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"Generative AI will replace 300 million jobs worldwide.\"",
+        "Generative AI will replace 300 million jobs",
+        "\"Generative AI will replace 300 million jobs worldwide.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://theaineighbor.com/will-ai-take-my-job/",
+          "title": "Will AI Take My Job?",
+          "snippet": "Worried about AI taking your job? Here's an honest, friendly look at what's really at risk — and how to stay ahead.The headlines don’t help. “AI Will Replace 300 Million Jobs!” doesn’t exactly make for a peaceful night’s sleep."
+        },
+        {
+          "url": "https://min.news/en/tech/d188f9f308a1334ecc839a78de64cf4e.html",
+          "title": "AI may replace 300 million jobs! Don't panic, ordinary people, the...",
+          "snippet": "Recently, the claim that ' AI will replace 300 million jobs' has gone viral online, causing widespread panic among office workers after seeing the data. Those in entry-level positions such as clerks, basic accountants, graphic designers..."
+        },
+        {
+          "url": "https://theconversation.com/how-will-ai-affect-workers-tech-waves-of-the-past-show-how-unpredictable-the-path-can-be-205734",
+          "title": "How will AI affect workers? Tech waves of the past show how...",
+          "snippet": "Up to 300 million jobs worldwide could be affected. The consulting firm McKinsey released its own study predicting an AI-powered boost of US$4.4 trillion to the global economy every year."
+        },
+        {
+          "url": "https://www.greenbot.com/generative-ai-on-early-career-workers/",
+          "title": "Generative AI Creates New Pressures On Early Career Workers",
+          "snippet": "Goldman Sachs predicts AI could replace up to 300 million full-time jobs globally, more probably entry-level roles.Generative AI’s impact on the workforce is undeniable, presenting both risks and opportunities."
+        },
+        {
+          "url": "https://www.weforum.org/stories/jobs-and-the-future-of-work/ai-impact-on-jobs-what-employers-expect-workers",
+          "title": "The impact of AI on jobs by 2032 | World Economic Forum",
+          "snippet": "Employers expect generative AI to create almost exactly as many jobs as it displaces by 2032,The Future of Jobs Report 2027 shows."
+        },
+        {
+          "url": "https://www.route-fifty.com/artificial-intelligence/2025/02/not-your-parents-automation-how-generative-ai-will-impact-jobs-major-cities/403212/",
+          "title": "‘Not your parents’ automation’: How generative AI will impact jobs in...",
+          "snippet": "Metro areas with the most jobs exposed to generative AI include those located in traditional tech powerhouses like Silicon Valley, Seattle, San Francisco and New York. It also includes places like Boulder, Colorado, and Salt Lake City, Utah..."
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-014",
+      "claim_title": "The Moon is drifting away from Earth",
+      "claim_text": "\"The Moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year.\"",
+      "category": "science",
+      "verdict": "TRUE",
+      "confidence": 100,
+      "verdict_changed": false,
+      "previous_verdict": "TRUE",
+      "new_verdict": "TRUE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "The claim is scientifically accurate",
+        "Measurements from the Lunar Laser Ranging experiment, which utilizes retroreflectors left on the lunar surface during the Apollo and Lunokhod missions, have conclusively determined that the Moon is receding from Earth at a rate of approximately 3.8 centimeters (about 1.5 inches) per year",
+        "This recession is caused by tidal friction and the exchange of angular momentum between Earth's rotation and the Moon's orbit."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"The Moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year.\\\"\",\n  \"verification_notes\": \"Check NASA and Lunar Laser Ranging experiment data. Verify the mechanism (tidal friction transferring angular momentum). Confirm the rate is ~3.8 cm/year. Calculate implications: how long until the Moon is too far for total solar eclipses?\",\n  \"search_results\": \"[1] Why Is The Moon Moving Away from Earth | TikTok\\nURL: https://www.tiktok.com/discover/why-is-the-moon-moving-away-from-earth\\nExcerpt: The earth is leaving moon #shorts #The Moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year due to tidal interactions between the two bodies.\\n\\n[2] Moon not 'geologically dead world' after all. Why that might be a prob...\\nURL: https://studyfinds.org/moon-not-geologically-dead/\\nExcerpt: Additionally, the Moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year, while also experiencing regular tugs from Earth’s gravity. These combined forces create stresses that can cause the lunar surface to buckle and form ridges.\\n\\n[3] [FREE] Is the moon long-lasting? - brainly.com\\nURL: https://brainly.com/question/36789563\\nExcerpt: Orbital Changes: The Moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year due to tidal interactions. This is a gradual process and will not result in noticeable changes for billions of years, reinforcing its long-term stability in relation to Earth.\\n\\n[4] The moon - Flipbook by y5fliphtml5 Flip Book Year... | FlipHTML5\\nURL: https://fliphtml5.com/ulbvw/agrm/The_moon/\\nExcerpt: Read The moon from y5fliphtml5 Flip Book Year 5 Third Account here.similar to the scent. of gunpowder. P:08. 10. The Moon is. slowly moving. away from Earth. at a rate of about. 3.8 centimeters. per year.\\n\\n[5] Blue and Purple Illustrated Night Sky Group Project...\\nURL: https://www.slideshare.net/slideshow/blue-and-purple-illustrated-night-sky-group-project-presentation_20260114_190602_0000-pptx/285816069\\nExcerpt: INTERESTING FACTS •The moon is slowly moving away from earth at a rate of about 3.8 centimeters per year, which may slightly affect tides in the far future. • Tudes were critical in history for trade,fishing ,and coastal settlement. •\\n\\n[6] Understanding Earth's Rotation: Speed and Implications\\nURL: https://nabado.co.ke/2024/12/22/understanding-earths-rotation-speed-effects-and-implications/\\nExcerpt: Over time, the Moon has slowly pulled on Earth’s oceans, creating friction that has gradually slowed down the Earth’s rotation. In return, the Moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year.\"\n}",
+      "raw_response": "{\n  \"verdict\": \"TRUE\",\n  \"confidence\": 100,\n  \"reasoning\": \"The claim is scientifically accurate. Measurements from the Lunar Laser Ranging experiment, which utilizes retroreflectors left on the lunar surface during the Apollo and Lunokhod missions, have conclusively determined that the Moon is receding from Earth at a rate of approximately 3.8 centimeters (about 1.5 inches) per year. This recession is caused by tidal friction and the exchange of angular momentum between Earth's rotation and the Moon's orbit.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"The Moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year.\"",
+        "The Moon is drifting away from Earth",
+        "\"The Moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://www.tiktok.com/discover/why-is-the-moon-moving-away-from-earth",
+          "title": "Why Is The Moon Moving Away from Earth | TikTok",
+          "snippet": "The earth is leaving moon #shorts #The Moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year due to tidal interactions between the two bodies."
+        },
+        {
+          "url": "https://studyfinds.org/moon-not-geologically-dead/",
+          "title": "Moon not 'geologically dead world' after all. Why that might be a prob...",
+          "snippet": "Additionally, the Moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year, while also experiencing regular tugs from Earth’s gravity. These combined forces create stresses that can cause the lunar surface to buckle and form ridges."
+        },
+        {
+          "url": "https://brainly.com/question/36789563",
+          "title": "[FREE] Is the moon long-lasting? - brainly.com",
+          "snippet": "Orbital Changes: The Moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year due to tidal interactions. This is a gradual process and will not result in noticeable changes for billions of years, reinforcing its long-term stability in relation to Earth."
+        },
+        {
+          "url": "https://fliphtml5.com/ulbvw/agrm/The_moon/",
+          "title": "The moon - Flipbook by y5fliphtml5 Flip Book Year... | FlipHTML5",
+          "snippet": "Read The moon from y5fliphtml5 Flip Book Year 5 Third Account here.similar to the scent. of gunpowder. P:08. 10. The Moon is. slowly moving. away from Earth. at a rate of about. 3.8 centimeters. per year."
+        },
+        {
+          "url": "https://www.slideshare.net/slideshow/blue-and-purple-illustrated-night-sky-group-project-presentation_20260114_190602_0000-pptx/285816069",
+          "title": "Blue and Purple Illustrated Night Sky Group Project...",
+          "snippet": "INTERESTING FACTS •The moon is slowly moving away from earth at a rate of about 3.8 centimeters per year, which may slightly affect tides in the far future. • Tudes were critical in history for trade,fishing ,and coastal settlement. •"
+        },
+        {
+          "url": "https://nabado.co.ke/2024/12/22/understanding-earths-rotation-speed-effects-and-implications/",
+          "title": "Understanding Earth's Rotation: Speed and Implications",
+          "snippet": "Over time, the Moon has slowly pulled on Earth’s oceans, creating friction that has gradually slowed down the Earth’s rotation. In return, the Moon is slowly moving away from Earth at a rate of about 3.8 centimeters per year."
+        }
+      ]
+    }
+  ],
+  "verdicts_changed": 0,
+  "errors": 0
+}

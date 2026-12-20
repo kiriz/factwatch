@@ -3,60 +3,60 @@
   "claim_id": "claim-016",
   "verdict": "MISLEADING",
   "confidence": 90,
-  "last_checked_at": "2026-12-12T21:28:33Z",
+  "last_checked_at": "2026-12-20T11:33:56Z",
   "last_changed_at": "2026-06-04T21:10:11Z",
-  "run_id": "run-2026-12-12T212728Z",
+  "run_id": "run-2026-12-20T113102Z",
   "sources": [
     {
-      "url": "/go/v1/AdHKiFouaaKSax28YAF-uSuFQEyqO1oUsZNfJA2fgAE1MOblkMh24-4gwgUzTsOjSb4AJ3eH3fOk8QyuPd0jD0M_gCKn9Tj_mMUy7NRudDv65e9f3iSSyi0IvYU03i8UvfkIPANKL4yNc7aEvXu2kXiwigM-1JmlebwIg9igaJeDlWaJwtJYOkNFnn7U9pWsZL9LhQTwVD6sKIbzwUsA",
-      "title": "AI could replace equivalent of 300 million jobs - report",
-      "domain": "",
+      "url": "https://theaineighbor.com/will-ai-take-my-job/",
+      "title": "Will AI Take My Job?",
+      "domain": "theaineighbor.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "March 28, 2023 - Artificial intelligence (AI) could replace the equivalent of 300 million full-time"
+      "excerpt": "Worried about AI taking your job? Here's an honest, friendly look at what's really at"
     },
     {
-      "url": "/go/v1/AdHKiFouaaKSax28YAF-uSuFQEyqO1oUsZNfJA2fgRueFY_j74k7tCxu_yLnxy6IMYaG-Ghuf8LaMeyygiLXHhK3EckuCjQ6gKyVWQIvn6tjC3XOKDEjVc4g46SVr5FYuadMUPdx_t2zRAHhzTZj3x6uTFl9L_bPSadJ6v8F-HiIt51BCRFtopqMDGER74__ZlP0SmlVEVjkkIQNUicq2RuJ0CZ_7CteWF8HRTqmGgvjj7kKBg",
-      "title": "How Many Jobs Will AI Replace by 2030? (Updated May 2026)",
-      "domain": "",
+      "url": "https://min.news/en/tech/d188f9f308a1334ecc839a78de64cf4e.html",
+      "title": "AI may replace 300 million jobs! Don't panic, ordinary people, the...",
+      "domain": "min.news",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "September 16, 2026 - 300 million jobs globally could be exposed to AI automation over"
+      "excerpt": "Recently, the claim that ' AI will replace 300 million jobs' has gone viral online,"
     },
     {
-      "url": "/go/v1/AdHKiFouaaKSax28YAF-uSuFQEyqO1oUsZNfJA2fgvjPasNdS4Y9JwpNW-DNxHOwYKgIx7Idc7FUP_0kqNmOC9EoSrA-RGClzpKPO_DobI1jXPlp993rwAOQsOlThFySOH4X2C3cFybt-IF1ZaQFCWtsM4WOy2HxH5jB9-e9TvI4fGeqDZ4kszBoEiEuZj8vXZL9SPmA9PD1joMgBptrc2DSIbAsDjeDOdkglp8REjq8MzC4K_yqAA",
-      "title": "AI Replacing Jobs: 30+ Statistics You Need to Know in 2026 | Job Security Meter",
-      "domain": "",
+      "url": "https://theconversation.com/how-will-ai-affect-workers-tech-waves-of-the-past-show-how-unpredictable-the-path-can-be-205734",
+      "title": "How will AI affect workers? Tech waves of the past show how...",
+      "domain": "theconversation.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "August 20, 2026 - Goldman Sachs (March 2023) published the most widely-cited estimate: roughly 300"
+      "excerpt": "Up to 300 million jobs worldwide could be affected. The consulting firm McKinsey released its"
     },
     {
-      "url": "/go/v1/AdHKiFouaaKSax28YAF-uSuFQEyqO1oUsZNfJA2fhGUKquHdeyRkIFTARkvMdH9Pl0BECgKMzTlMmYIw4oVXvjxU9MG8vKR3N1olYW2X0zCt271S1nz41pKMIlD6KTYGZHwikVdvnpNxiDNV0xNE-3ao3XPoWlogxVD6uvyPewULrPVBvpJkx_ngv75ACQZPR0ID-hucMyLnInrwdpXV1A1GaG3ExLPYaSGUkm3IpIM-nI9IkGN7LgnIBhAPjVBzr6jaobyDiTo7IyAW5HuVR-dNpq5aAArXDw",
-      "title": "AI could impact 300 million jobs globally, report warns",
-      "domain": "",
+      "url": "https://www.greenbot.com/generative-ai-on-early-career-workers/",
+      "title": "Generative AI Creates New Pressures On Early Career Workers",
+      "domain": "greenbot.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "March 20, 2026 - A new Goldman Sachs report says generative AI could automate up"
+      "excerpt": "Goldman Sachs predicts AI could replace up to 300 million full-time jobs globally, more probably"
     },
     {
-      "url": "/go/v1/AdHKiFouaaKSax28YAF-uSuFQEyqO1oUsZNfJA2fhSRWKhYWQVKAXfaH8LhmDMKna8qNvjJoUydJXVM95-phu4YdaIM1OKUdgZi8KZNYwizHqwEz6jJ3_17N_81iqd8gA-OXOtX2szHcBzr4sO-kMMVR6z0fMobCPCbHkYFbmhx4XOqCxDIN4snDvSXSXZGOXSKStjwSKDQXrIMbW_X4q4bDvU2Nqpn-1iArZu41feIids9JML9J0OGqRweB7p3g8HZYa1JxTgE",
-      "title": "Goldman Sachs: Generative AI Could Replace 300 Million Jobs",
-      "domain": "",
+      "url": "https://www.weforum.org/stories/jobs-and-the-future-of-work/ai-impact-on-jobs-what-employers-expect-workers",
+      "title": "The impact of AI on jobs by 2032 | World Economic Forum",
+      "domain": "weforum.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "March 29, 2023 - …to some degree of AI automation while generative AI could replace"
+      "excerpt": "Employers expect generative AI to create almost exactly as many jobs as it displaces by"
     },
     {
-      "url": "/go/v1/AdHKiFouaaKSax28YAF-uSuFQEyqO1oUsZNfJA2fh-qOpxOhT7CXU4GSLu5D5maOh7Tnu1pGWx-bAeUSfsSYAadRb1UoajM5QzZSktTmwy7Ij_inEmxOeV06g0B5Y7zo9Gu5qwN_5uHinsFzXaxH72GZI_LmWNxgtbgxmhm4_McF5BIC7Qdr5QlW9EWjvK85WqOgzl2hAa7r0mwghHPw58IcigSPK9HnKmxn46sE",
-      "title": "AI Replacing Jobs Statistics 2026: Losses and Gains",
-      "domain": "",
+      "url": "https://www.route-fifty.com/artificial-intelligence/2025/02/not-your-parents-automation-how-generative-ai-will-impact-jobs-major-cities/403212/",
+      "title": "‘Not your parents’ automation’: How generative AI will impact jobs in...",
+      "domain": "route-fifty.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "September 18, 2026 - The 2023 report said AI “could expose the equivalent of 300"
+      "excerpt": "Metro areas with the most jobs exposed to generative AI include those located in traditional"
     }
   ],
-  "reasoning": "The claim misrepresents a widely cited March 2023 Goldman Sachs study. The report estimated that generative AI could expose the equivalent of roughly 300 million full-time jobs worldwide to automation, not that 300 million jobs will definitively be eliminated or replaced. The authors explicitly emphasized that most workers and occupations are only partially exposed to automation, meaning AI is far more likely to complement rather than substitute existing roles, alongside spurring new job creation and boosting global GDP. Stating as a certainty that generative AI \"will replace 300 million jobs\" strips away these crucial qualifications.",
+  "reasoning": "The claim stems from a widely circulated March 2023 report by Goldman Sachs economists, but mischaracterizes its findings. The report estimated that generative AI could \"expose\" roughly 300 million full-time jobs globally to automation, meaning a significant share of tasks within those jobs could be automated. Crucially, the authors emphasized that exposure does not equal total replacement: most affected roles are expected to be complemented rather than substituted by AI. In addition, economic forecasts from organizations such as the World Economic Forum highlight that technological automation typically creates new roles alongside those it displaces. Presenting a model estimate of task exposure as a definitive prediction that 300 million workers will lose their jobs is misleading.",
   "verdict_history": [
     {
       "verdict": "MISLEADING",
@@ -213,6 +213,12 @@
       "confidence": 95,
       "checked_at": "2026-12-05T15:11:25Z",
       "run_id": "run-2026-12-05T150507Z"
+    },
+    {
+      "verdict": "MISLEADING",
+      "confidence": 90,
+      "checked_at": "2026-12-12T21:28:33Z",
+      "run_id": "run-2026-12-12T212728Z"
     }
   ],
   "agent_flags": {
