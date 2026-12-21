@@ -3,60 +3,60 @@
   "claim_id": "claim-007",
   "verdict": "FALSE",
   "confidence": 98,
-  "last_checked_at": "2026-12-13T20:49:59Z",
+  "last_checked_at": "2026-12-21T14:22:52Z",
   "last_changed_at": "2026-06-04T01:03:50Z",
-  "run_id": "run-2026-12-13T204752Z",
+  "run_id": "run-2026-12-21T140211Z",
   "sources": [
     {
-      "url": "https://en.wikipedia.org/wiki/Artificial_structures_visible_from_space",
-      "title": "Artificial structures visible from space - Wikipedia",
-      "domain": "en.wikipedia.org",
+      "url": "https://consensise.com/p/the-great-wall-of-china-is-the-only-man-made-structure-dGFY31",
+      "title": "Fact-check: The Great Wall of China is the only man-made...",
+      "domain": "consensise.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The claim that the Great Wall of China is the only man-made object visible from"
+      "excerpt": "The total length of the Great Wall, including all its components, is approximately 13,171 miles."
     },
     {
-      "url": "https://www.skyatnightmagazine.com/space-science/can-you-see-great-wall-china-from-space",
-      "title": "Can you really see the Great Wall of China from space?",
-      "domain": "skyatnightmagazine.com",
+      "url": "https://actually-not.com/en/origin-great-wall-from-space/",
+      "title": "The Great Wall of China is the only man-made structure visible...",
+      "domain": "actually-not.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "6 days ago · One of the biggest is the idea that the Great Wall"
+      "excerpt": "ESA — Great Wall of China from space (astronaut Thomas Pesquet: not visible to the"
     },
     {
-      "url": "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
-      "title": "Is China's Great Wall Visible from Space? - Scientific American",
-      "domain": "scientificamerican.com",
+      "url": "https://www.ctstours.co.nz/play/spot-the-lie-china-icons-1",
+      "title": "5 Truths & 1 Lie about China — Can you spot the myth? | CTS Tours",
+      "domain": "ctstours.co.nz",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Feb 21, 2008 · Choose a legend: The Great Wall of China is the one"
+      "excerpt": "The Great Wall of China snaking through autumn-coloured forested mountains D.The Great Wall of China"
     },
     {
-      "url": "https://www.britannica.com/question/Can-you-see-the-Great-Wall-of-China-from-space",
-      "title": "Can you see the Great Wall of China from space? | Britannica",
-      "domain": "britannica.com",
+      "url": "https://aibrainbites.com/blog/en/posts/did-you-know-the-great-wall-isnt-visible-from-space-with-the-naked-eye/",
+      "title": "Did You Know? The Great Wall Isn't Visible From Space With the...",
+      "domain": "aibrainbites.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "You typically can’t see the Great Wall of China from space. A popular myth, the"
+      "excerpt": "So, while the Great Wall remains an absolutely awe-inspiring testament to human ingenuity here on"
     },
     {
-      "url": "https://blog.historiqly.com/blog/debunked-great-wall-visible-from-space",
-      "title": "Debunked: Is the Great Wall of China Visible From Space?",
-      "domain": "blog.historiqly.com",
+      "url": "https://smarterwatches.net/the-art-of-living-enhancing-your-lifestyle-through-mindful-choices/",
+      "title": "The Art of Living: Enhancing Your Lifestyle Through Mindful Choices...",
+      "domain": "smarterwatches.net",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Jul 5, 2026 · Ask a classroom of schoolchildren to name one fact about the"
+      "excerpt": "4. The Great Wall of China is the only man-made structure visible from space with"
     },
     {
-      "url": "https://www.nasa.gov/image-article/great-wall/",
-      "title": "Great Wall - NASA",
-      "domain": "nasa.gov",
+      "url": "https://jeniferclark1.medium.com/30-surprising-facts-that-will-make-you-go-whoa-3c5c4b5e1aa",
+      "title": "30 Surprising Facts That Will Make You Go ‘Whoa | Medium",
+      "domain": "jeniferclark1.medium.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Apr 2, 2009 · The Great Wall of China and Inner Mongolia are featured in"
+      "excerpt": "Did you know that the Great Wall of China is the only man-made structure visible"
     }
   ],
-  "reasoning": "The claim that the Great Wall of China is the only man-made structure visible from space with the naked eye is a well-documented myth that has been repeatedly debunked by space agencies and astronauts. According to NASA and scientific analyses, the Great Wall is generally not distinguishable with the naked eye from low Earth orbit—and completely invisible from the Moon—because it is narrow (only a few meters wide) and made of materials that blend into the surrounding landscape. Furthermore, many other human-made structures, such as highways, airports, large dams, and illuminated cities at night, are far more easily visible from low Earth orbit than the Great Wall.",
+  "reasoning": "The claim that the Great Wall of China is the only man-made structure visible from space with the naked eye is a well-known myth. Astronauts from NASA, ESA, and China's space agency (including Yang Liwei) have repeatedly confirmed that the Great Wall is virtually undetectable from low Earth orbit without magnification due to its narrow width (usually under 10 meters) and because its building materials match the surrounding terrain. In contrast, other human-made structures, such as city lights at night, major highways, airports, and large canal systems, can be discerned from orbit.",
   "verdict_history": [
     {
       "verdict": "FALSE",
@@ -213,6 +213,12 @@
       "confidence": 99,
       "checked_at": "2026-12-06T15:13:39Z",
       "run_id": "run-2026-12-06T150512Z"
+    },
+    {
+      "verdict": "FALSE",
+      "confidence": 98,
+      "checked_at": "2026-12-13T20:49:59Z",
+      "run_id": "run-2026-12-13T204752Z"
     }
   ],
   "agent_flags": {

@@ -2,29 +2,29 @@
   "schema_version": "1.0",
   "claim_id": "claim-002",
   "verdict": "TRUE",
-  "confidence": 100,
-  "last_checked_at": "2026-12-13T20:48:42Z",
+  "confidence": 99,
+  "last_checked_at": "2026-12-21T14:03:17Z",
   "last_changed_at": "2026-11-12T14:36:54Z",
-  "run_id": "run-2026-12-13T204752Z",
+  "run_id": "run-2026-12-21T140211Z",
   "sources": [
     {
-      "url": "https://www.tampafp.com/national-debt-soars-past-34-9-trillion-raising-economic-concerns/",
-      "title": "National Debt Soars Past $34.9 Trillion, Raising Economic Concerns",
-      "domain": "tampafp.com",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "The United States national debt has surpassed $34.9 trillion for the first time, marking a"
-    },
-    {
-      "url": "/go/v1/Ae7q7CVzuqJvax8EgAHvvjDSjYisbQ5TdZtJWuRrgJuBR9DkGfnL87c9lU84otJ5LZ7IEv91z6oUfolmfgaEErLG4EiNM38xGdoP7QOh5qg_BiTuq4xO2eJeUq_1mv7N48KXcc_K2E8XmvLhtCEG7zwjh7mLXgA9VHdPEQIb7qr6noNrpQq1hYa4ZqA7LNCIiVjm3fwD4eqN2tIrH946rS0Sm4jVlyxPq_Hvn2FY2qju8QU",
+      "url": "/go/v1/AVb6PeLBhALUaykxWAFNi2rWfjjIqPwJY9ycstdegExJYbUfV1U5QmoueqePAeHdfYqz4Vi_n5Qadi-Vt2jb6ymJfm7MdxC82rrwax4UIAX-U5ZUhAVPN3Z6Br49nIYtKg36nOqgdhmKATNTq65eavTWM72jj5fTsWCoUeoUS8LllhYdk38tFOwcNm6tt-LuJ_z3g5p4fCDiDqIfy3T1EQqmnD5xUhs48-CHKegIO_QvzA4",
       "title": "National debt of the United States - Wikipedia",
       "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "1 week ago - In December 2023, total federal debt was $33.1 trillion; $26.5 trillion"
+      "excerpt": "15 hours ago - In February 2024, the total federal government debt rose to $34.4"
     },
     {
-      "url": "/go/v1/Ae7q7CVzuqJvax8EgAHvvjDSjYisbQ5TdZtJWuRrgYC44sR0owfUOz06DBhNBEMZsjhJg_rZa6V7q3DJ-l-lOLI7kSwO2N-mgeFPreC9bWPa0Vkcgneh_oL5RRQ200e11HSV5upmgq85aQ9FtLDH0PaY9F5ECfG4IB2deTCCkmPWZzLeJXoE41B3HZMvo3tRenNkSCckSHtxpTjQRe7jlLtZQGxdtqdvb4Hd6Q9CgedvUTktt--zJQrZlTjhXvABYEhRkGy9Keli67NNtoSpUiqw1vB_9EtFiuiDtucdnav2u4xaSwmwtwA",
+      "url": "/go/v1/AVb6PeLBhALUaykxWAFNi2rWfjjIqPwJY9ycstdegSw38toj_XtRZwR0PXGOPeULqVknPjSU411kswQ7vnITwewI5XXKMBZfXIPYIA8bBxP-QEH9SK_YPj7TI3B8Y3ziElDWPlNhUyZhoFpG5TgMne1cSIhlfrGmpGD2Gkw4jVTERVAmvIdu-aYeHrWDgPfQdvmOVFb46s8LYpSj7Oc30SsMELc_-6VrPAbER6T73FdcKcLoHdZEvGa8VcNlMvRYrRtAon-5TEW39pCr5qs8xE_FT5QatMUMO1UcZUWhqMOzZrfedRUjAg",
+      "title": "The National Debt has now Surpassed $34 Trillion – What Does that Mean? (See Infographic)",
+      "domain": "",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "The gross federal debt of the United States has surpassed $34,000,000,000,000. America’s high and rising"
+    },
+    {
+      "url": "/go/v1/AVb6PeLBhALUaykxWAFNi2rWfjjIqPwJY9ycstdegkLMYm574hgnF_2DtlraM4p-BzYh6NfXcS95jpHuocllwtKFvuTT5-if2DRK36CAKv1izpqwXrYBWHdH5hH6-dKTXBdGcN_tz3_RNi7HEWunn7krpzAhwvvc83mPNWVlWlXLyiTj15jTKHO7zPYQvgxQzGUR-zGs19_fZ-0Yqr4wWQN7Js_-OadM1u6oQqkni40a9MM5p7wU_RULQQb9jKEchJ2hycsEUt9TRV47x0EjHiNcYerQKhdal-_KEB2wfA5CA1tuUUmrsgE",
       "title": "U.S. national debt hits record $34 trillion as Congress gears up for funding fight | PBS News",
       "domain": "",
       "relevance": "medium",
@@ -32,39 +32,31 @@
       "excerpt": "January 3, 2024 - WASHINGTON (AP) — The federal government's gross national debt has surpassed"
     },
     {
-      "url": "/go/v1/Ae7q7CVzuqJvax8EgAHvvjDSjYisbQ5TdZtJWuRrgp3vnJwCs_pec-AD5zE0kEXfpxrgV3Ak1QxTx958wARORaJieZmzkM83DftSslhanJf4z7JpWnsPtbRll_d6fgzO5P8zvMocowuX18BHwKRf55dXt_q1tmGjoIyhtetSu8k2bdpkPcVIpzvnMiaZjJjjASx34qvEn8jPCu5eQCfC4--KN1B6-7WqfETiakAi4iUtsKc6bxEWcYcB",
-      "title": "$34 trillion of federal debt and counting... should we be worried? : The Indicator from Planet Money : NPR",
+      "url": "/go/v1/AVb6PeLBhALUaykxWAFNi2rWfjjIqPwJY9ycstdeg80Am1sc0ZYxq_250CAQPk3RmIU1UVR78ZYSHpBde2-J6ZZCIFr53x-OY95Jm4RSMGz196Y-Np_3JWLsTIXHefWYcgr6-SlJoSfZKLM_otlh-OW3DvG__t4TVN72i-FXrLGVNi06E-CiGYuHIO3SJnTCOj3DHeg18_4nCZerBFOa7ZWa_k3lvZF2-kdX-0ML",
+      "title": "Debt to the Penny | U.S. Treasury Fiscal Data",
       "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "May 1, 2024 - …up. How deep in the hole are we? Nearly a hundred"
+      "excerpt": "Total outstanding debt of the U.S. government reported daily. Includes a breakout of intragovernmental holdings"
     },
     {
-      "url": "/go/v1/Ae7q7CVzuqJvax8EgAHvvjDSjYisbQ5TdZtJWuRrg40M6PECtqvlIxlyJkSZEf6epRXlcrpWvzdjVbvM1Ntou_NaZqGOHhauL9pLFde3RmSPfb2gAgy1q8PaYRN4Mk1rSN8u-dJzSsE5ItoQ5Robe_jIITn0YCt4Qlgvdo3M6DwEXwICgCXn8WeX8NV5I91F3ihzJRNvk09nwkNQCj-G6V_LbYf5MaZQeD1wk7MuZNPzXR8RMqP6NwJtw5aTyFaxz2kHt3Q6nAM",
-      "title": "US national debt tops $34T for first time in history | Fox Business",
+      "url": "/go/v1/AVb6PeLBhALUaykxWAFNi2rWfjjIqPwJY9ycstdehM5b-EfUzrr6-fbu2KB1hPywVgtcGfW3UiV2AWMaBj95HHwy9qAk2qZ4GJ3I_I1gBbhWI9J_qrqNK8Hlwybl8xbXE47sKLm3btBW6R5yZK5NJ48WKMCgYUYb8Xe5CjhVbmMFiAxY4Zs4GU9eRTx3AlEYBfWsD3ClULQblIgovh3OZ881X_rNI26-XBvp2SYXEIwzfEK9W_4t0Mj7UNJy-HUdCJG5iqZqDw",
+      "title": "National Debt Skyrockets to Highest Level Yet | The U.S. House Committee on the Budget - House Budget Committee",
       "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The U.S. national debt exceeded $34 trillion this week for the first time ever, setting"
+      "excerpt": "January 4, 2024 - “The national debt – which measures what the U.S. owes its"
     },
     {
-      "url": "/go/v1/Ae7q7CVzuqJvax8EgAHvvjDSjYisbQ5TdZtJWuRrhKEJ9-f-u0BvIFKT9IGkCqG5Za0XswVnpkhBv31ajkweonI6yqLpTOFg-fv5Ajqq3aqKVmnPuHitjE2csaHDanXJy55ja19wTcq9Y-R9dZlEceZO9zJfVJYvYbh8u7cai4GVLp_krbJSWiz_z9A6CHgjlpg0n2t4ZbzNoc6F4ky27td_YSyrRAvlOEWzgS8UQqvz2qZFuD_WZgXTRH78jrVDl2SJFsma4B2PDA",
-      "title": "US national debt surpasses $34T for first time",
+      "url": "/go/v1/AVb6PeLBhALUaykxWAFNi2rWfjjIqPwJY9ycstdehdNgpyVNOGFZWWRK7-Es54StsTpHfhFcnLjFOO2DiwPxk5tASSb5MmQxRUBwpHpQqcB5itJGxtHTzWnLR_9K9aX0veW-bULx_8IzTwjZxbi_DcAa-5orQg3AGpHNSNE3iC62p6dKDXVBTZ6rbDQfmy4Vo4AsaV1jdiD-vRDJVsqWvkfQ0mpn8LV9VbkOONtdWZDIcNCIepVNbgs",
+      "title": "U.S. National Debt Surpasses $34 Trillion - The New American",
       "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "January 5, 2024 - The U.S. national debt surpassed $34 trillion for the first time"
-    },
-    {
-      "url": "/go/v1/Ae7q7CVzuqJvax8EgAHvvjDSjYisbQ5TdZtJWuRrhUa2TCoFny09ZnWIqWDK_OoG6xJRDYRX7iaVmznF_p4S1ppVWZd2UHkfDTQ7WaJ16-_5PK87HN6prwB_h74MVlcjg1xdBBnppdIXBKiO9mJiAB3FUa6oxb5VNY_hk6iNMtYTzUj4w0_N6VqxICvOHb6YwD6Q-L0icrTMu2q-NZQZCJKPzmYy7joUMTap7P7ti4yuG_vSHE7pRa4OVAAEruk7P29CKtN8hwQ",
-      "title": "The national debt is over $34 trillion. It’s time to tell the truth about the U.S. government’s finances | Fortune",
-      "domain": "",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "June 24, 2024 - This has fueled a massive increase in the federal debt, which"
+      "excerpt": "January 3, 2024 - The federal government's gross national debt has surpassed $34 trillion, a"
     }
   ],
-  "reasoning": "According to data from the U.S. Department of the Treasury, the U.S. total gross national debt officially surpassed $34 trillion in late December 2023 / early January 2024. Reporting from the Associated Press, PBS, and other major outlets confirmed the milestone, and federal debt has continued to rise beyond that threshold since then.",
+  "reasoning": "According to data from the U.S. Department of the Treasury, the federal government's gross national debt officially surpassed $34 trillion in late December 2023 / early January 2024. Reports from official government releases, major news agencies, and budget organizations confirm that total U.S. federal debt exceeded this milestone and has continued to grow beyond $34 trillion.",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -233,6 +225,12 @@
       "confidence": 95,
       "checked_at": "2026-12-06T15:07:58Z",
       "run_id": "run-2026-12-06T150512Z"
+    },
+    {
+      "verdict": "TRUE",
+      "confidence": 100,
+      "checked_at": "2026-12-13T20:48:42Z",
+      "run_id": "run-2026-12-13T204752Z"
     }
   ],
   "agent_flags": {
