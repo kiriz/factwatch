@@ -2,61 +2,61 @@
   "schema_version": "1.0",
   "claim_id": "claim-003",
   "verdict": "FALSE",
-  "confidence": 95,
-  "last_checked_at": "2026-12-16T01:50:42Z",
+  "confidence": 99,
+  "last_checked_at": "2026-12-23T13:04:20Z",
   "last_changed_at": "2026-06-09T23:43:28Z",
-  "run_id": "run-2026-12-16T015002Z",
+  "run_id": "run-2026-12-23T125934Z",
   "sources": [
     {
-      "url": "/go/v1/Ab_x06r1KMByayHuSAFioY5s_cqJmMqnsHHgzsNDgIdc_AGQE1Nb4dV5FoqCuwfmV9etXObyQ7cPUEqiGGnS-QAEeuWJcMm0oU0WA9Lm23qbPB0pDuRB2xmMr3oFAS3KLD4uVxBLhyAQKNP49TLoXPdwKPB_Kzm4PWPC1g5sFYlyOCM5nCFGoDkqAdJzC1zhQfUMcNddEZ2dSTxHw58K2TkOv4V-TQVT9gPgiG-Pvt1IqoIfTtA3sO_y2-CpLH8g349HJhg-pSil5GscgzSKugQrb-LAmNBAQO7SvRXgfjaAvpyQPK-UWXrGuX03c53_2KhkpDXHe1Fi6GBlwWxrSQ00UyQiE7ZeBxLwO8coY95cLUuMZlUCf1FX43HcBAQ",
-      "title": "Do mRNA Vaccines Permanently Alter Human DNA, Making You a Genetically Modified Organism? By Brian Simpson",
-      "domain": "",
+      "url": "https://nurse.org/articles/mrna-vaccines-dna-myth/",
+      "title": "Do mRNA Vaccines Change Your DNA? An ER Physician Explains ...",
+      "domain": "nurse.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "A new study by MIT and Harvard scientists demonstrates that segments of the RNA from"
+      "excerpt": "Nov 9, 2026 · The myth: \"mRNA vaccines are experimental, and they can permanently alter"
     },
     {
-      "url": "/go/v1/Ab_x06r1KMByayHuSAFioY5s_cqJmMqnsHHgzsNDgTCEed6gSi_jTDiq4dqXmMX9dEOEgVbS5vqUXohO423vL3CX5LOVvPMDnqnFNHcGT2pZcar5jIWuLUFmVZS9vBZ4cBVMpKXpoP4EDnhCFgelbyaBde1KMUSleAN03U0YHBh0H0Y0V6agc1vdJA2EgK6QtMQUlwVsT_eGFNGGfR7wLHnX5rxjVj0oTNurwgGNhCCaTHWbFFdHhSivPyDjoF3N2UzJE5yzMLhYNOsapxO-fDMGP-kOBw",
-      "title": "No, the Moderna and Pfizer RNA vaccines for COVID-19 will not “permanently alter your DNA” | Science-Based Medicine",
-      "domain": "",
+      "url": "https://biologyinsights.com/can-the-covid-vaccine-change-your-dna-a-scientific-look/",
+      "title": "Can the COVID Vaccine Change Your DNA? A Scientific Look",
+      "domain": "biologyinsights.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "December 2, 2020 - mRNA like that found in the Pfizer/BioNTech and Moderna vaccines simply"
+      "excerpt": "Sep 18, 2026 · COVID vaccines, whether mRNA-based or adenoviral vector types, do not alter"
     },
     {
-      "url": "/go/v1/Ab_x06r1KMByayHuSAFioY5s_cqJmMqnsHHgzsNDgngyW7BGUv2SDsj0N4WSRdyBl8p6xkEhokkH6JmRT6mSwsxJBfLHnytZxhZdru7O9mhCZq9bxQ4YVY8dSuVtPYilu73578-W6TF5os1GoN3cbDxcBGATpRcfaOkcxHQZPZI-jx_SYawMw6g20_dPAAjaKFO8YHMU4CD453WE2LLENeqC5Me9TK-LONTnHaquSGhHdTt_sFIt4g9GrGiuIyjhOhSmFX-NIw1gSWI5EgkX52aYFrsZ0PbYTgEMu-Hi5HOw3iIQMKY4_Hjetio0X1HUA1unk7p15K0U540zbDgzLDE2-qNgb9AwDDCxeMAVxvKmphpNOGDVKUB09HudZAQ2ab3mLJfcO6tZNzXU_kgsxSW4A6op3t2MaxUN1s4JqiGGiQMO",
-      "title": "The return of the revenge of COVID-19 mRNA vaccines permanently alter your DNA and lab leak – Science Based Medicine | Prometheism Transhumanism Post Humanism",
-      "domain": "",
+      "url": "https://hcrl.wustl.edu/claims-that-mrna-vaccines-change-human-dna-are-back/",
+      "title": "Claims that mRNA vaccines change human DNA are back",
+      "domain": "hcrl.wustl.edu",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "…of the revenge of the antivaccine lie that mRNA-based COVID-19 vaccines permanently alter your DNA"
+      "excerpt": "Feb 1, 2024 · Despite being unsupported by research, claims about COVID-19 mRNA vaccines interfering"
     },
     {
-      "url": "/go/v1/Ab_x06r1KMByayHuSAFioY5s_cqJmMqnsHHgzsNDg6-JWydyQQcS6YV2Vp3qzj8i0NZF11D-TCzOqLMOAzQxdk8FNK0uAnMuhJ-xcfcaUIUeo4ufKhzNUCp5tSELFkQVrz_um_06Lz3Tmu9Fi9mhWOh9VPxNEPY7x5pnItiYX6VlzSiBUacK9SMy6ePFtSSvWrOXCM1MG495DaplrPl6rSvII6TydcN-nMaxNbXWlQjJrL8HguqUuSuRSeBcV9MncURNyH0rsAgB",
-      "title": "Tracing the myth that COVID-19 vaccines alter human DNA - DFRLab",
-      "domain": "",
+      "url": "https://factually.co/fact-checks/science/do-mrna-vaccines-alter-human-dna-what-science-says-b04708",
+      "title": "Do mRNA Vaccines Alter Human DNA? What Mainstream Scie...",
+      "domain": "factually.co",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "November 16, 2022 - At least four narratives falsely suggested that the Luciferase enzyme, which"
+      "excerpt": "Jul 16, 2026 · Mainstream scientific sources conclude that mRNA vaccines are not known to"
     },
     {
-      "url": "/go/v1/Ab_x06r1KMByayHuSAFioY5s_cqJmMqnsHHgzsNDhLNZbRV6W_RN8rJmgFKmTv52ZXyEd7oxY8b55zkWINTeyh2YPs9HVIyvIvBvQHZVelR7rO73SP05PXFC4_psdpBtqNtrBvW9-N1YkHLmrW--_XeyYCyT3Zf_yDRaK1iBpx3Fg6vNsmUqhru-mxc5qHNhmstpswIoUB55oW2Efeq75hviNFAQZXyj23mGBcq0jgxkfxKc1jsNCyZquXmc64iHMgM",
-      "title": "Return of the revenge of the COVID vaccine \"spike\" in your DNA - RESPECTFUL INSOLENCE",
-      "domain": "",
+      "url": "https://www.nebraskamed.com/COVID/you-asked-we-answered-can-mrna-vaccines-alter-human-dna",
+      "title": "You asked, we answered: Can mRNA vaccines alter human DNA?",
+      "domain": "nebraskamed.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "March 9, 2022 - …of the antivaccine lie that mRNA-based COVID-19 vaccines “permanently alter your"
+      "excerpt": "Dec 21, 2020 · Do mRNA vaccines work by altering human DNA? No, the vaccines"
     },
     {
-      "url": "/go/v1/Ab_x06r1KMByayHuSAFioY5s_cqJmMqnsHHgzsNDhWUmzc0i3CG2iJVXOwimQoWdU3Ch0X_HIHIQh5DHqY7PF62j6qUsYwHeHxWVT_K54QTIu9yscnGVJsI5cRlhLJS8kuaEoRAFkkZ3M_t5NZeysTjeEqKWezwmgTHZxnJH-TMqpL0lNjM96Y5RWrc8J4YLpK-7CvEyR1dqrc2-i1sMhUiepREH",
-      "title": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice | Nature",
-      "domain": "",
+      "url": "https://publichealthcollaborative.org/alerts/posts-claim-that-mrna-vaccines-are-modified-mrna-meant-to-alter-human-dna/",
+      "title": "Posts claim that mRNA vaccines are “modified mRNA” meant to ...",
+      "domain": "publichealthcollaborative.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "1 week ago - …variant neutralization and diminished antigen-specific T cell responses after COVID-19 mRNA"
+      "excerpt": "Aug 19, 2023 · These posts, often using the hashtag #modRNA, claim that mRNA vaccines"
     }
   ],
-  "reasoning": "The claim that mRNA COVID-19 vaccines alter or permanently change human DNA is biologically impossible and scientifically false. mRNA vaccines deliver genetic instructions to the cell's cytoplasm to produce the harmless viral spike protein, prompting an immune response. The mRNA never enters the cell nucleus, where human DNA resides, and lacks the necessary enzymes (such as reverse transcriptase) to convert into DNA or integrate into the genome. Furthermore, the vaccine's mRNA is naturally degraded and cleared by the body's cellular machinery within days of injection. Major health agencies and scientific consensus, including the CDC, WHO, and peer-reviewed biomedical literature, confirm that mRNA vaccines cannot alter human DNA.",
+  "reasoning": "The claim that mRNA COVID-19 vaccines alter or permanently change human DNA is scientifically false. As affirmed by major public health institutions, medical authorities, and established molecular biology, mRNA vaccines do not enter the cell nucleus where genomic DNA resides. Furthermore, human cells lack the reverse transcriptase enzymes required to convert mRNA into DNA for genomic integration, and vaccine mRNA degrades harmlessly in the cytoplasm shortly after instructing the cell to produce the target antigen.",
   "verdict_history": [
     {
       "verdict": "FALSE",
@@ -225,6 +225,12 @@
       "confidence": 98,
       "checked_at": "2026-12-08T17:35:24Z",
       "run_id": "run-2026-12-08T173333Z"
+    },
+    {
+      "verdict": "FALSE",
+      "confidence": 95,
+      "checked_at": "2026-12-16T01:50:42Z",
+      "run_id": "run-2026-12-16T015002Z"
     }
   ],
   "agent_flags": {
