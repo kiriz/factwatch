@@ -1,6 +1,13 @@
 {
   "runs": [
     {
+      "run_id": "run-2026-12-24T130710Z",
+      "started_at": "2026-12-24T13:07:10Z",
+      "claims_processed": 1,
+      "verdicts_changed": 0,
+      "errors": 0
+    },
+    {
       "run_id": "run-2026-12-23T125934Z",
       "started_at": "2026-12-23T12:59:34Z",
       "claims_processed": 1,
@@ -619,13 +626,6 @@
     {
       "run_id": "run-2026-09-16T104333Z",
       "started_at": "2026-09-16T10:43:33Z",
-      "claims_processed": 0,
-      "verdicts_changed": 0,
-      "errors": 0
-    },
-    {
-      "run_id": "run-2026-09-15T105352Z",
-      "started_at": "2026-09-15T10:53:52Z",
       "claims_processed": 0,
       "verdicts_changed": 0,
       "errors": 0

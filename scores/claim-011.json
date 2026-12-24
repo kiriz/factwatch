@@ -3,10 +3,18 @@
   "claim_id": "claim-011",
   "verdict": "FALSE",
   "confidence": 95,
-  "last_checked_at": "2026-12-17T12:16:19Z",
+  "last_checked_at": "2026-12-24T13:07:34Z",
   "last_changed_at": "2026-07-10T09:35:32Z",
-  "run_id": "run-2026-12-17T121518Z",
+  "run_id": "run-2026-12-24T130710Z",
   "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Monosodium_glutamate",
+      "title": "Monosodium glutamate - Wikipedia",
+      "domain": "en.wikipedia.org",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "The U.S. Food and Drug Administration has given MSG its generally recognized as safe (GRAS)"
+    },
     {
       "url": "https://www.verdik.co/claims/msg-causes-chinese-restaurant-syndrome-headaches-most-adults-typical-food-doses",
       "title": "Is it true that mSG causes 'Chinese restaurant syndrome... | Verdik",
@@ -14,6 +22,14 @@
       "relevance": "medium",
       "supports_claim": true,
       "excerpt": "Review of alleged health hazards and preclinical studies; does not specifically address headaches or Chinese"
+    },
+    {
+      "url": "https://knowmsg.com/chinese-restaurant-syndrome/",
+      "title": "Chinese Restaurant Syndrome | Know MSG",
+      "domain": "knowmsg.com",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "Chinese Restaurant Syndrome. noun: a group of symptoms (such as numbness of the neck, arms,"
     },
     {
       "url": "https://www.theguardian.com/lifeandstyle/2005/jul/10/foodanddrink.features3",
@@ -24,39 +40,23 @@
       "excerpt": "And so was born Chinese restaurant syndrome (CRS) and a medico-academic industry dedicated to the"
     },
     {
-      "url": "https://www.enumbers.org/guide/msg-truth",
-      "title": "The Truth About MSG: Separating Science from Myth | eNumbers.org",
-      "domain": "enumbers.org",
+      "url": "https://www.weilnutrition.com/p/msg-is-it-ok-to-eat-now",
+      "title": "MSG: Is It OK To Eat Now? - by Dr. Andrew Weil & Diana Weil",
+      "domain": "weilnutrition.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The Origin of ‘Chinese Restaurant Syndrome’. What the Science Actually Shows.Confirmation bias: People who believe"
+      "excerpt": "This so-called “Chinese Restaurant Syndrome” sparked a cascade of studies, media coverage, and public concern,"
     },
     {
-      "url": "https://www.myheart.org.sg/heart-news/is-msg-the-king-of-flavour/",
-      "title": "Is MSG the King of Flavour? | Singapore Heart Foundation",
-      "domain": "myheart.org.sg",
+      "url": "https://www.jquiambao.com/chinese-restaurant-syndrome/",
+      "title": "Chinese Restaurant Syndrome - James Quiambao",
+      "domain": "jquiambao.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "In reality, there is no scientific evidence that MSG causes adverse reaction, commonly referred to"
-    },
-    {
-      "url": "https://blogs.csun.edu/nutritionexperts/2023/04/04/debunking-msg/",
-      "title": "Debunking MSG | Magaram Center Nutrition Experts Blog",
-      "domain": "blogs.csun.edu",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "Myth #1: “MSG can cause ‘Chinese Restaurant Syndrome’ (CRS) allergic reactions, such as numbness, swelling,"
-    },
-    {
-      "url": "https://www.thrillist.com/eat/nation/anthony-bourdain-msg-in-food-is-not-bad-for-you",
-      "title": "Anthony Bourdain on MSG in Food and Why It's Not Bad for... - Thrillist",
-      "domain": "thrillist.com",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "MSG is almost definitely not bad for you -- double-blind studies show little correlation between"
+      "excerpt": "Back in the 60s, a doctor wrote a letter to a medical journal titled, “Chinese"
     }
   ],
-  "reasoning": "The claim that MSG causes headaches, numbness, and other symptoms known as \"Chinese restaurant syndrome\" (CRS) has been thoroughly debunked by scientific research. The term originated from an anecdotal 1968 letter in the New England Journal of Medicine, which sparked widespread public anxiety. However, numerous rigorous, double-blind, placebo-controlled clinical trials conducted over subsequent decades have repeatedly failed to demonstrate a consistent causal link between typical dietary intake of MSG and these reported symptoms. Major scientific, food safety, and regulatory bodies worldwide—including the U.S. Food and Drug Administration (FDA), which classifies MSG as \"generally recognized as safe\" (GRAS), as well as the Joint FAO/WHO Expert Committee on Food Additives (JECFA)—regard MSG as safe for consumption.",
+  "reasoning": "Scientific consensus and rigorous double-blind, placebo-controlled clinical trials have consistently failed to establish a causal link between monosodium glutamate (MSG) consumed in typical dietary amounts and symptoms such as headaches, numbness, or palpitations. The concept of \"Chinese restaurant syndrome\" originated from an anecdotal 1968 letter to the New England Journal of Medicine rather than controlled clinical evidence. Regulatory and health bodies, including the U.S. Food and Drug Administration (FDA) and the World Health Organization (WHO), classify MSG as \"generally recognized as safe\" (GRAS), noting that the human body metabolizes added glutamate identically to glutamate naturally found in foods like tomatoes and cheese.",
   "verdict_history": [
     {
       "verdict": "MISLEADING",
@@ -213,6 +213,12 @@
       "confidence": 95,
       "checked_at": "2026-12-09T19:54:32Z",
       "run_id": "run-2026-12-09T195159Z"
+    },
+    {
+      "verdict": "FALSE",
+      "confidence": 95,
+      "checked_at": "2026-12-17T12:16:19Z",
+      "run_id": "run-2026-12-17T121518Z"
     }
   ],
   "agent_flags": {
