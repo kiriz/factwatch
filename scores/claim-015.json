@@ -3,41 +3,33 @@
   "claim_id": "claim-015",
   "verdict": "TRUE",
   "confidence": 100,
-  "last_checked_at": "2026-12-19T11:27:30Z",
+  "last_checked_at": "2026-12-26T12:28:45Z",
   "last_changed_at": "2026-06-09T23:45:43Z",
-  "run_id": "run-2026-12-19T112357Z",
+  "run_id": "run-2026-12-26T121839Z",
   "sources": [
     {
-      "url": "https://www.youtube.com/watch?v=bcVNBn5R_rY",
-      "title": "From AlphaGo to AstraTennis: The World’s First... - YouTube",
-      "domain": "youtube.com",
+      "url": "https://www.theatlantic.com/technology/archive/2016/03/the-invisible-opponent/475611/",
+      "title": "How Google's AlphaGo Beat Lee Sedol, a Go World Champion",
+      "domain": "theatlantic.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "From AlphaGo to AstraTennis. In 2016, AlphaGo defeated world champion Go player Lee Sedol —"
+      "excerpt": "On March 19, 2016, the strongest Go player in the world, Lee Sedol, sits down"
     },
     {
-      "url": "https://vitalab.github.io/article/2020/11/19/AlphaMuGoZero.html",
-      "title": "AlphaGo/AlphaGoZero/AlphaZero/MuZero: Mastering games using...",
-      "domain": "vitalab.github.io",
+      "url": "https://www.theguardian.com/technology/2016/mar/09/google-deepmind-alphago-ai-defeats-human-lee-sedol-first-game-go-contest",
+      "title": "Google's AlphaGo AI defeats human in first game of Go contest",
+      "domain": "theguardian.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "AlphaGo defeated the Go champion Lee Sedol in 2016 in a best-of-five tournament. Since then,"
+      "excerpt": "The world champion at Go – an ancient Chinese board game – looked nervous. His"
     },
     {
-      "url": "https://www.voanews.com/a/google-alphago-wins-first-game-in-matchup-with-human/3227479.html",
-      "title": "Google's AlphaGo Wins First Game of Go in Matchup With Human",
-      "domain": "voanews.com",
+      "url": "https://www.koreatimes.co.kr/business/tech-science/20160312/alphago-wins-third-consecutive-victory",
+      "title": "AlphaGo wins third consecutive victory - The Korea Times",
+      "domain": "koreatimes.co.kr",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "South Korea and Go fans are in shock after Google's computer program, AlphaGo, defeated world"
-    },
-    {
-      "url": "https://www.eurekalert.org/news-releases/730838",
-      "title": "ACM Prize in Computing awarded to AlphaGo developer | EurekAlert!",
-      "domain": "eurekalert.org",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "AlphaGo's defeat of world Go champion Lee Sedol in March 2016 was hailed as a"
+      "excerpt": "Google-developed artificial intelligence AlphaGo defeated the world go champion Lee Se-dol on Saturday, extending its"
     },
     {
       "url": "https://www.smartweb.jp/en/glossary/alphago/",
@@ -54,9 +46,17 @@
       "relevance": "medium",
       "supports_claim": true,
       "excerpt": "In March 2016, world champion Go player Lee Sedol was defeated by the computer program"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=bcVNBn5R_rY",
+      "title": "From AlphaGo to AstraTennis: The World’s First... - YouTube",
+      "domain": "youtube.com",
+      "relevance": "medium",
+      "supports_claim": true,
+      "excerpt": "From AlphaGo to AstraTennis. In 2016, AlphaGo defeated world champion Go player Lee Sedol —"
     }
   ],
-  "reasoning": "In March 2016, Google DeepMind's AI program AlphaGo played a historic five-game match against 18-time world champion Lee Sedol, winning 4 games to 1. Prior to AlphaGo's breakthrough, computer scientists and Go experts widely believed that an AI capable of defeating a top human Go master was at least a decade away due to the immense complexity and intuition required by the game.",
+  "reasoning": "In March 2016, Google DeepMind's AlphaGo played a historic five-game match against 18-time world Go champion Lee Sedol in Seoul, South Korea. AlphaGo won the match 4 games to 1, with Lee Sedol winning only the fourth game. Prior to AlphaGo's breakthrough, artificial intelligence researchers and Go experts widely believed that a computer beating an elite human Go player was at least a decade away due to the game's immense complexity and reliance on intuition.",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -213,6 +213,12 @@
       "confidence": 95,
       "checked_at": "2026-12-11T22:48:18Z",
       "run_id": "run-2026-12-11T224602Z"
+    },
+    {
+      "verdict": "TRUE",
+      "confidence": 100,
+      "checked_at": "2026-12-19T11:27:30Z",
+      "run_id": "run-2026-12-19T112357Z"
     }
   ],
   "agent_flags": {

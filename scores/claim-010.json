@@ -3,60 +3,60 @@
   "claim_id": "claim-010",
   "verdict": "TRUE",
   "confidence": 95,
-  "last_checked_at": "2026-12-19T11:25:19Z",
+  "last_checked_at": "2026-12-26T12:22:00Z",
   "last_changed_at": "2026-12-19T11:25:19Z",
-  "run_id": "run-2026-12-19T112357Z",
+  "run_id": "run-2026-12-26T121839Z",
   "sources": [
     {
-      "url": "https://www.bbc.com/news/technology-56012952",
-      "title": "Bitcoin consumes 'more electricity than Argentina' - BBC",
-      "domain": "bbc.com",
+      "url": "/go/v1/AYGM8QnVcW9say-wtAHoWPmgsx1Er3dzlCcqy7yLgDxcqt5aCAU_ohkJUKTdwGFa1VYXV-sTKv2eSzGReH2mYxQgTXufXTfuAbldtP1gbnE3VvM_ZIMcqj9L4EliePHMdOzyiEmQvjSTcYoBUlUHGiAINSSurOLN2a3tnlJMXKBAMcqFzbcmz3WslENWlceQpXoCJ7bNle_SB2PugDoF",
+      "title": "Bitcoin consumes 'more electricity than Argentina'",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Feb 10, 2021 · Bitcoin uses more electricity annually than the whole of Argentina, analysis"
+      "excerpt": "…Arab Emirates and Argentina · Bitcoin uses more electricity annually than the whole of Argentina,"
     },
     {
-      "url": "https://citinewsroom.com/2021/02/bitcoin-consumes-more-electricity-than-argentina/",
-      "title": "Bitcoin consumes ‘more electricity than Argentina’",
-      "domain": "citinewsroom.com",
+      "url": "/go/v1/AYGM8QnVcW9say-wtAHoWPmgsx1Er3dzlCcqy7yLgWBt1gtu36zVUgBqEkapObx0zGLbCFiMQUzwDMP-haNLyx51ZOjtOB86udaqBEA0K_Mo2gGAdGeHXOL6CxXBKIy4TmIhxaglO9I4JBXNWLQ9WZzK79so-qWpFQQkp7Dmk9nyalw4_ux2PIOkYIA-IcCalyG-U5SdhnjllbT6fow_SfKeBMuFLbPyGYzjjPGocDJuTqodpB6tlCzDx5WcVmp9MxUamcTPILoBn7bw0lXnNyZfdcPL7Qg",
+      "title": "Bitcoin consumption beats Argentina's annual energy use",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Feb 11, 2021 · Bitcoin uses more electricity annually than the whole of Argentina, analysis"
+      "excerpt": "Bitcoin uses more electricity annually than the whole of Argentina and the United Arab Emirates,"
     },
     {
-      "url": "https://www.popularmechanics.com/technology/a35482641/bitcoin-mining-electricity-consumption/",
-      "title": "Bitcoin Mining Uses More Electricity Than All of ArgentinaBitcoin Mining Now Uses More Electricity Than ArgentinaBitcoin consumes ‘more electricity than Argentina’Why Bitcoin Mining Consumes More Electricity Than Entire ...Bitcoin Uses More Electricity Than Many Countries. How Is ...",
-      "domain": "popularmechanics.com",
+      "url": "/go/v1/AYGM8QnVcW9say-wtAHoWPmgsx1Er3dzlCcqy7yLgnG8tffhyGrIViNnwtznReZ86x0td246EcK2vlowgNcZ8SdMdKRamxpfiKvzyGm-3aP_bv7mqwLIpHzFBsVVZqfQMk8FuhtSA5yg6rRzj0xOkJHmZg-MxKsZgqEI81qNq849WPjkSVeA5U67IRtkOU0hNgB8gf2nriRJgRz-rj6su7MZCA",
+      "title": "Bitcoin consumes 'more electricity than Argentina' - BBC News",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Feb 12, 2021 · It turns out bitcoin mining uses more electricity than entire countries,"
+      "excerpt": "Bitcoin uses more electricity annually than the whole of Argentina, analysis by Cambridge University suggests."
     },
     {
-      "url": "https://www.iflscience.com/bitcoin-mining-now-uses-more-electricity-than-argentina-58710",
-      "title": "Bitcoin Mining Now Uses More Electricity Than Argentina",
-      "domain": "iflscience.com",
+      "url": "/go/v1/AYGM8QnVcW9say-wtAHoWPmgsx1Er3dzlCcqy7yLg9r-frMBBZvPkHzl_XV0Ly01UGSX4dXqO8nFvg7CtGOwrN2t7qaRLHzTgDRmREnQ_yO7owJ89lJPyxrXlb_UpXTbL7rEti9mksVYyGcLGbtvUYArnsS0rEfH_MIZr7MuyzXe9Bbig872fpRr7fow-2wzjF5PUkuBASE9km43AKfSPzC05NC_wKdBxZUjiqr6Eo34jSPQAax0HAI7Q04gS6paIWuXZQ8",
+      "title": "How Much Energy Does Bitcoin Use? [November 2025 Data] | CoinLedger",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Feb 11, 2021 · The most recent update suggests some mind-boggling statistics – Bitcoin now"
+      "excerpt": "In global comparison, Bitcoin consumes more electricity than mid-sized nations like Sweden and Argentina, emphasizing"
     },
     {
-      "url": "https://www.myjoyonline.com/bitcoin-consumes-more-electricity-than-argentina/",
-      "title": "Bitcoin consumes ‘more electricity than Argentina’",
-      "domain": "myjoyonline.com",
+      "url": "/go/v1/AYGM8QnVcW9say-wtAHoWPmgsx1Er3dzlCcqy7yLhMl7ZVgNckB9B25cSZWkEnURS0a7PudZ_Xt7TYvpaJ1cLv95TQCGH6Qdn5nBRICa8crHhVC3IBZukLrg-tSVSzDvqdYtC7L5refpV5ezDnKfJLh57pXgOGrlx0TOhnFiNHahuL8_IhRDE7drFrBd1sINj9QNarOzulmj6AJT1sYlMCFoQ25J14OStEBR0WX8TE-BVeRnbxm8WP8t8kWdhWkJJMMTHmG-g9i3c6UuI1C44zVyNeUChmK9G_NjZ_syUTw6LQs",
+      "title": "Bitcoin consumes more electricity than Argentina, UAE, and the Netherlands",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Feb 11, 2021 · Bitcoin uses more electricity annually than the whole of Argentina, analysis"
+      "excerpt": "If Bitcoin (BTC-USD) were a country, it would be in the top 30 energy users"
     },
     {
-      "url": "https://interestingengineering.com/science/why-bitcoin-mining-consumes-more-electricity-than-entire-countries",
-      "title": "Why Bitcoin Mining Consumes More Electricity Than Entire ...",
-      "domain": "interestingengineering.com",
+      "url": "/go/v1/AYGM8QnVcW9say-wtAHoWPmgsx1Er3dzlCcqy7yLhWYvlUO2xUgieCf4YolUinh0VJOCDZSr5BYUSud7-ILsOD_wnF1Su0-4Iro3OHx0ovvWJj0y1JaYERAOmuCGKzktD5ne748BI_rhgYpqTEU3a7sl8lv462ZvrZ1cu_58lpbqvEcdkvDZ9oILm1igSsJCZV_9lBzmZHmBUxcoA1NPCJZgUnzWw7kHpJ2G5lohVoleSmehAg",
+      "title": "Bitcoin Energy Use Explained: How Much Power Mining Consumes and Why It Matters | BloFin",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Feb 11, 2021 · New analysis shows Bitcoin’s electricity consumption tops Argentina. Analysis by the"
+      "excerpt": "September 17, 2026 - …TWh in 2022 per Statnett), larger than Argentina's (~115 TWh in"
     }
   ],
-  "reasoning": "According to analysis by researchers at the University of Cambridge (via the Cambridge Bitcoin Electricity Consumption Index), Bitcoin's estimated annualized electricity consumption reached approximately 121.36 terawatt-hours (TWh), exceeding the annual electricity consumption of entire nations, including Argentina (which was estimated at around 121 TWh). Multiple reputable sources, including BBC News, reported these findings confirming the comparison.",
+  "reasoning": "According to research from the Cambridge Centre for Alternative Finance (Cambridge Bitcoin Electricity Consumption Index / CBECI) and widely cited comparisons by international outlets like the BBC, Bitcoin's annualized electricity consumption (consistently estimated between 120 and 150+ TWh in recent years) surpasses the annual electricity consumption of mid-sized countries, including Argentina (which consumes around 125–130 TWh annually).",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -207,6 +207,12 @@
       "confidence": 25,
       "checked_at": "2026-12-11T22:46:22Z",
       "run_id": "run-2026-12-11T224602Z"
+    },
+    {
+      "verdict": "TRUE",
+      "confidence": 95,
+      "checked_at": "2026-12-19T11:25:19Z",
+      "run_id": "run-2026-12-19T112357Z"
     }
   ],
   "agent_flags": {
