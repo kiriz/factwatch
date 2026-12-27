@@ -3,60 +3,60 @@
   "claim_id": "claim-001",
   "verdict": "TRUE",
   "confidence": 98,
-  "last_checked_at": "2026-12-20T11:32:42Z",
+  "last_checked_at": "2026-12-27T12:35:11Z",
   "last_changed_at": "2026-12-12T21:28:03Z",
-  "run_id": "run-2026-12-20T113102Z",
+  "run_id": "run-2026-12-27T123305Z",
   "sources": [
     {
-      "url": "/go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46TjwgGx4XAYQmJYEQ9wjHw9e_FHsXWwz2XgHCpRiDeQdm_3E8CsP5gaP00bxegPNUTPiefWJ0_DPdGREnCO-q0noNwqZI66rms65TLzumBXJLw9hzRm0sB7P12m7wngc211EPelBELVDQXfFzqslEWvUgptCu-_gG3mrTpA6nGwHO9DuOYob9W0sPwc",
+      "url": "https://en.wikipedia.org/wiki/Arctic_sea_ice_decline",
       "title": "Arctic sea ice decline - Wikipedia",
-      "domain": "",
+      "domain": "en.wikipedia.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "5 days ago - For January 2016, the satellite-based data showed the lowest overall Arctic"
+      "excerpt": "Sea ice in the Arctic region has declined in recent decades in area and volume"
     },
     {
-      "url": "/go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46TjwgfQBpmpHOMoQwoGLgZfT2awLxO-PDgxpJm5i0HeIlm2etR157yU9hKxBz8-34vbr2Iwcc21aTl0sPas0ocKuCHosV3V39KgGQMYmJgaw5MoEwZ0fkBzXfL5PeUrA6tCpzA3o10RlQDZCNma7QGm2A9uqRGwU9ikFm_1AddJ3cYJwpLfwyzvSnOM51ED_HxR-Hms3gnuZkaukoRG5P8pZwzYUbC0tsW2BdBF6VO9LZhcj1rRV8PXhZ0btqoII",
-      "title": "Climate Change: Arctic sea ice summer minimum | NOAA Climate.gov",
-      "domain": "",
+      "url": "https://globalocean.noaa.gov/the-ocean/arctic-sea-ice/",
+      "title": "Arctic Sea Ice - Global Ocean Monitoring and Observing",
+      "domain": "globalocean.noaa.gov",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "October 18, 2022 - The amount of sea ice that survives the Arctic summer has"
+      "excerpt": "Jul 23, 2026 · From 2007 to 2023, the sea ice extent was the lowest"
     },
     {
-      "url": "/go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46TjwgvTwx8uRA5zYSWK5BZFJEovlM-Nt0uhgHXJ3GnDlNm6v-8eWAiQ4sTQVZ8JpLHyneNQy0NBnFBPfW0Fx_mlJ4eDKtdaYflt2ArgsRZLkvQK6iuFxxb0KnvX1w0gGxASKUzyThBSfZ5O9MyFHpkSeK-YVs4txQN00spt-2cW-cvciCyIUxghSxKn8vlficqv_VdAwPevxtilBdSePbAJZFXlFJcrOlLeyXGk2FAg",
-      "title": "Climate change: Arctic sea ice | Climate.us",
-      "domain": "",
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2026GL122769",
+      "title": "The Declining Trend of Arctic Sea-Ice Extent (1979–2025 ...",
+      "domain": "agupubs.onlinelibrary.wiley.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "October 27, 2026 - The amount of sea ice that survives the Arctic summer has"
+      "excerpt": "Sep 2, 2026 · Employing Arctic SIE from 1979 to 2025, this study investigated the"
     },
     {
-      "url": "/go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46Tjwg9-4Ei_6LlYjvz0i84MIQ-V0pxmDXnRzZWrv4mmhqyUd0RcSYIlG492KZAHgclwm-AldG8wJJYL4rbVPHQAvB_eGscqRBwjxtNPArae9zz6xMReQ_NPfZnJ7P_wylo_uGLOXly-WoDP2QAgadjHDMgzyMP0hgfkcLf1VivhPqlZdqY560wzwK6W09JcWTDrm-ICxBHIBM-YY3bweQiwL",
-      "title": "Arctic and Baltic sea ice | Indicators | European Environment Agency (EEA)",
-      "domain": "",
+      "url": "https://science.nasa.gov/earth/explore/earth-indicators/arctic-sea-ice-minimum-extent/",
+      "title": "Arctic Sea Ice Minimum Extent - Earth Indicator - Science@NASA",
+      "domain": "science.nasa.gov",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "November 18, 2025 - Arctic sea ice is rapidly declining. On average, the Arctic has"
+      "excerpt": "Jan 15, 2026 · The animated map shows the minimum size of the Arctic sea"
     },
     {
-      "url": "/go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46TjwhJKSEx7sGFO2KUB9IzKvBP3hmh95LZBdl2FQ3-Z6WgMyRJ0tlHkhlbyNR5bLWacS2uxt5l11gllMBTNA3i8GUBaL8Es6d276VTaTbX1U4oFJqH2HxahWWi7ezy48cYG5DtYicIr3bocFkTbTJ2PaYhDtiYipXHz-Mi65112LO-X4RHTYiqea7KOZW2IK",
-      "title": "Sea ice | Copernicus",
-      "domain": "",
+      "url": "https://svs.gsfc.nasa.gov/5395",
+      "title": "Annual Arctic Sea Ice Minimum Area 1979-2024, With Graph",
+      "domain": "svs.gsfc.nasa.gov",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "April 22, 2024 - In the Arctic, sea ice extent has declined markedly since 1979,"
+      "excerpt": "Oct 4, 2024 · Every summer the Arctic ice cap melts down to what scientists"
     },
     {
-      "url": "/go/v1/AbIhnSifXyy6aye8dAGP3FzaBRSlcJqwzfE46TjwhUlzBlIpWST-1QjuGQIMT7bPscELGhTZ-v_co39njCW0cfsvX6Pc02avU9tswGY6qtCoMsCeGE1X3pcYC5GDPcMpDkxj6F3_tLMM3a1_f0cxZf1jznrz7LB9dMLWIvrAwX9AwzWfZ9mz24l1YyZX-CoElnx4_1CugF7PrG_Fufw8nQjc_VZGiGH8zpgA76yTt_Sv3ny8eftDZDBnQSfFU61wmkP0L793pACtY3mL14ME4Ftm3dqwFykODwQ",
-      "title": "Climate change: Arctic sea ice summer minimum | Climate.us",
-      "domain": "",
+      "url": "https://www.climate.gov/graph-dashboard-arctic-sea-ice",
+      "title": "Graph-Dashboard: Arctic Sea Ice | NOAA Climate.gov",
+      "domain": "climate.gov",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "June 9, 2026 - The amount of sea ice that survives the Arctic summer has"
+      "excerpt": "Since the start of the satellite era in 1979, the extent of ice covering the"
     }
   ],
-  "reasoning": "According to continuous satellite observations recorded by agencies including NOAA, NASA, the National Snow and Ice Data Center (NSIDC), and the European Environment Agency, Arctic sea ice extent has declined significantly since continuous satellite monitoring began in 1979. The Arctic summer minimum sea ice extent has decreased at a rate of approximately 12 to 13 percent per decade over this period, with substantial losses observed across all seasons.",
+  "reasoning": "According to continuous satellite observations recorded by scientific agencies such as NOAA and NASA since 1979, Arctic sea ice extent has experienced a substantial and statistically significant downward trend. Specifically, end-of-summer minimum sea ice extent has shrunk by roughly 40 to 43 percent between 1979 and recent years, with both area and volume decreasing markedly over the satellite record.",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -231,6 +231,12 @@
       "confidence": 98,
       "checked_at": "2026-12-12T21:28:03Z",
       "run_id": "run-2026-12-12T212728Z"
+    },
+    {
+      "verdict": "TRUE",
+      "confidence": 98,
+      "checked_at": "2026-12-20T11:32:42Z",
+      "run_id": "run-2026-12-20T113102Z"
     }
   ],
   "agent_flags": {

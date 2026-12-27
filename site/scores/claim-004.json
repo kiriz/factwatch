@@ -3,60 +3,60 @@
   "claim_id": "claim-004",
   "verdict": "TRUE",
   "confidence": 95,
-  "last_checked_at": "2026-12-19T11:29:05Z",
+  "last_checked_at": "2026-12-27T12:48:37Z",
   "last_changed_at": "2026-06-09T23:46:29Z",
-  "run_id": "run-2026-12-19T112357Z",
+  "run_id": "run-2026-12-27T123305Z",
   "sources": [
     {
-      "url": "/go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8ZgLUp_DTDR-pXaGUA-7pPUedBdJxlj0uxAILH-RTFHROwPjrrDEWl3oVz6N3CiDuzwaLQqDNqRPqNv4V-lKNSqDPHSM9AFZmVBbKz1AGiqTUkxPECT9Uy9QlzHcgSCiRUnGQvfl0bXcXs0kMNBG7XZz7yT_j3AnCstj9kCmlCdEMqJ9A_ch6HvgXu2oz5PGJenOQyqN4zZycUTCHTXibaxkCJKNkzlUpUKB0R_1YG",
-      "title": "AI Race to 100 Percent on the Bar Exam",
-      "domain": "",
+      "url": "https://www.tiktok.com/discover/how-to-use-ai-to-study-for-the-bar-exam",
+      "title": "How to Use Ai to Study for The Bar Exam | TikTok",
+      "domain": "tiktok.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "September 23, 2025 - More than two-thirds of the models scored higher than the average"
+      "excerpt": "“Are you ready to pass the 2026 Bar Exams using 227 real cases penned by"
     },
     {
-      "url": "/go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8ZgQoPbU52JTi6zjkWFa63Yjw9pOKB8_TPEhGX2zpICMQCAvKuFm2BH_O2wDHbNhzs0KSQsVvzZuRWej1MNnljZScQ87TaxPU5tEeT4D_921tWGCJK6wa9F5W_8052HJIIIWrxAeRtrmgDA6FvVzZifMVyrpFh9MJioP6_TjOvFuiuDDHxies5xKYppXTeZqNQB60exy2oH4mPNKMTjWybc8RBC1s-SSWqV1jvuONzbc_XgvngwPijYDQT6SeQfy0SNAJf5yp-J_wlzEBoydOcuQVYDTNHEyhB2CQL",
-      "title": "GPT-4 Passes the Bar Exam: What That Means for Artificial Intelligence Tools in the Legal Profession - Legal Aggregate - Stanford Law School",
-      "domain": "",
+      "url": "https://futurism.com/california-ai-bar-exam",
+      "title": "California Admits AI Was Used to Write Bar Exam Plagued by Problems",
+      "domain": "futurism.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "April 19, 2023 - …of the written portion, exceeding not only all prior LLM’s scores,"
+      "excerpt": "Now here’s a legal-drama-worthy twist in the recent spate of dumb lawyers getting caught using"
     },
     {
-      "url": "/go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8Zgpi2I_iW5L6BAAsygpsQ6ToZ8ol0FjlCu2L0h1julA3hmxgCT0dirwZ91TBgPPlKbd0ahpLb5GaqI_cg4OzlZCXBih1SKLekQEsBAHZCpymF1-G_lNiWoflIPZT9OZ9PSwjaoGsjIScGDjl9fbE4LTF2Vf2o815N6olrzt2EU_zNW1NFE5IE",
-      "title": "GPT-4 passes the bar exam - PMC - NIH",
-      "domain": "",
+      "url": "https://github.com/mjbommar/gpt-takes-the-bar-exam",
+      "title": "GitHub - mjbommar/gpt-takes-the-bar-exam: Research code and data...",
+      "domain": "github.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "In addition, GPT-4’s MBE score is not only more than 15% above the minimum passing"
+      "excerpt": "To even sit for the exam, most jurisdictions require that an applicant completes at least"
     },
     {
-      "url": "/go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8Zg5ViyFsJS8PtGfMHkML1GEvpaCuZyW_3YOZfQ_uvyeQh6BdqY208KzFk0qEbCgimeWloNE-R98DgPZuZ28fON3W3TerkpvrkcxZf_MmqzCnBXidrcNlP77IHUmoaOxSo9axD1snOhiouN0R0V-YYMzu_LRNYhIF5HEbLIFAFUo_Wi_5HuA1ljtijCF-e24cUrUu6pzTL562Lq5paYSb-TUxnc7IdDz2UNQTolvkEiNLT2AQ",
-      "title": "How GPT-4 mastered the entire bar exam, and why that matters | Dennislaw News",
-      "domain": "",
+      "url": "https://nysba.org/why-gpt-4s-score-on-the-bar-exam-may-not-be-so-impressive/",
+      "title": "Why ChatGPT-4’s Score on the Bar Exam May Not Be So Impressive...",
+      "domain": "nysba.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The researchers tested GPT-4 on all three portions of the bar exam, and its final"
+      "excerpt": "The bar exam results aside, Melchionna posed perhaps the most important question lawyers have about"
     },
     {
-      "url": "/go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8ZhKCAmhOUjEtklmStmwhPQg1Gx1zYvLYb32FatdrWSDjyEJuqlq5siF3blR3Dw6fyNpV2DAiJftajHLUmpH7SqWRycx6yrTU2-UnOs0hcWf4bbL6afy1EWQuEW_bauJH11aj8jI_u6LB-yTQ7SUR-jtAVHNmKQzNVEUoCuteDpX5uR01Ri6Px8KCJtEySI4JEOIQL5jGzVoLZfU2oOSGt_A37BBo1qpAV0jAc4qDHdoOhHiVjDAq3ikARI9etTPA9ZXUO9oxCFe_kCw",
-      "title": "Bar exam score shows AI can keep up with 'human lawyers,' researchers say | Reuters",
-      "domain": "",
+      "url": "https://tablepedia.com/a/acl-2025/paper_ACL_2025_The_Lawyer_That_Never_Thinks_Consistency_and_Fairness_as_Keys_to_Reliable_AI.html",
+      "title": "The Lawyer That Never Thinks: Consistency and... - tablepedia.com",
+      "domain": "tablepedia.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "March 15, 2023 - GPT-4, the upgraded AI model released this week by Microsoft-backed OpenAI,"
+      "excerpt": "If an AI system’s reasoning fluctuates under similar conditions, it risks reinforcing biases, leading to"
     },
     {
-      "url": "/go/v1/AUMVlW2wpniXayZqBAGE3WT1P3MB1QjcZlQQG_8ZhQ93nm3fztHF3yYhj1Yss_FBDBKRuBXmmhaaSlv0hMlB127lZ_RBLYTMFZ-S9vMmjKhxPrtu6d3_zqDaBkYkchiFizOYSxMY3reayl-JbuHn_bXpuKxdxVjRUfGIx5DNWRmIkA-casOBvbej_ANj8rl1o46SoClUhQtPCC5yDN0l_AQ",
-      "title": "GPT-4 Passes the Bar Exam | Illinois Institute of Technology",
-      "domain": "",
+      "url": "https://www.businessinsider.com/list-here-are-the-exams-chatgpt-has-passed-so-far-2023-1",
+      "title": "List: Here Are the Exams ChatGPT and GPT-4 Have Passed so Far",
+      "domain": "businessinsider.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "March 15, 2023 - GPT-4 scored a 75 percent on the bar exam, higher than"
+      "excerpt": "OpenAI's generative AI models are getting smarter by the day. We rounded up the difficult"
     }
   ],
-  "reasoning": "Extensive empirical research, including peer-reviewed studies evaluating OpenAI's GPT-4 on the Uniform Bar Examination (UBE), demonstrated that the model passed all components of the exam with scores exceeding both the passing threshold and the average human test-taker. In benchmark testing conducted by legal researchers (such as Katz et al., 2023), GPT-4 achieved an overall score of 297, outperforming the human average (placing around the 90th percentile). Subsequent evaluations of newer frontier language models have continued to replicate and improve upon these above-average results.",
+  "reasoning": "In March 2023, researchers (Katz, Bommarito, Gao, and Arredondo) evaluated OpenAI's GPT-4 on the Uniform Bar Examination (UBE). GPT-4 achieved a scaled score of approximately 297 out of 400, well above the passing threshold required in all UBE jurisdictions (typically 260 to 270). While there has been debate over whether the score corresponded to the 90th percentile of all test-takers or closer to the 68th-70th percentile when compared specifically to July exam administrations, all analyses confirm that the model passed with a score significantly above the human average. Subsequent AI models have replicated or exceeded these standardized legal test benchmarks.",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -219,6 +219,12 @@
       "confidence": 95,
       "checked_at": "2026-12-11T22:49:32Z",
       "run_id": "run-2026-12-11T224602Z"
+    },
+    {
+      "verdict": "TRUE",
+      "confidence": 95,
+      "checked_at": "2026-12-19T11:29:05Z",
+      "run_id": "run-2026-12-19T112357Z"
     }
   ],
   "agent_flags": {

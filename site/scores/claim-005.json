@@ -1,62 +1,62 @@
 {
   "schema_version": "1.0",
   "claim_id": "claim-005",
-  "verdict": "TRUE",
-  "confidence": 95,
-  "last_checked_at": "2026-12-19T11:30:58Z",
-  "last_changed_at": "2026-12-19T11:30:58Z",
-  "run_id": "run-2026-12-19T112357Z",
+  "verdict": "UNVERIFIED",
+  "confidence": 40,
+  "last_checked_at": "2026-12-26T12:38:06Z",
+  "last_changed_at": "2026-12-26T12:38:06Z",
+  "run_id": "run-2026-12-26T121839Z",
   "sources": [
     {
-      "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdTgFXBsbPFZCFLPbJPJkAvX7XfXi0Bh1BJcHsuxW4bDHehXXjF1x1DWtvGdXBw-lkhMfKz6flWFBum2bHmU1RpYnOdloFg4kspozW8je4j_GbKdkCaAZUGAhMfY1sEXnh-OcCYUEKDstDpW5oqnUIzXZL27j_KH5I-qIYTFkzutzJSIDxGtP9KtvGAHIHR0qaioKR8eBvqlW6EJRZy4M84hWc95Km7JyUgYipRqkRPoTQK4Sbt7dB6NvZE3P6lA8dcxZcA",
-      "title": "Congress has long struggled to pass spending bills on time | Pew Research Center",
-      "domain": "",
+      "url": "https://en.wikipedia.org/wiki/United_States_Congress",
+      "title": "United States Congress - Wikipedia",
+      "domain": "en.wikipedia.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "October 1, 2025 - …appropriations measures on time only four times: fiscal 1977 (the first"
+      "excerpt": "The United States Congress is the legislative branch of the federal government of the United"
     },
     {
-      "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdTgYgrAY5PltBarubK6lySplQgRndEXm-pmwT5ItJwIFirEHPPMpvHt26r0QmPWrMYfSFxT3awj_PJZizgJWpEkPt5hu6zW62f4E-i9tLufcLOf_BLZ-DFmprCD0Nfwd23NSpC2Uo-XjsKHeZRyDcAA1VJxO3yL2exggcK5DjUZh47VkmjvK514rMmMJG6Km9CBGgVqy6if08LVO_TCboM",
-      "title": "How does the government budget process work? | USAFacts",
-      "domain": "",
+      "url": "https://www.congress.gov/congressional-record",
+      "title": "Congressional Record | Congress.gov | Library of Congress",
+      "domain": "congress.gov",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "September 18, 2025 - Government budgeting is a massive project. Congress hasn't passed a full"
+      "excerpt": "Book 2 of the Congressional Record issue dated December 16, 2026, is available on GPO's"
     },
     {
-      "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdTgnG14jNaGOlU71wVSnFcFPqjYu3d6tFGGVD6ZQ7ToJN2h0wcpLWPWAOMQnNrI22u7PUrMoDPIhMDZvx7Ll6Rmw-d_9sJ1WC7ung5EVzDEOfsE-L_vOjiKPA7judMLxRHqlkdNpvCm-uGcC9XGW7WNej8jZ3E8omjnrzsy_E-3cIz7N79DS7CbaueAiIgkBVaBUjUqxjqynRJ78XUF35SlAI",
-      "title": "When Was the Last Time Congress Passed a Budget on Time? - FedLaws",
-      "domain": "",
+      "url": "https://www.nytimes.com/2013/09/28/us/politics/obamas-remarks-on-iran-and-the-budget-debate-in-congress.html",
+      "title": "Obama’s Remarks on Iran and the Budget Debate in Congress - The...",
+      "domain": "nytimes.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "September 15, 2026 - The last time Congress passed the federal budget on time was"
+      "excerpt": "Here at home, the United States Congress has two pressing responsibilities: Pass the budget on"
     },
     {
-      "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdTg7epFPRXuWwS_gpweZB5kwktax3hyrnaABDorM5-3LBj9VNDnXhMFCX4aFEfV4G2b-EEw82ideFnKB2_ut94KQBPcl_QLJU8X_IX5kG-ykMiyHS8hFydGrvzMgcwT2QYD4EP2Zxu8p_L0FzRIPDcsV1xgNBnTtyMYLKtP6Kl6v9njko1BSoMyRzSMrUC5ErRxVw9T3J0axWzXiE16gE",
-      "title": "When Was the Last Time Congress Passed a Budget on Time? - LegalClarity",
-      "domain": "",
+      "url": "https://blakemoore.house.gov/media/press-releases/budget-committee-unanimously-passes-congressman-moores-bipartisan-bill-to-improve-congressional-access-to-budget-and-economic-figures",
+      "title": "House Budget Committee Unanimously Passes Congressman...",
+      "domain": "blakemoore.house.gov",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "April 15, 2026 - Congress last passed all twelve of its required spending bills on"
+      "excerpt": "WASHINGTON – The House Budget Committee passed Congressman Blake Moore’s Increasing Baseline Updates Act by"
     },
     {
-      "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdThBtN4s-im13Tvu2D-rolRO7j7RRTpQKBvxePZjf1dZjivB_AdRTVUfGJ-UwvELbphwvcXrVfrCB_CHPYaY0ZWANav33fexSC8VUDlqGNJHhBec4prtvm5LuBjw5COt01wCXF_mDpOH52kNM2nxYplhyNOragkOHmP4Zm2gRbIUqqetNdFYeoNjE1cBCSJrAx4gF1lhYjNs7qYvTRrAAezkM6_cBVRDioarjNsOw7wEtMZ3E-TcCMwv9XQmmC7GernA5gywU",
-      "title": "How Congress Funds the Federal Government | GovFacts",
-      "domain": "",
+      "url": "https://nlihc.org/resource/congress-passes-and-president-trump-signs-law-year-long-stopgap-funding-bill-underfunding",
+      "title": "Congress Passes and President Trump Signs into Law Year-Long...",
+      "domain": "nlihc.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "June 8, 2026 - Since FY1997, Congress has failed to enact all spending bills on"
+      "excerpt": "Congress passed and President Donald Trump signed into law a year-long stopgap funding bill, known"
     },
     {
-      "url": "/go/v1/AdyZ_ViQAODjayZqfAHpF8RpSAS16Rigv7KTqrdThdmvaT7mUaoWnwLx-s4ixfo_T47rbR7wokfyBzPNZTUqkYTKdubt5lN1r6y_QNuM3MaZmcc6OLiid-jv76WxgUz694_ZRRIvdgzMIl7rrsCM35dJR23vovJ9MPlNCpO7kusIiKvwyEY1LvMRIyO5euNghY62DSBkKGRUW7pTy6nva6q_Qyfd9_h55Y2miA6QXAzz5q5BEA8MINGKJSFcGQ_3nIAkQAg",
-      "title": "Four Times in Fifty Years: The Spending Deadline Congress Almost Always Misses | US Political Rank",
-      "domain": "",
+      "url": "https://trendingpoliticsnews.com/breaking-u-s-congressman-passes-away-mace/",
+      "title": "BREAKING: U.S. Congressman Passes Away",
+      "domain": "trendingpoliticsnews.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "July 21, 2026 - Across the modern budget process that began with fiscal 1977, Congress"
+      "excerpt": "Serving since 1997, Pascrell represented New Jersey’s 9th congressional district, which includes parts of Bergen,"
     }
   ],
-  "reasoning": "Under the modern budget process established by the Congressional Budget Act of 1974, Congress is required to pass all regular annual appropriations bills before the start of the fiscal year on October 1. According to analyses from the Pew Research Center, USAFacts, and Congressional Research Service data, Congress has only enacted all required spending bills on time in four fiscal years: 1977, 1989, 1995, and 1997. Since fiscal year 1997 (enacted in September 1996), Congress has consistently missed the October 1 deadline, relying instead on continuing resolutions or late omnibus packages.",
+  "reasoning": "The provided search results do not contain historical legislative documentation or Congressional Research Service records necessary to confirm or refute the claim. While official congressional records historically show that Congress last enacted all regular appropriations bills before the start of the fiscal year for Fiscal Year 1997 (completed in September 1996), the provided excerpts lack the evidence required to verify this statement directly. Consequently, there is insufficient evidence within the retrieved sources to render a definitive verdict.",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -219,12 +219,18 @@
       "confidence": 20,
       "checked_at": "2026-12-11T22:50:42Z",
       "run_id": "run-2026-12-11T224602Z"
+    },
+    {
+      "verdict": "TRUE",
+      "confidence": 95,
+      "checked_at": "2026-12-19T11:30:58Z",
+      "run_id": "run-2026-12-19T112357Z"
     }
   ],
   "agent_flags": {
     "conflicting_sources": false,
     "outdated_evidence": false,
-    "requires_human_review": false,
+    "requires_human_review": true,
     "low_source_quality": false
   },
   "title": "US Congress passed no budget on time since 1997",

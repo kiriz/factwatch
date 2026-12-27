@@ -3,60 +3,60 @@
   "claim_id": "claim-014",
   "verdict": "TRUE",
   "confidence": 100,
-  "last_checked_at": "2026-12-20T11:34:13Z",
+  "last_checked_at": "2026-12-27T12:53:04Z",
   "last_changed_at": "2026-06-09T23:47:39Z",
-  "run_id": "run-2026-12-20T113102Z",
+  "run_id": "run-2026-12-27T123305Z",
   "sources": [
     {
-      "url": "https://www.tiktok.com/discover/why-is-the-moon-moving-away-from-earth",
-      "title": "Why Is The Moon Moving Away from Earth | TikTok",
-      "domain": "tiktok.com",
+      "url": "https://www.sciencealert.com/our-moon-is-drifting-away-heres-what-we-can-expect-to-happen",
+      "title": "Our Moon Is Drifting Away. Here's What We Can Expect to ...",
+      "domain": "sciencealert.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The earth is leaving moon #shorts #The Moon is slowly moving away from Earth at"
+      "excerpt": "Sep 16, 2025 · Scientists measure the distance to the Moon by bouncing lasers off"
     },
     {
-      "url": "https://studyfinds.org/moon-not-geologically-dead/",
-      "title": "Moon not 'geologically dead world' after all. Why that might be a prob...",
-      "domain": "studyfinds.org",
+      "url": "https://www.scienceabc.com/nature/universe/why-is-the-moon-moving-away-from-earth",
+      "title": "Why Is The Moon Moving Away From Earth? » ScienceABC",
+      "domain": "scienceabc.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Additionally, the Moon is slowly moving away from Earth at a rate of about 3.8"
+      "excerpt": "Mar 2, 2017 · However, our only natural satellite – the moon – is actually"
     },
     {
-      "url": "https://brainly.com/question/36789563",
-      "title": "[FREE] Is the moon long-lasting? - brainly.com",
-      "domain": "brainly.com",
+      "url": "https://www.iflscience.com/the-moon-is-moving-away-from-earth-at-a-rate-of-about-38-centimeters-per-year-will-it-ever-drift-apart-80834",
+      "title": "The Moon Is Moving Away From Earth At A Rate Of About 3.8 ...",
+      "domain": "iflscience.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Orbital Changes: The Moon is slowly moving away from Earth at a rate of about"
+      "excerpt": "Sep 16, 2025 · Taking repeated measurements showed us that the Moon is currently moving"
     },
     {
-      "url": "https://fliphtml5.com/ulbvw/agrm/The_moon/",
-      "title": "The moon - Flipbook by y5fliphtml5 Flip Book Year... | FlipHTML5",
-      "domain": "fliphtml5.com",
+      "url": "https://www.wionews.com/science/moon-is-slowing-moving-away-from-earth-heres-why-566867",
+      "title": "Moon is slowly moving away from Earth. Here’s why",
+      "domain": "wionews.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Read The moon from y5fliphtml5 Flip Book Year 5 Third Account here.similar to the scent."
+      "excerpt": "Feb 27, 2023 · Scientists have found that Moon is slowly drifting away from Earth"
     },
     {
-      "url": "https://www.slideshare.net/slideshow/blue-and-purple-illustrated-night-sky-group-project-presentation_20260114_190602_0000-pptx/285816069",
-      "title": "Blue and Purple Illustrated Night Sky Group Project...",
-      "domain": "slideshare.net",
+      "url": "https://www.ndtv.com/science/moon-drifting-away-earth-could-have-25-hours-in-a-day-study-6247172",
+      "title": "Moon Drifting Away, Earth Could Have 25 Hours In A Day: Study",
+      "domain": "ndtv.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "INTERESTING FACTS •The moon is slowly moving away from earth at a rate of about"
+      "excerpt": "Aug 2, 2024 · But a research has suggested that our natural satellite is slowly"
     },
     {
-      "url": "https://nabado.co.ke/2024/12/22/understanding-earths-rotation-speed-effects-and-implications/",
-      "title": "Understanding Earth's Rotation: Speed and Implications",
-      "domain": "nabado.co.ke",
+      "url": "https://timesofindia.indiatimes.com/science/why-is-the-moon-slowly-moving-away-from-earth-every-year-and-what-does-it-reveal-about-our-planets-future/articleshow/125189323.cms",
+      "title": "Why is the Moon slowly moving away from Earth every year and ...",
+      "domain": "timesofindia.indiatimes.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Over time, the Moon has slowly pulled on Earth’s oceans, creating friction that has gradually"
+      "excerpt": "Nov 8, 2025 · Our Moon is slowly drifting away from Earth, not just due"
     }
   ],
-  "reasoning": "The claim is scientifically accurate. Measurements from the Lunar Laser Ranging experiment, which utilizes retroreflectors left on the lunar surface during the Apollo and Lunokhod missions, have conclusively determined that the Moon is receding from Earth at a rate of approximately 3.8 centimeters (about 1.5 inches) per year. This recession is caused by tidal friction and the exchange of angular momentum between Earth's rotation and the Moon's orbit.",
+  "reasoning": "The claim is accurate and well-documented by science. Measurements made using the Lunar Laser Ranging experiment—which bounces lasers off retroreflectors installed on the Moon during the Apollo and Lunokhod missions—have established that the Moon is currently receding from Earth at a rate of approximately 3.8 centimeters (about 1.5 inches) per year. This gradual drift is caused by tidal interactions between Earth and the Moon, which transfer angular momentum from Earth's rotation to the Moon's orbital motion.",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -207,6 +207,12 @@
       "confidence": 100,
       "checked_at": "2026-12-12T21:29:05Z",
       "run_id": "run-2026-12-12T212728Z"
+    },
+    {
+      "verdict": "TRUE",
+      "confidence": 100,
+      "checked_at": "2026-12-20T11:34:13Z",
+      "run_id": "run-2026-12-20T113102Z"
     }
   ],
   "agent_flags": {
