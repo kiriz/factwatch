@@ -2,61 +2,61 @@
   "schema_version": "1.0",
   "claim_id": "claim-002",
   "verdict": "TRUE",
-  "confidence": 99,
-  "last_checked_at": "2026-12-21T14:03:17Z",
+  "confidence": 98,
+  "last_checked_at": "2026-12-28T15:27:35Z",
   "last_changed_at": "2026-11-12T14:36:54Z",
-  "run_id": "run-2026-12-21T140211Z",
+  "run_id": "run-2026-12-28T152510Z",
   "sources": [
     {
-      "url": "/go/v1/AVb6PeLBhALUaykxWAFNi2rWfjjIqPwJY9ycstdegExJYbUfV1U5QmoueqePAeHdfYqz4Vi_n5Qadi-Vt2jb6ymJfm7MdxC82rrwax4UIAX-U5ZUhAVPN3Z6Br49nIYtKg36nOqgdhmKATNTq65eavTWM72jj5fTsWCoUeoUS8LllhYdk38tFOwcNm6tt-LuJ_z3g5p4fCDiDqIfy3T1EQqmnD5xUhs48-CHKegIO_QvzA4",
-      "title": "National debt of the United States - Wikipedia",
-      "domain": "",
+      "url": "https://finance.yahoo.com/news/us-national-debt-hits-record-222459735.html?fr=sycsrp_catchall",
+      "title": "US national debt hits record $34 trillion as Congress gears ...",
+      "domain": "finance.yahoo.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "15 hours ago - In February 2024, the total federal government debt rose to $34.4"
+      "excerpt": "Jan 2, 2024 · The federal government's gross national debt has surpassed $34 trillion, a"
     },
     {
-      "url": "/go/v1/AVb6PeLBhALUaykxWAFNi2rWfjjIqPwJY9ycstdegSw38toj_XtRZwR0PXGOPeULqVknPjSU411kswQ7vnITwewI5XXKMBZfXIPYIA8bBxP-QEH9SK_YPj7TI3B8Y3ziElDWPlNhUyZhoFpG5TgMne1cSIhlfrGmpGD2Gkw4jVTERVAmvIdu-aYeHrWDgPfQdvmOVFb46s8LYpSj7Oc30SsMELc_-6VrPAbER6T73FdcKcLoHdZEvGa8VcNlMvRYrRtAon-5TEW39pCr5qs8xE_FT5QatMUMO1UcZUWhqMOzZrfedRUjAg",
-      "title": "The National Debt has now Surpassed $34 Trillion – What Does that Mean? (See Infographic)",
-      "domain": "",
+      "url": "https://www.cbsnews.com/news/us-debt-exceeds-gdp-first-time-since-wwii/",
+      "title": "The U.S. debt now exceeds the country's GDP. Should we worry?",
+      "domain": "cbsnews.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "The gross federal debt of the United States has surpassed $34,000,000,000,000. America’s high and rising"
+      "excerpt": "May 5, 2026 · The nation's gross debt — which includes money the federal government"
     },
     {
-      "url": "/go/v1/AVb6PeLBhALUaykxWAFNi2rWfjjIqPwJY9ycstdegkLMYm574hgnF_2DtlraM4p-BzYh6NfXcS95jpHuocllwtKFvuTT5-if2DRK36CAKv1izpqwXrYBWHdH5hH6-dKTXBdGcN_tz3_RNi7HEWunn7krpzAhwvvc83mPNWVlWlXLyiTj15jTKHO7zPYQvgxQzGUR-zGs19_fZ-0Yqr4wWQN7Js_-OadM1u6oQqkni40a9MM5p7wU_RULQQb9jKEchJ2hycsEUt9TRV47x0EjHiNcYerQKhdal-_KEB2wfA5CA1tuUUmrsgE",
-      "title": "U.S. national debt hits record $34 trillion as Congress gears up for funding fight | PBS News",
-      "domain": "",
+      "url": "https://apnews.com/article/national-debt-deficits-biden-economy-inflation-record-b4258704f830c7f6e9c5e693748216cb",
+      "title": "US national debt hits record $34 trillion | AP News",
+      "domain": "apnews.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "January 3, 2024 - WASHINGTON (AP) — The federal government's gross national debt has surpassed"
+      "excerpt": "The record high comes after Republican lawmakers and the White House agreed to temporarily lift"
     },
     {
-      "url": "/go/v1/AVb6PeLBhALUaykxWAFNi2rWfjjIqPwJY9ycstdeg80Am1sc0ZYxq_250CAQPk3RmIU1UVR78ZYSHpBde2-J6ZZCIFr53x-OY95Jm4RSMGz196Y-Np_3JWLsTIXHefWYcgr6-SlJoSfZKLM_otlh-OW3DvG__t4TVN72i-FXrLGVNi06E-CiGYuHIO3SJnTCOj3DHeg18_4nCZerBFOa7ZWa_k3lvZF2-kdX-0ML",
-      "title": "Debt to the Penny | U.S. Treasury Fiscal Data",
-      "domain": "",
+      "url": "https://www.independent.org/article/2024/01/08/34-debt-trillion-and-climbing/",
+      "title": "$34 Trillion and Climbing: News Article - Independent Institute",
+      "domain": "independent.org",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Total outstanding debt of the U.S. government reported daily. Includes a breakout of intragovernmental holdings"
+      "excerpt": "Jan 8, 2024 · Just before the start of 2024, the US Federal debt surpassed"
     },
     {
-      "url": "/go/v1/AVb6PeLBhALUaykxWAFNi2rWfjjIqPwJY9ycstdehM5b-EfUzrr6-fbu2KB1hPywVgtcGfW3UiV2AWMaBj95HHwy9qAk2qZ4GJ3I_I1gBbhWI9J_qrqNK8Hlwybl8xbXE47sKLm3btBW6R5yZK5NJ48WKMCgYUYb8Xe5CjhVbmMFiAxY4Zs4GU9eRTx3AlEYBfWsD3ClULQblIgovh3OZ881X_rNI26-XBvp2SYXEIwzfEK9W_4t0Mj7UNJy-HUdCJG5iqZqDw",
-      "title": "National Debt Skyrockets to Highest Level Yet | The U.S. House Committee on the Budget - House Budget Committee",
-      "domain": "",
+      "url": "https://www.stripes.com/opinion/2024-01-16/us-debt-34-trillion-12693431.html",
+      "title": "The US debt is now $34 trillion. Don’t worry. Seriously.",
+      "domain": "stripes.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "January 4, 2024 - “The national debt – which measures what the U.S. owes its"
+      "excerpt": "Jan 16, 2024 · U.S. federal government debt ended 2023 at a record $34 trillion."
     },
     {
-      "url": "/go/v1/AVb6PeLBhALUaykxWAFNi2rWfjjIqPwJY9ycstdehdNgpyVNOGFZWWRK7-Es54StsTpHfhFcnLjFOO2DiwPxk5tASSb5MmQxRUBwpHpQqcB5itJGxtHTzWnLR_9K9aX0veW-bULx_8IzTwjZxbi_DcAa-5orQg3AGpHNSNE3iC62p6dKDXVBTZ6rbDQfmy4Vo4AsaV1jdiD-vRDJVsqWvkfQ0mpn8LV9VbkOONtdWZDIcNCIepVNbgs",
-      "title": "U.S. National Debt Surpasses $34 Trillion - The New American",
-      "domain": "",
+      "url": "https://moneywise.com/news/economy/us-34-trillion-record-debt",
+      "title": "US National Debt Is a Record $34 Trillion - MoneyWise",
+      "domain": "moneywise.com",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "January 3, 2024 - The federal government's gross national debt has surpassed $34 trillion, a"
+      "excerpt": "Jan 31, 2024 · A debt of $34 trillion is more than the combined GDP"
     }
   ],
-  "reasoning": "According to data from the U.S. Department of the Treasury, the federal government's gross national debt officially surpassed $34 trillion in late December 2023 / early January 2024. Reports from official government releases, major news agencies, and budget organizations confirm that total U.S. federal debt exceeded this milestone and has continued to grow beyond $34 trillion.",
+  "reasoning": "According to reporting based on U.S. Department of the Treasury data, the U.S. gross national debt officially surpassed the $34 trillion mark in late December 2023 / early January 2024. Therefore, the statement that the national debt has surpassed $34 trillion is accurate.",
   "verdict_history": [
     {
       "verdict": "TRUE",
@@ -231,6 +231,12 @@
       "confidence": 100,
       "checked_at": "2026-12-13T20:48:42Z",
       "run_id": "run-2026-12-13T204752Z"
+    },
+    {
+      "verdict": "TRUE",
+      "confidence": 99,
+      "checked_at": "2026-12-21T14:03:17Z",
+      "run_id": "run-2026-12-21T140211Z"
     }
   ],
   "agent_flags": {

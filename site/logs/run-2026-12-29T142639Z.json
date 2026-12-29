@@ -1,0 +1,153 @@
+{
+  "run_id": "run-2026-12-29T142639Z",
+  "started_at": "2026-12-29T14:26:39Z",
+  "finished_at": "2026-12-29T14:35:56Z",
+  "claim_traces": [
+    {
+      "claim_id": "claim-007",
+      "claim_title": "Great Wall of China visible from space",
+      "claim_text": "\"The Great Wall of China is the only man-made structure visible from space with the naked eye.\"",
+      "category": "history",
+      "verdict": "FALSE",
+      "confidence": 98,
+      "verdict_changed": false,
+      "previous_verdict": "FALSE",
+      "new_verdict": "FALSE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "The claim that the Great Wall of China is visible from space with the naked eye—let alone the only man-made structure visible—is a well-documented misconception",
+        "Space agencies such as NASA and ESA, along with numerous astronauts, have confirmed that the Great Wall cannot be distinguished with the unaided eye from low Earth orbit because it is typically only several meters wide and constructed from materials that blend into the natural terrain",
+        "Conversely, several other large-scale human-made features, such as highways, airports, large canals, and city lights at night, can be seen from low Earth orbit."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"The Great Wall of China is the only man-made structure visible from space with the naked eye.\\\"\",\n  \"verification_notes\": \"Check astronaut accounts, NASA statements, and optical physics. The wall is roughly 9 meters wide — compare to road widths. Verify what actually IS visible from low Earth orbit with the naked eye.\",\n  \"search_results\": \"[1] Fact-check: The Great Wall of China is the only man-made...\\nURL: https://consensise.com/p/the-great-wall-of-china-is-the-only-man-made-structure-dGFY31\\nExcerpt: The total length of the Great Wall, including all its components, is approximately 13,171 miles. The Great Wall was not completed during the reign of Qin Shi Huang. Key Claims.\\n\\n[2] Great Wall China Visible Space Myth Debunked | Sikho.ai\\nURL: https://sikho.ai/blog/great-wall-china-visible-from-space-myth\\nExcerpt: You've probably heard it before: \\\"The Great Wall of China is the only man-made structure visible from space with the naked eye.\\\" It's a claim that appears in textbooks, documentaries, and casual conversations around the world. But here's the shocking truth—it's completely false.\\n\\n[3] The Great Wall of China is the only man-made structure visible...\\nURL: https://actually-not.com/en/origin-great-wall-from-space/\\nExcerpt: ESA — Great Wall of China from space (astronaut Thomas Pesquet: not visible to the naked eye; special techniques and a ~1,150 mm lens).\\n\\n[4] Space Myths: Interactive Lesson on Astronomy... - Spelling Bee Ninja\\nURL: https://spellingbee.ninja/articles/space-myths-lesson-and-quiz/\\nExcerpt: Myth: The Great Wall of China is the only man-made structure visible from space with the naked eye. Fact: The Great Wall is not visible from low Earth orbit (where the International Space Station orbits) without magnification.\\n\\n[5] Step Up Your Travel: Here Are 6 Beautiful Stairways From Around The...\\nURL: https://www.yahoo.com/lifestyle/step-travel-6-beautiful-stairways-205634250.html\\nExcerpt: Just along one 26-mile stretch — the official course of the Great Wall of China marathon — there are 5,164 stone steps. That's a lot of steps!\\\" Also, according to Travel Facts, \\\"The Great Wall of China is the only man-made structure visible from space with the naked eye.\\\"\\n\\n[6] Common Misconceptions: Unveiling the Truth Behind Commonly Held...\\nURL: https://www.linkedin.com/pulse/common-misconceptions-unveiling-truth-behind-commonly-gokhan-unal-q5o0f\\nExcerpt: Origins and Belief: This myth suggests that the Great Wall of China is the only man-made structure visible from space with the naked eye. Debunking the Myth: In reality, many man-made structures are visible from low Earth orbit, including cities, roads, and airports.\"\n}",
+      "raw_response": "{\n  \"verdict\": \"FALSE\",\n  \"confidence\": 98,\n  \"reasoning\": \"The claim that the Great Wall of China is visible from space with the naked eye—let alone the only man-made structure visible—is a well-documented misconception. Space agencies such as NASA and ESA, along with numerous astronauts, have confirmed that the Great Wall cannot be distinguished with the unaided eye from low Earth orbit because it is typically only several meters wide and constructed from materials that blend into the natural terrain. Conversely, several other large-scale human-made features, such as highways, airports, large canals, and city lights at night, can be seen from low Earth orbit.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"The Great Wall of China is the only man-made structure visible from space with the naked eye.\"",
+        "Great Wall of China visible from space",
+        "\"The Great Wall of China is the only man-made structure visible from space with the naked eye.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://consensise.com/p/the-great-wall-of-china-is-the-only-man-made-structure-dGFY31",
+          "title": "Fact-check: The Great Wall of China is the only man-made...",
+          "snippet": "The total length of the Great Wall, including all its components, is approximately 13,171 miles. The Great Wall was not completed during the reign of Qin Shi Huang. Key Claims."
+        },
+        {
+          "url": "https://sikho.ai/blog/great-wall-china-visible-from-space-myth",
+          "title": "Great Wall China Visible Space Myth Debunked | Sikho.ai",
+          "snippet": "You've probably heard it before: \"The Great Wall of China is the only man-made structure visible from space with the naked eye.\" It's a claim that appears in textbooks, documentaries, and casual conversations around the world. But here's the shocking truth—it's completely false."
+        },
+        {
+          "url": "https://actually-not.com/en/origin-great-wall-from-space/",
+          "title": "The Great Wall of China is the only man-made structure visible...",
+          "snippet": "ESA — Great Wall of China from space (astronaut Thomas Pesquet: not visible to the naked eye; special techniques and a ~1,150 mm lens)."
+        },
+        {
+          "url": "https://spellingbee.ninja/articles/space-myths-lesson-and-quiz/",
+          "title": "Space Myths: Interactive Lesson on Astronomy... - Spelling Bee Ninja",
+          "snippet": "Myth: The Great Wall of China is the only man-made structure visible from space with the naked eye. Fact: The Great Wall is not visible from low Earth orbit (where the International Space Station orbits) without magnification."
+        },
+        {
+          "url": "https://www.yahoo.com/lifestyle/step-travel-6-beautiful-stairways-205634250.html",
+          "title": "Step Up Your Travel: Here Are 6 Beautiful Stairways From Around The...",
+          "snippet": "Just along one 26-mile stretch — the official course of the Great Wall of China marathon — there are 5,164 stone steps. That's a lot of steps!\" Also, according to Travel Facts, \"The Great Wall of China is the only man-made structure visible from space with the naked eye.\""
+        },
+        {
+          "url": "https://www.linkedin.com/pulse/common-misconceptions-unveiling-truth-behind-commonly-gokhan-unal-q5o0f",
+          "title": "Common Misconceptions: Unveiling the Truth Behind Commonly Held...",
+          "snippet": "Origins and Belief: This myth suggests that the Great Wall of China is the only man-made structure visible from space with the naked eye. Debunking the Myth: In reality, many man-made structures are visible from low Earth orbit, including cities, roads, and airports."
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-009",
+      "claim_title": "Napoleon was unusually short",
+      "claim_text": "\"Napoleon Bonaparte was unusually short — around 5 feet 2 inches tall.\"",
+      "category": "history",
+      "verdict": "FALSE",
+      "confidence": 95,
+      "verdict_changed": false,
+      "previous_verdict": "FALSE",
+      "new_verdict": "FALSE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "The claim that Napoleon Bonaparte was unusually short at around 5 feet 2 inches is a well-documented historical misconception",
+        "Historical records, including his post-mortem examination by physician Francesco Antommarchi, measured him at approximately 5 pieds 2 pouces in pre-metric French units",
+        "Because the French inch (*pouce*) was longer than the English inch (approximately 2.71 cm compared to 2.54 cm), this corresponds to roughly 5 feet 6 inches to 5 feet 7 inches (around 1.68–1.70 meters) in modern imperial units",
+        "This made him of average or slightly above-average height for a Frenchman of the early 19th century",
+        "The myth of his diminutive stature was largely popularized by British political propaganda and caricaturists such as James Gillray, as well as the direct, unadjusted conversion between French and English measurements."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"Napoleon Bonaparte was unusually short — around 5 feet 2 inches tall.\\\"\",\n  \"verification_notes\": \"Check historical records of Napoleon's height in French inches vs English inches. Verify average male height in early 19th century France. Look at accounts from contemporaries and his physician's records. The British caricaturist James Gillray's role in perpetuating the myth is worth examining.\",\n  \"search_results\": \"[1] Fact Check: Napoleon was unusually short - False | FactSentinel\\nURL: https://factsentinel.com/check/napoleon-was-unusually-short\\nExcerpt: The claim that Napoleon Bonaparte was unusually short is a persistent historical myth that contradicts the actual evidence.\\n\\n[2] How tall was Napoleon really? | Evidiant\\nURL: https://evidiant.com/t/napoleon-unusually-short\\nExcerpt: The image of Napoleon as unusually short is debunked. His recorded height of 5 feet 2 inches was in French units, where the inch (pouce) was longer than the English inch, converting to roughly 1.67 m, about average or slightly above average for French men of his era.\\n\\n[3] Napoleon wasn't as short as you've been told. 🇫🇷 - YouTube\\nURL: https://www.youtube.com/watch?v=b3L89JVwx5E\\nExcerpt: Almost everyone has heard that Napoleon Bonaparte was unusually short. But the story isn't true. Napoleon was around 1.68 to 1.70 meters tall, which was about average for a French man in the early 1800s.\\n\\n[4] The Napoleon Myth That Launched A Thousand Memes And...\\nURL: https://www.thetravel.com/napoleon-height-myth/\\nExcerpt: Modern historians have debunked the notion that Napoleon Bonaparte was unusually short, revealing a fascinating case study in how propaganda, measurement confusion, and visual perception can combine to create a historical fallacy with remarkable staying power.\\n\\n[5] Is \\\"Napoleon Bonaparte was unusually…\\\" true? | School Myths\\nURL: https://www.schoolmyths.com/fact/napoleon-was-short\\nExcerpt: Napoleon was not unusually short.Napoleon was not unusually short. Three French sources, including his physician Francesco Antommarchi at the 1821 autopsy, recorded him at just over 5 pieds 2 pouces.\\n\\n[6] Debunked: Napoleon Was Not Actually Short | HistorIQly Blog\\nURL: https://blog.historiqly.com/blog/debunked-napoleon-was-short\\nExcerpt: \\\"Napoleon complex\\\" is a genuinely useful shorthand that gets used constantly, in offices, in sports commentary, in casual conversation, and every use of it silently reinforces the premise that the historical Napoleon really was unusually short.\"\n}",
+      "raw_response": "{\n  \"verdict\": \"FALSE\",\n  \"confidence\": 95,\n  \"reasoning\": \"The claim that Napoleon Bonaparte was unusually short at around 5 feet 2 inches is a well-documented historical misconception. Historical records, including his post-mortem examination by physician Francesco Antommarchi, measured him at approximately 5 pieds 2 pouces in pre-metric French units. Because the French inch (*pouce*) was longer than the English inch (approximately 2.71 cm compared to 2.54 cm), this corresponds to roughly 5 feet 6 inches to 5 feet 7 inches (around 1.68–1.70 meters) in modern imperial units. This made him of average or slightly above-average height for a Frenchman of the early 19th century. The myth of his diminutive stature was largely popularized by British political propaganda and caricaturists such as James Gillray, as well as the direct, unadjusted conversion between French and English measurements.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"Napoleon Bonaparte was unusually short — around 5 feet 2 inches tall.\"",
+        "Napoleon was unusually short",
+        "\"Napoleon Bonaparte was unusually short — around 5 feet 2 inches tall.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://factsentinel.com/check/napoleon-was-unusually-short",
+          "title": "Fact Check: Napoleon was unusually short - False | FactSentinel",
+          "snippet": "The claim that Napoleon Bonaparte was unusually short is a persistent historical myth that contradicts the actual evidence."
+        },
+        {
+          "url": "https://evidiant.com/t/napoleon-unusually-short",
+          "title": "How tall was Napoleon really? | Evidiant",
+          "snippet": "The image of Napoleon as unusually short is debunked. His recorded height of 5 feet 2 inches was in French units, where the inch (pouce) was longer than the English inch, converting to roughly 1.67 m, about average or slightly above average for French men of his era."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=b3L89JVwx5E",
+          "title": "Napoleon wasn't as short as you've been told. 🇫🇷 - YouTube",
+          "snippet": "Almost everyone has heard that Napoleon Bonaparte was unusually short. But the story isn't true. Napoleon was around 1.68 to 1.70 meters tall, which was about average for a French man in the early 1800s."
+        },
+        {
+          "url": "https://www.thetravel.com/napoleon-height-myth/",
+          "title": "The Napoleon Myth That Launched A Thousand Memes And...",
+          "snippet": "Modern historians have debunked the notion that Napoleon Bonaparte was unusually short, revealing a fascinating case study in how propaganda, measurement confusion, and visual perception can combine to create a historical fallacy with remarkable staying power."
+        },
+        {
+          "url": "https://www.schoolmyths.com/fact/napoleon-was-short",
+          "title": "Is \"Napoleon Bonaparte was unusually…\" true? | School Myths",
+          "snippet": "Napoleon was not unusually short.Napoleon was not unusually short. Three French sources, including his physician Francesco Antommarchi at the 1821 autopsy, recorded him at just over 5 pieds 2 pouces."
+        },
+        {
+          "url": "https://blog.historiqly.com/blog/debunked-napoleon-was-short",
+          "title": "Debunked: Napoleon Was Not Actually Short | HistorIQly Blog",
+          "snippet": "\"Napoleon complex\" is a genuinely useful shorthand that gets used constantly, in offices, in sports commentary, in casual conversation, and every use of it silently reinforces the premise that the historical Napoleon really was unusually short."
+        }
+      ]
+    }
+  ],
+  "verdicts_changed": 0,
+  "errors": 0
+}
