@@ -1,0 +1,53 @@
+{
+  "run_id": "run-2026-12-31T134811Z",
+  "started_at": "2026-12-31T13:48:11Z",
+  "finished_at": "2026-12-31T13:48:41Z",
+  "claim_traces": [
+    {
+      "claim_id": "claim-011",
+      "claim_title": "MSG causes headaches — 'Chinese restaurant syndrome'",
+      "claim_text": "\"MSG (monosodium glutamate) causes headaches, numbness, and other symptoms — so-called 'Chinese restaurant syndrome.'\"",
+      "category": "health",
+      "verdict": "FALSE",
+      "confidence": 90,
+      "verdict_changed": false,
+      "previous_verdict": "FALSE",
+      "new_verdict": "FALSE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 0,
+      "sources_used": 0,
+      "reasoning_steps": [
+        "The claim that monosodium glutamate (MSG) causes headaches, numbness, and related symptoms (historically termed \"Chinese restaurant syndrome\") has been thoroughly debunked by scientific research",
+        "The term originated from an anecdotal letter to the New England Journal of Medicine in 1968, sparking widespread public misconception",
+        "However, extensive double-blind, placebo-controlled clinical trials have consistently failed to establish a causal relationship between dietary MSG intake and these symptoms",
+        "Major food safety and public health authorities—including the U.S",
+        "Food and Drug Administration (FDA), the World Health Organization (WHO), and the European Food Safety Authority (EFSA)—classify MSG as \"generally recognized as safe\" (GRAS)",
+        "Furthermore, chemically and biologically, the glutamate in MSG is indistinguishable from the glutamate naturally present in foods such as tomatoes, mushrooms, and aged cheeses, which the human body metabolizes identically",
+        "While a very small subset of people may experience mild, temporary reactions when challenged with massive doses (e.g., 3 grams or more) of MSG without food in laboratory settings, such reactions do not occur when MSG is consumed as an ingredient in typical dietary amounts."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"MSG (monosodium glutamate) causes headaches, numbness, and other symptoms — so-called 'Chinese restaurant syndrome.'\\\"\",\n  \"verification_notes\": \"Check FDA classification of MSG (GRAS status). Look for double-blind studies on MSG sensitivity. Verify whether glutamate in MSG differs from glutamate naturally present in tomatoes, cheese, and mushrooms. Check the original 1968 NEJM letter and subsequent research.\",\n  \"search_results\": \"(No search results found)\"\n}",
+      "raw_response": "{\n  \"verdict\": \"FALSE\",\n  \"confidence\": 90,\n  \"reasoning\": \"The claim that monosodium glutamate (MSG) causes headaches, numbness, and related symptoms (historically termed \\\"Chinese restaurant syndrome\\\") has been thoroughly debunked by scientific research. The term originated from an anecdotal letter to the New England Journal of Medicine in 1968, sparking widespread public misconception. However, extensive double-blind, placebo-controlled clinical trials have consistently failed to establish a causal relationship between dietary MSG intake and these symptoms. Major food safety and public health authorities—including the U.S. Food and Drug Administration (FDA), the World Health Organization (WHO), and the European Food Safety Authority (EFSA)—classify MSG as \\\"generally recognized as safe\\\" (GRAS). Furthermore, chemically and biologically, the glutamate in MSG is indistinguishable from the glutamate naturally present in foods such as tomatoes, mushrooms, and aged cheeses, which the human body metabolizes identically. While a very small subset of people may experience mild, temporary reactions when challenged with massive doses (e.g., 3 grams or more) of MSG without food in laboratory settings, such reactions do not occur when MSG is consumed as an ingredient in typical dietary amounts.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"MSG (monosodium glutamate) causes headaches, numbness, and other symptoms — so-called 'Chinese restaurant syndrome.'\"",
+        "MSG causes headaches — 'Chinese restaurant syndrome'",
+        "\"MSG (monosodium glutamate) causes headaches, numbness, and other symptoms — so-called 'Chinese restaurant syndrome.'\" fact check evidence"
+      ],
+      "search_results": []
+    }
+  ],
+  "verdicts_changed": 0,
+  "errors": 0
+}
