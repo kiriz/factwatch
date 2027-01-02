@@ -1,0 +1,366 @@
+{
+  "run_id": "run-2027-01-02T125534Z",
+  "started_at": "2027-01-02T12:55:34Z",
+  "finished_at": "2027-01-02T13:13:49Z",
+  "claim_traces": [
+    {
+      "claim_id": "claim-010",
+      "claim_title": "Bitcoin uses more electricity than Argentina",
+      "claim_text": "\"Bitcoin's annual electricity consumption exceeds that of entire countries like Argentina.\"",
+      "category": "economics",
+      "verdict": "TRUE",
+      "confidence": 95,
+      "verdict_changed": false,
+      "previous_verdict": "TRUE",
+      "new_verdict": "TRUE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "According to estimates from the Cambridge Centre for Alternative Finance (Cambridge Bitcoin Electricity Consumption Index) and other energy analyses, Bitcoin's annualized electricity consumption is estimated between 120 and 160 terawatt-hours (TWh)",
+        "In comparison, Argentina's total annual electricity consumption ranges between 115 and 130 TWh",
+        "Multiple independent analyses and reports confirm that Bitcoin consumes more electricity annually than the entire country of Argentina."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"Bitcoin's annual electricity consumption exceeds that of entire countries like Argentina.\\\"\",\n  \"verification_notes\": \"Check the Cambridge CBECI for current figures. Compare to IEA national electricity consumption data. Verify whether the comparison holds with current mining conditions. Note whether the claim refers to TWh/year.\",\n  \"search_results\": \"[1] Bitcoin consumes 'more electricity than Argentina'\\nURL: /go/v1/AZlt4fDcQ83bazjzpAEFuKWJl40aencX_t1Iy5ndgMgajMX1XMypcr5Panc4yggZe4N-lo9ZsnIW67FbshoK8Xtwy7DhFzryrgHt0yx9aV3orW71Vqi6maFWqe0XmARjUYQqa2XNuKcsYHrN4klcJpBB8eBnDK9v499OWsqn3kiWwje7zoWQL3e7IfuPIpN3MilI1VIFSQQcgiHceWYH\\nExcerpt: Bitcoin uses more electricity annually than the whole of Argentina, analysis by Cambridge University suggests. Published: February 10, 2021\\n\\n[2] How Much Energy Does Bitcoin Use? [November 2025 Data] | CoinLedger\\nURL: /go/v1/AZlt4fDcQ83bazjzpAEFuKWJl40aencX_t1Iy5ndgRYY3Q9xjpmhupx5P9C133Ng3z_kU7yxOpI-QcFSUBBQTtdB1BYj_h2fvqM6uw2l_t2Q308Z4hYhaPqfOi-OeZwTE95KQrh7gAA-qsROXQsbtyaWHAGHUbSrjiFAuHEEfx7c4XIYpqo28a__XV_SVDuqL9AJvX78zXKMPMgRPFGsaWcC7MN-FQ8bSQLL7hYfgBqOhYvQaVKndzu4o7nnz3IDaJSszAc\\nExcerpt: Bitcoin consumes 143 TWh, more than countries like Sweden (130 TWh) and Argentina (128 TWh).\\n\\n[3] Bitcoin Energy Use Explained: How Much Power Mining Consumes and Why It Matters | BloFin\\nURL: /go/v1/AZlt4fDcQ83bazjzpAEFuKWJl40aencX_t1Iy5ndgtF_JX7JP8sxfc31_7J6u9D7X_WPVndH2RRMbLJZIu7AAXxztzuDFkuSxM0xrTK0mpHmTjB6Viu-gMuNTiD-qzZhrKWviQ9sASePrWr7mJCoHiD5UHYL1_68yO93DXMhJmuOui9ef0A6QdIJaUyOXliVL3fc4Q1EquuHBS3aFXiRMzjKjnd8_jw_pDl34gbraOZubWxCAg\\nExcerpt: September 17, 2026 - …TWh in 2022 per Statnett), larger than Argentina's (~115 TWh in 2023), about half of global gold mining (~240 TWh on…\\n\\n[4] Bitcoin consumption beats Argentina's annual energy use\\nURL: /go/v1/AZlt4fDcQ83bazjzpAEFuKWJl40aencX_t1Iy5ndg6y9VnU1aS3inIR5C1CQ_Vdg_1x5h3c2-5egloAdDltF4r0wEQBSq6wKZGZeGA3UrDkfNm0KG14GhgulP0t-EOHmBalDkHVh-aAmXSpIur2dpr9q1YaCrG45BVjcGtTj_sNShae7Q7kbfq_tgIbIN9g7m79B6Uy8Rp2iD8JnP6NvFdzFgB2vgAvs8HmUKxVD3kV-N2n6-aEozp1p8748v9HqxuvZD6NnL8xGzobKfQRFIF2o7iauawY\\nExcerpt: The data from the Cambridge Center for Alternative Finance shows that Bitcoin’s electricity consumption of 121.05 terawatt-hours (TWh)…\\n\\n[5] Bitcoin consumes more electricity than Argentina, UAE, and the Netherlands\\nURL: /go/v1/AZlt4fDcQ83bazjzpAEFuKWJl40aencX_t1Iy5ndhNl-kVUkHMor8wX_ufdekYzCxD6_2B6S7s-TictebwsRBu03zsNXT0nInqzfEM1zVW0hModed-kdih9yMZ2mRjYYMOjwflWUOCUSJJeu-jWPCPoGpxWWjRfoRGefCh7-BcL3GJGcASkwaojbaHZfqfgFoZQmM2Vr3HVbXHLm3O-tjZ5_psrb8hSWusOU7KTLh3CzdoLQEt4eVsXpt3mYobkVQvmb3AMfNI6ipp3NMzb-hHU74APaZ2rzDVNNy147rr3Wqgs\\nExcerpt: This is above Argentina, which is at 121 TWh, the Netherlands, which consumes 108.8 TWh, and the United Arab Emirates (113.20… Published: February 11, 2021\\n\\n[6] 61 Bitcoin Energy Consumption Statistics (2026)\\nURL: /go/v1/AZlt4fDcQ83bazjzpAEFuKWJl40aencX_t1Iy5ndhfo_ar_H1NKXqFL4pLw0ebSpxoFz8e2dofWrmY0zfKdC7m7YTl2gkYbeAXFxKg_qj76nzyAAE6VmUk5TIM2A-LqHyOZr_-L4YpEVoheKUcmspkr6NSyqHfakxCcKBkAaj38arrvkdFkipyohJgc5lwv8AQ\\nExcerpt: September 10, 2023 - Bitcoin currently consumes approximately 160 terawatt-hours of electricity annually - more than the entire country of Argentina.\"\n}",
+      "raw_response": "{\n  \"verdict\": \"TRUE\",\n  \"confidence\": 95,\n  \"reasoning\": \"According to estimates from the Cambridge Centre for Alternative Finance (Cambridge Bitcoin Electricity Consumption Index) and other energy analyses, Bitcoin's annualized electricity consumption is estimated between 120 and 160 terawatt-hours (TWh). In comparison, Argentina's total annual electricity consumption ranges between 115 and 130 TWh. Multiple independent analyses and reports confirm that Bitcoin consumes more electricity annually than the entire country of Argentina.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"Bitcoin's annual electricity consumption exceeds that of entire countries like Argentina.\"",
+        "Bitcoin uses more electricity than Argentina",
+        "\"Bitcoin's annual electricity consumption exceeds that of entire countries like Argentina.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "/go/v1/AZlt4fDcQ83bazjzpAEFuKWJl40aencX_t1Iy5ndgMgajMX1XMypcr5Panc4yggZe4N-lo9ZsnIW67FbshoK8Xtwy7DhFzryrgHt0yx9aV3orW71Vqi6maFWqe0XmARjUYQqa2XNuKcsYHrN4klcJpBB8eBnDK9v499OWsqn3kiWwje7zoWQL3e7IfuPIpN3MilI1VIFSQQcgiHceWYH",
+          "title": "Bitcoin consumes 'more electricity than Argentina'",
+          "snippet": "Bitcoin uses more electricity annually than the whole of Argentina, analysis by Cambridge University suggests. Published: February 10, 2021"
+        },
+        {
+          "url": "/go/v1/AZlt4fDcQ83bazjzpAEFuKWJl40aencX_t1Iy5ndgRYY3Q9xjpmhupx5P9C133Ng3z_kU7yxOpI-QcFSUBBQTtdB1BYj_h2fvqM6uw2l_t2Q308Z4hYhaPqfOi-OeZwTE95KQrh7gAA-qsROXQsbtyaWHAGHUbSrjiFAuHEEfx7c4XIYpqo28a__XV_SVDuqL9AJvX78zXKMPMgRPFGsaWcC7MN-FQ8bSQLL7hYfgBqOhYvQaVKndzu4o7nnz3IDaJSszAc",
+          "title": "How Much Energy Does Bitcoin Use? [November 2025 Data] | CoinLedger",
+          "snippet": "Bitcoin consumes 143 TWh, more than countries like Sweden (130 TWh) and Argentina (128 TWh)."
+        },
+        {
+          "url": "/go/v1/AZlt4fDcQ83bazjzpAEFuKWJl40aencX_t1Iy5ndgtF_JX7JP8sxfc31_7J6u9D7X_WPVndH2RRMbLJZIu7AAXxztzuDFkuSxM0xrTK0mpHmTjB6Viu-gMuNTiD-qzZhrKWviQ9sASePrWr7mJCoHiD5UHYL1_68yO93DXMhJmuOui9ef0A6QdIJaUyOXliVL3fc4Q1EquuHBS3aFXiRMzjKjnd8_jw_pDl34gbraOZubWxCAg",
+          "title": "Bitcoin Energy Use Explained: How Much Power Mining Consumes and Why It Matters | BloFin",
+          "snippet": "September 17, 2026 - …TWh in 2022 per Statnett), larger than Argentina's (~115 TWh in 2023), about half of global gold mining (~240 TWh on…"
+        },
+        {
+          "url": "/go/v1/AZlt4fDcQ83bazjzpAEFuKWJl40aencX_t1Iy5ndg6y9VnU1aS3inIR5C1CQ_Vdg_1x5h3c2-5egloAdDltF4r0wEQBSq6wKZGZeGA3UrDkfNm0KG14GhgulP0t-EOHmBalDkHVh-aAmXSpIur2dpr9q1YaCrG45BVjcGtTj_sNShae7Q7kbfq_tgIbIN9g7m79B6Uy8Rp2iD8JnP6NvFdzFgB2vgAvs8HmUKxVD3kV-N2n6-aEozp1p8748v9HqxuvZD6NnL8xGzobKfQRFIF2o7iauawY",
+          "title": "Bitcoin consumption beats Argentina's annual energy use",
+          "snippet": "The data from the Cambridge Center for Alternative Finance shows that Bitcoin’s electricity consumption of 121.05 terawatt-hours (TWh)…"
+        },
+        {
+          "url": "/go/v1/AZlt4fDcQ83bazjzpAEFuKWJl40aencX_t1Iy5ndhNl-kVUkHMor8wX_ufdekYzCxD6_2B6S7s-TictebwsRBu03zsNXT0nInqzfEM1zVW0hModed-kdih9yMZ2mRjYYMOjwflWUOCUSJJeu-jWPCPoGpxWWjRfoRGefCh7-BcL3GJGcASkwaojbaHZfqfgFoZQmM2Vr3HVbXHLm3O-tjZ5_psrb8hSWusOU7KTLh3CzdoLQEt4eVsXpt3mYobkVQvmb3AMfNI6ipp3NMzb-hHU74APaZ2rzDVNNy147rr3Wqgs",
+          "title": "Bitcoin consumes more electricity than Argentina, UAE, and the Netherlands",
+          "snippet": "This is above Argentina, which is at 121 TWh, the Netherlands, which consumes 108.8 TWh, and the United Arab Emirates (113.20… Published: February 11, 2021"
+        },
+        {
+          "url": "/go/v1/AZlt4fDcQ83bazjzpAEFuKWJl40aencX_t1Iy5ndhfo_ar_H1NKXqFL4pLw0ebSpxoFz8e2dofWrmY0zfKdC7m7YTl2gkYbeAXFxKg_qj76nzyAAE6VmUk5TIM2A-LqHyOZr_-L4YpEVoheKUcmspkr6NSyqHfakxCcKBkAaj38arrvkdFkipyohJgc5lwv8AQ",
+          "title": "61 Bitcoin Energy Consumption Statistics (2026)",
+          "snippet": "September 10, 2023 - Bitcoin currently consumes approximately 160 terawatt-hours of electricity annually - more than the entire country of Argentina."
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-013",
+      "claim_title": "Social media causes depression in teenagers",
+      "claim_text": "\"Social media use causes depression and anxiety in teenagers.\"",
+      "category": "health",
+      "verdict": "DISPUTED",
+      "confidence": 85,
+      "verdict_changed": false,
+      "previous_verdict": "DISPUTED",
+      "new_verdict": "DISPUTED",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": true,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "The claim that social media use directly causes depression and anxiety in teenagers is a subject of intense scientific debate and is not supported as an established causal consensus",
+        "While numerous observational studies show a clear statistical correlation between heavy social media consumption and poor mental health outcomes, establishing direct causation remains disputed",
+        "Prominent researchers such as Jonathan Haidt argue that the sudden rise in adolescent mood disorders coincides closely with the proliferation of smartphones and social media, pointing to select longitudinal and experimental studies suggesting adverse effects, particularly on teenage girls",
+        "Conversely, methodologists and psychologists such as Amy Orben and Andrew Przybylski argue that large-scale specification-curve analyses reveal the association between screen use and adolescent well-being to be statistically minute (explaining less than 1% of the variance—comparable to the effect of eating potatoes)",
+        "Furthermore, evidence suggests relationships may be bidirectional (e.g., already distressed teens turn to social media for coping) or driven by indirect factors such as displaced sleep, cyberbullying, or differences between passive consumption and active social connection",
+        "Major health authorities, including the U.S",
+        "Surgeon General and the American Psychological Association, emphasize that while social media poses potential risks for vulnerable youth, evidence is insufficient to conclude that it causes mental illness across the general adolescent population."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"Social media use causes depression and anxiety in teenagers.\\\"\",\n  \"verification_notes\": \"Look for meta-analyses and systematic reviews. Check both Haidt's research and critics like Orben/Przybylski. Verify whether studies show correlation vs causation. Check whether effect sizes are practically significant. Note the difference between passive consumption and active engagement.\",\n  \"search_results\": \"[1] Is Social Media making our kids depressed? - Leiden Psychology Blog\\nURL: https://www.leidenpsychologyblog.nl/articles/is-social-media-making-our-kids-depressed\\nExcerpt: Social Media The use of smartphones and social media apps in teenagers has skyrocketed since 2010. Could there be a connection? A study in 2016 looked into the odds of having depression and anxiety for young adults who use social media.\\n\\n[2] Social Media and Teens’ Mental Health: What Teens and Their Parents Say | Pew Research Center\\nURL: /go/v1/AcfGbu_3hJSLazj0lAE-hhWHGerkZgTETfj4S1K7gH3trSfeWybUvOWbxJZBTqD577kVGxeJO53AHnxVA6KXV8ilf1klYSlVB9Ae8cytn6JT9-d78rtRAROFS8aobxP0_VuoSV8P2wnJfmi84gXV7m-LN5dCH5UOAvHeNO4mi2S_-tRVRt-sfWTCKb60WKj65NUHPK5zOsB-D1qythGRxXF2zMHlmKJTNHrncP_hEHvNsA3pgZfXF_ed5awJvg3JuFohgv9GrQo\\nExcerpt: September 8, 2026 - “The overuse of social media in our society seems to be the main cause of depression among those in my age group.\\n\\n[3] Anxiety and depression amongst youth as adverse effects of using social media : A Review - PMC\\nURL: /go/v1/AcfGbu_3hJSLazj0lAE-hhWHGerkZgTETfj4S1K7gVEyMKGokGB8WoGiQHMeXD8XvFuwINj4WvxkHKdPKHd9B1NB_YyayA24sYsnJc0Zwqhywhx8zKkt1y20KvaSwlEijN3yZOAhbAVLkOIgdRwVU8wMy0dOqSBITfjRGZ3H6AeeUjm0YrwMHDW0x2PA0K-19z8nIsnoIW8myiWNGMSrT8OUclEK\\nExcerpt: In parallel, depression and anxiety have reached unprecedented levels among the youth, and concerns have emerged on social media use compromising…\\n\\n[4] Social Media and Depression: Does It Cause Teen Depression? - Child Mind Institute\\nURL: /go/v1/AcfGbu_3hJSLazj0lAE-hhWHGerkZgTETfj4S1K7ghGfj3TgYC67gsVBknyX3NVn8rdZc4bRUIPlRS4gM98QDhgqUspLipGpRXgJuGdMsrHNjO_mApDHxnDIbgpWqNJTGP2OcQs2AiXsDt5wd8_ZqFgXv9HKCDe770V4jcOizDT-JgLe14zWJnsm5_g9hbFrcTQU2H8keBycekSUwqD6Nnc2zaWiZD63MAYP9jKKMqPIbB1x7DiyBw\\nExcerpt: November 30, 2026 - In a review of over 100 studies involving children, adolescents, and teens, social media use was associated with higher rates of…\\n\\n[5] Social Media and Youth Mental Health | HHS.gov\\nURL: /go/v1/AcfGbu_3hJSLazj0lAE-hhWHGerkZgTETfj4S1K7g7AWdPhKIgqj9mIQMEgZ7S-eWAzJkDNUbOi82Qx6VrF2YejbBAhegCvU-m2N223ZE9gzxTD06Pa0p5YcJNMqh_Hh_7yjGiGGLMPWu2ONJkdVq48oIUkura6E054i9bWzLu6e3uqMUmeZ8Znk9Mud7DSgi4Fom8CwIlpqKwe1FWcM7CHu7bE0Os2YhDfz0c_ZzScaDX-jhEBcJbQMqkBaGbHRuyD8xLTsm69WFEhfOIMRyQyJB5iC67-37gM\\nExcerpt: May 28, 2024 - Children and adolescents who spend more than 3 hours a day on social media face double the risk of mental health problems including…\\n\\n[6] Social Media and Mental Health in Children and Teens\\nURL: /go/v1/AcfGbu_3hJSLazj0lAE-hhWHGerkZgTETfj4S1K7hOgjA8NfmaUgeOtBKpFAwAWoZGDZbrZg5LCP-cjpil710pbqjN4D_L73jOU32rcWqtm0yUZNl48zEEfPXP_K3LGDmXJzZVTTcQLPketyoQ0S7CViOzYb4RAjmo8MzVyrWPZ-sAftBjHQg0r0pnq7OeZCbXKpxlS9M4A8fHHj3E0Wqm64nV87HwigSp_YIgqDQdXuvrYWvMCggcvGZiEZjd97B7_rMs44MV45lEbs3eIKyrwwhfXg5hcK\\nExcerpt: July 30, 2026 - There is also correlation between social media use and depression. Research has shown that there are high rates of depression with very…\"\n}",
+      "raw_response": "{\n  \"verdict\": \"DISPUTED\",\n  \"confidence\": 85,\n  \"reasoning\": \"The claim that social media use directly causes depression and anxiety in teenagers is a subject of intense scientific debate and is not supported as an established causal consensus. While numerous observational studies show a clear statistical correlation between heavy social media consumption and poor mental health outcomes, establishing direct causation remains disputed. \\n\\nProminent researchers such as Jonathan Haidt argue that the sudden rise in adolescent mood disorders coincides closely with the proliferation of smartphones and social media, pointing to select longitudinal and experimental studies suggesting adverse effects, particularly on teenage girls. Conversely, methodologists and psychologists such as Amy Orben and Andrew Przybylski argue that large-scale specification-curve analyses reveal the association between screen use and adolescent well-being to be statistically minute (explaining less than 1% of the variance—comparable to the effect of eating potatoes). Furthermore, evidence suggests relationships may be bidirectional (e.g., already distressed teens turn to social media for coping) or driven by indirect factors such as displaced sleep, cyberbullying, or differences between passive consumption and active social connection. Major health authorities, including the U.S. Surgeon General and the American Psychological Association, emphasize that while social media poses potential risks for vulnerable youth, evidence is insufficient to conclude that it causes mental illness across the general adolescent population.\",\n  \"conflicting_sources\": true,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"Social media use causes depression and anxiety in teenagers.\"",
+        "Social media causes depression in teenagers",
+        "\"Social media use causes depression and anxiety in teenagers.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://www.leidenpsychologyblog.nl/articles/is-social-media-making-our-kids-depressed",
+          "title": "Is Social Media making our kids depressed? - Leiden Psychology Blog",
+          "snippet": "Social Media The use of smartphones and social media apps in teenagers has skyrocketed since 2010. Could there be a connection? A study in 2016 looked into the odds of having depression and anxiety for young adults who use social media."
+        },
+        {
+          "url": "/go/v1/AcfGbu_3hJSLazj0lAE-hhWHGerkZgTETfj4S1K7gH3trSfeWybUvOWbxJZBTqD577kVGxeJO53AHnxVA6KXV8ilf1klYSlVB9Ae8cytn6JT9-d78rtRAROFS8aobxP0_VuoSV8P2wnJfmi84gXV7m-LN5dCH5UOAvHeNO4mi2S_-tRVRt-sfWTCKb60WKj65NUHPK5zOsB-D1qythGRxXF2zMHlmKJTNHrncP_hEHvNsA3pgZfXF_ed5awJvg3JuFohgv9GrQo",
+          "title": "Social Media and Teens’ Mental Health: What Teens and Their Parents Say | Pew Research Center",
+          "snippet": "September 8, 2026 - “The overuse of social media in our society seems to be the main cause of depression among those in my age group."
+        },
+        {
+          "url": "/go/v1/AcfGbu_3hJSLazj0lAE-hhWHGerkZgTETfj4S1K7gVEyMKGokGB8WoGiQHMeXD8XvFuwINj4WvxkHKdPKHd9B1NB_YyayA24sYsnJc0Zwqhywhx8zKkt1y20KvaSwlEijN3yZOAhbAVLkOIgdRwVU8wMy0dOqSBITfjRGZ3H6AeeUjm0YrwMHDW0x2PA0K-19z8nIsnoIW8myiWNGMSrT8OUclEK",
+          "title": "Anxiety and depression amongst youth as adverse effects of using social media : A Review - PMC",
+          "snippet": "In parallel, depression and anxiety have reached unprecedented levels among the youth, and concerns have emerged on social media use compromising…"
+        },
+        {
+          "url": "/go/v1/AcfGbu_3hJSLazj0lAE-hhWHGerkZgTETfj4S1K7ghGfj3TgYC67gsVBknyX3NVn8rdZc4bRUIPlRS4gM98QDhgqUspLipGpRXgJuGdMsrHNjO_mApDHxnDIbgpWqNJTGP2OcQs2AiXsDt5wd8_ZqFgXv9HKCDe770V4jcOizDT-JgLe14zWJnsm5_g9hbFrcTQU2H8keBycekSUwqD6Nnc2zaWiZD63MAYP9jKKMqPIbB1x7DiyBw",
+          "title": "Social Media and Depression: Does It Cause Teen Depression? - Child Mind Institute",
+          "snippet": "November 30, 2026 - In a review of over 100 studies involving children, adolescents, and teens, social media use was associated with higher rates of…"
+        },
+        {
+          "url": "/go/v1/AcfGbu_3hJSLazj0lAE-hhWHGerkZgTETfj4S1K7g7AWdPhKIgqj9mIQMEgZ7S-eWAzJkDNUbOi82Qx6VrF2YejbBAhegCvU-m2N223ZE9gzxTD06Pa0p5YcJNMqh_Hh_7yjGiGGLMPWu2ONJkdVq48oIUkura6E054i9bWzLu6e3uqMUmeZ8Znk9Mud7DSgi4Fom8CwIlpqKwe1FWcM7CHu7bE0Os2YhDfz0c_ZzScaDX-jhEBcJbQMqkBaGbHRuyD8xLTsm69WFEhfOIMRyQyJB5iC67-37gM",
+          "title": "Social Media and Youth Mental Health | HHS.gov",
+          "snippet": "May 28, 2024 - Children and adolescents who spend more than 3 hours a day on social media face double the risk of mental health problems including…"
+        },
+        {
+          "url": "/go/v1/AcfGbu_3hJSLazj0lAE-hhWHGerkZgTETfj4S1K7hOgjA8NfmaUgeOtBKpFAwAWoZGDZbrZg5LCP-cjpil710pbqjN4D_L73jOU32rcWqtm0yUZNl48zEEfPXP_K3LGDmXJzZVTTcQLPketyoQ0S7CViOzYb4RAjmo8MzVyrWPZ-sAftBjHQg0r0pnq7OeZCbXKpxlS9M4A8fHHj3E0Wqm64nV87HwigSp_YIgqDQdXuvrYWvMCggcvGZiEZjd97B7_rMs44MV45lEbs3eIKyrwwhfXg5hcK",
+          "title": "Social Media and Mental Health in Children and Teens",
+          "snippet": "July 30, 2026 - There is also correlation between social media use and depression. Research has shown that there are high rates of depression with very…"
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-015",
+      "claim_title": "AlphaGo defeated the world Go champion in 2016",
+      "claim_text": "\"In 2016, Google DeepMind's AlphaGo defeated Lee Sedol — the world's top Go player — 4 games to 1, a result experts said was a decade ahead of schedule.\"",
+      "category": "technology",
+      "verdict": "TRUE",
+      "confidence": 95,
+      "verdict_changed": false,
+      "previous_verdict": "TRUE",
+      "new_verdict": "TRUE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "In March 2016, Google DeepMind's AlphaGo played a five-game match in Seoul against South Korean 9-dan Go master Lee Sedol, winning 4 games to 1",
+        "Prior to this match and AlphaGo's emergence, artificial intelligence researchers and Go experts widely believed that developing a computer program capable of defeating a top human professional in Go was at least a decade away due to the game's immense complexity."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"In 2016, Google DeepMind's AlphaGo defeated Lee Sedol — the world's top Go player — 4 games to 1, a result experts said was a decade ahead of schedule.\\\"\",\n  \"verification_notes\": \"Verify the match result and date (March 2016). Check pre-match expert predictions. Verify Lee Sedol's world ranking at the time. Look at how AlphaGo's approach (Monte Carlo tree search + deep learning) differed from prior game AI. Note: AlphaZero later surpassed AlphaGo.\",\n  \"search_results\": \"[1] AlphaGo versus Lee Sedol - Wikipedia\\nURL: /go/v1/AUS9S1Gtycnkazj0lAGnvewS63bed3ejQpkGlHxxgJGOQXANmnBqnxAkGejJrLxQBqn10fGZaWsWSobp4LrvXJLV4zKuBtqVHoYL2giPlHSue2fgdn2jCJu_qXRKFH5CPuxn3v2X6_foNWNtL2tFjaoWTjS3j-6FDfnAHEpRQkIqLN0tUAtJuHQ-IJToScFjOl68v_lES-Zu7SMGYPWqsvEmZcTMfyR3Ag\\nExcerpt: November 7, 2026 - 1 2 Ormerod, David (16 March 2016), AlphaGo defeats Lee Sedol 4–1 in Google DeepMind Challenge Match, Go Game Guru, archived from the original on 17 March 2016, retrieved 16…\\n\\n[2] AlphaGo — Google DeepMind\\nURL: /go/v1/AUS9S1Gtycnkazj0lAGnvewS63bed3ejQpkGlHxxgfgUJhlTYLqGaY1Rmq1j7cz2Mk-9upYj1BiIUfQ-q34QIlgycMMd9N2hXLhO2JlyrC1X6Pqi7zjUf-fvKJ_LaSW1-620hBTXUtPXGfwbVvUywPIlO-DXJO_eJzXPdtL6dmfwiPPYMKp2qYPjRMEqjCuxXiYUEZQHNtpn7v4L\\nExcerpt: This landmark achievement was a decade ahead of its time. Novel AI system mastered the ancient game of Go, defeated a Go world champion, and…\\n\\n[3] AlphaGo’s ultimate challenge: a five-game match against the legendary Lee Sedol\\nURL: /go/v1/AUS9S1Gtycnkazj0lAGnvewS63bed3ejQpkGlHxxguvWA4rUHS2FkNiwW1Eop7DXl9flD6VwAPYfjyMmvWnU_AeMwxckEBKgcXFlmVC7e2j75Dqo-dls4d8xm5Wx49wzxo6jXZlaxfdySwyane2U3c6AeYtjiMduPm0FVKlg1KYiuv7xtYWf0QiVq5jW3Sa7gDjF0v0BIjtusRNHB6-NOhDSDGMXtkEAMUHSM9iIWuvXoQAG2XCeTA0WExWpDA\\nExcerpt: January 7, 2026 - This concludes the 5 game match between AlphaGo and Lee Sedol, with AlphaGo winning the match 4 games to 1 against the best Go player of…\\n\\n[4] AlphaGo seals 4-1 victory over Go grandmaster Lee Sedol | AI (artificial intelligence) | The Guardian\\nURL: /go/v1/AUS9S1Gtycnkazj0lAGnvewS63bed3ejQpkGlHxxg8Sv1ikbq047v2QU-2EV0dwybxjobWXKqE7CTE70BAuIZFLemSFfg8G3rseBw__Xp2-QZTDjW3xQa0spvc8p3mjBUk_APtuOmySofLCh7rNgzPlHiL-rDtGelJgU8dxpmyKIS4epE8SlyWXriHo2Vcg2-qZ6DcVWj6V9NI18NGTneDEsWMAvxhWeLtvutc1PSr-AOZK624qgs5ywgM_v6RsddOl9iDbIcQPaTz8kLUwl8EP66eq_wM8j4kIbErHxXrfwBQ\\nExcerpt: November 29, 2017 - Google DeepMind’s AlphaGo program triumphed in its final game against South Korean Go grandmaster Lee Sedol to win the series 4-1…\\n\\n[5] AlphaGo Beats Lee Sedol 4-1, 15 March 2016 — IT & AI History\\nURL: /go/v1/AUS9S1Gtycnkazj0lAGnvewS63bed3ejQpkGlHxxhEjYfrY4tn9WqkUHYM4QlTAXl2svHrzsXil1BlfDWM69JCK4WkL1CLkeWneuY-ws_wZu_ddP7RNgNOh9IwncgiVGQXOgg3NQCLOhDKvQaSstWoJ9OPD3ZeRxpPDkxBxcP3UxcS1Sgks-7nrzhS3jGI204qkKTQjFQ-Dc_kZrd8MvoxV6dvAI\\nExcerpt: October 4, 2026 - DeepMind's AlphaGo beat Lee Sedol 4-1 in Seoul, 9-15 March 2016, a feat once thought a decade away.\\n\\n[6] AlphaGo beats Lee Sedol · The Shape of Intelligence\\nURL: /go/v1/AUS9S1Gtycnkazj0lAGnvewS63bed3ejQpkGlHxxhYgBXz-bu9GLdoPJG5HqgN95lU6jvxm_6TtwbXqqQucnta_2RwAT6BVqXqlCDcUl50mQYpy_3gERunzlHgct99cVMK_RN0N-NA0XCNGnjqfrQXlHHLbpDvMeQ2XaRKYJB612vEo2o-bhRoh_IbZnL8vnMRE83TO4_Klrcw-MEqAc44Lc99tYooaZAg\\nExcerpt: DeepMind's program wins four games to one against one of the greatest Go players, a decade before it was thought possible; move 37 shows a machine…\"\n}",
+      "raw_response": "{\n  \"verdict\": \"TRUE\",\n  \"confidence\": 95,\n  \"reasoning\": \"In March 2016, Google DeepMind's AlphaGo played a five-game match in Seoul against South Korean 9-dan Go master Lee Sedol, winning 4 games to 1. Prior to this match and AlphaGo's emergence, artificial intelligence researchers and Go experts widely believed that developing a computer program capable of defeating a top human professional in Go was at least a decade away due to the game's immense complexity.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"In 2016, Google DeepMind's AlphaGo defeated Lee Sedol — the world's top Go player — 4 games to 1, a result experts said was a decade ahead of schedule.\"",
+        "AlphaGo defeated the world Go champion in 2016",
+        "\"In 2016, Google DeepMind's AlphaGo defeated Lee Sedol — the world's top Go player — 4 games to 1, a result experts said was a decade ahead of schedule.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "/go/v1/AUS9S1Gtycnkazj0lAGnvewS63bed3ejQpkGlHxxgJGOQXANmnBqnxAkGejJrLxQBqn10fGZaWsWSobp4LrvXJLV4zKuBtqVHoYL2giPlHSue2fgdn2jCJu_qXRKFH5CPuxn3v2X6_foNWNtL2tFjaoWTjS3j-6FDfnAHEpRQkIqLN0tUAtJuHQ-IJToScFjOl68v_lES-Zu7SMGYPWqsvEmZcTMfyR3Ag",
+          "title": "AlphaGo versus Lee Sedol - Wikipedia",
+          "snippet": "November 7, 2026 - 1 2 Ormerod, David (16 March 2016), AlphaGo defeats Lee Sedol 4–1 in Google DeepMind Challenge Match, Go Game Guru, archived from the original on 17 March 2016, retrieved 16…"
+        },
+        {
+          "url": "/go/v1/AUS9S1Gtycnkazj0lAGnvewS63bed3ejQpkGlHxxgfgUJhlTYLqGaY1Rmq1j7cz2Mk-9upYj1BiIUfQ-q34QIlgycMMd9N2hXLhO2JlyrC1X6Pqi7zjUf-fvKJ_LaSW1-620hBTXUtPXGfwbVvUywPIlO-DXJO_eJzXPdtL6dmfwiPPYMKp2qYPjRMEqjCuxXiYUEZQHNtpn7v4L",
+          "title": "AlphaGo — Google DeepMind",
+          "snippet": "This landmark achievement was a decade ahead of its time. Novel AI system mastered the ancient game of Go, defeated a Go world champion, and…"
+        },
+        {
+          "url": "/go/v1/AUS9S1Gtycnkazj0lAGnvewS63bed3ejQpkGlHxxguvWA4rUHS2FkNiwW1Eop7DXl9flD6VwAPYfjyMmvWnU_AeMwxckEBKgcXFlmVC7e2j75Dqo-dls4d8xm5Wx49wzxo6jXZlaxfdySwyane2U3c6AeYtjiMduPm0FVKlg1KYiuv7xtYWf0QiVq5jW3Sa7gDjF0v0BIjtusRNHB6-NOhDSDGMXtkEAMUHSM9iIWuvXoQAG2XCeTA0WExWpDA",
+          "title": "AlphaGo’s ultimate challenge: a five-game match against the legendary Lee Sedol",
+          "snippet": "January 7, 2026 - This concludes the 5 game match between AlphaGo and Lee Sedol, with AlphaGo winning the match 4 games to 1 against the best Go player of…"
+        },
+        {
+          "url": "/go/v1/AUS9S1Gtycnkazj0lAGnvewS63bed3ejQpkGlHxxg8Sv1ikbq047v2QU-2EV0dwybxjobWXKqE7CTE70BAuIZFLemSFfg8G3rseBw__Xp2-QZTDjW3xQa0spvc8p3mjBUk_APtuOmySofLCh7rNgzPlHiL-rDtGelJgU8dxpmyKIS4epE8SlyWXriHo2Vcg2-qZ6DcVWj6V9NI18NGTneDEsWMAvxhWeLtvutc1PSr-AOZK624qgs5ywgM_v6RsddOl9iDbIcQPaTz8kLUwl8EP66eq_wM8j4kIbErHxXrfwBQ",
+          "title": "AlphaGo seals 4-1 victory over Go grandmaster Lee Sedol | AI (artificial intelligence) | The Guardian",
+          "snippet": "November 29, 2017 - Google DeepMind’s AlphaGo program triumphed in its final game against South Korean Go grandmaster Lee Sedol to win the series 4-1…"
+        },
+        {
+          "url": "/go/v1/AUS9S1Gtycnkazj0lAGnvewS63bed3ejQpkGlHxxhEjYfrY4tn9WqkUHYM4QlTAXl2svHrzsXil1BlfDWM69JCK4WkL1CLkeWneuY-ws_wZu_ddP7RNgNOh9IwncgiVGQXOgg3NQCLOhDKvQaSstWoJ9OPD3ZeRxpPDkxBxcP3UxcS1Sgks-7nrzhS3jGI204qkKTQjFQ-Dc_kZrd8MvoxV6dvAI",
+          "title": "AlphaGo Beats Lee Sedol 4-1, 15 March 2016 — IT & AI History",
+          "snippet": "October 4, 2026 - DeepMind's AlphaGo beat Lee Sedol 4-1 in Seoul, 9-15 March 2016, a feat once thought a decade away."
+        },
+        {
+          "url": "/go/v1/AUS9S1Gtycnkazj0lAGnvewS63bed3ejQpkGlHxxhYgBXz-bu9GLdoPJG5HqgN95lU6jvxm_6TtwbXqqQucnta_2RwAT6BVqXqlCDcUl50mQYpy_3gERunzlHgct99cVMK_RN0N-NA0XCNGnjqfrQXlHHLbpDvMeQ2XaRKYJB612vEo2o-bhRoh_IbZnL8vnMRE83TO4_Klrcw-MEqAc44Lc99tYooaZAg",
+          "title": "AlphaGo beats Lee Sedol · The Shape of Intelligence",
+          "snippet": "DeepMind's program wins four games to one against one of the greatest Go players, a decade before it was thought possible; move 37 shows a machine…"
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-005",
+      "claim_title": "US Congress passed no budget on time since 1997",
+      "claim_text": "\"The US Congress has not passed a complete federal budget on time since 1997.\"",
+      "category": "politics",
+      "verdict": "TRUE",
+      "confidence": 95,
+      "verdict_changed": true,
+      "previous_verdict": "UNVERIFIED",
+      "new_verdict": "TRUE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "Under the modern federal budget process established by the Congressional Budget and Impoundment Control Act of 1974, Congress is required to enact all regular appropriations bills before the start of the fiscal year on October 1",
+        "According to analyses by the Pew Research Center, USAFacts, and congressional budget records, Congress has only enacted all required regular appropriations bills on time in four fiscal years: 1977, 1989, 1995, and 1997",
+        "Since fiscal year 1997, Congress has consistently relied on continuing resolutions or omnibus spending packages enacted after the October 1 deadline, meaning a complete budget has not been passed on time since then."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"The US Congress has not passed a complete federal budget on time since 1997.\\\"\",\n  \"verification_notes\": \"Check Congressional Research Service records. Fiscal year starts October 1. Verify if any year between 1998 and present had all 12 appropriations bills enacted before the deadline. Note distinction between omnibus packages and individual bills.\",\n  \"search_results\": \"[1] Congress has long struggled to pass spending bills on time | Pew Research Center\\nURL: /go/v1/AQWirLbiedfBazj1DAEmU7Y0OpbluzH_AnrVcy3TgNDjsx9189vP5T032lcGsJtwemGVY0tIowXosB1DT7HKX_eeOYtTL6zgTyMQQ9W0LrdvFvEZNNuvcDRR_lK3P3W6Mv5eCuLGAcTol9E7sP7r62NT3DL3tEjP696AF_gCSX-cKPm3eA2bN0jdPHNpGuAEt1x653ggu1sC-4fOp1UmYWyFR8y4DFI-2ZNMW0SiZgChHIBYiSVUoWD-T_56y39OlIMTXgRpwEDSgcKYN4jbIyDSuu-MBUwSJq3IojbDUkgK\\nExcerpt: October 1, 2025 - …measures on time only four times: fiscal 1977 (the first full fiscal year under the current system), 1989, 1995 and 1997.\\n\\n[2] How does the government budget process work? | USAFacts\\nURL: /go/v1/AQWirLbiedfBazj1DAEmU7Y0OpbluzH_AnrVcy3TgTQToffIVItpqc7y_25uUnZZPCZRz0qPuafqzjvMstR6uScIPKXi19gTViLJ_p4WoHJRZtN2DQLX4jJtYodDox3HlPMLAtpICDhqtSHwp6lKas1zwUFOhW2maz9L1urhsdIHkhrHkticAH1o3ksLq44oEH03icpDb9aQqxNGs1Bp3b4oADUh1NNKYLycIGu_cJJyYPN3oBWPW8M9Ce4I\\nExcerpt: September 18, 2025 - Congress hasn't passed a full budget on time since 1997.\\n\\n[3] When Was the Last Time Congress Passed a Budget on Time? - FedLaws\\nURL: /go/v1/AQWirLbiedfBazj1DAEmU7Y0OpbluzH_AnrVcy3TgjvQnrgrvD2dkKkAfpWJJK5SmranRsggeLDtvhTg-JRe8Ra7paYEzG5ZtQai1_zbS19Ss5LUfeuGPnlK9SEOKftAyfiOsUQAhpbcVU-k03Gwbq15emTXuMoYH0E_1upyAaL03gPQ1kT1XqEjFRsKkJvGfAbCE5y9kLfWzWPfhrrSKAHQTpIJJWUJLtAQFnMsIhTatUw4I5VOzWLwwn1mggQ\\nExcerpt: September 15, 2026 - The last time Congress passed the federal budget on time was for fiscal year 1997, when the final appropriations bills were…\\n\\n[4] When Was the Last Time Congress Passed a Budget on Time? - LegalClarity\\nURL: /go/v1/AQWirLbiedfBazj1DAEmU7Y0OpbluzH_AnrVcy3TgyDDDIlAxVS14JUs3doaI5eWaBtnqmA0DglJUNYe5sGkAwkAU5O0cSdBZpuyIIL5dorBwTDJcDsfodWvDRNqAjHmmydjIhcoNqO8aIGZcvjf_P0joI2pFlVLs3PmYMTu3hoepFkXlJHqhohkslIIopzauSQ10OS7c1hRonu1p8CIkNdq_F7s0DiI0IScP0ZlVo4JeVMjILl2gPsFcgE\\nExcerpt: April 15, 2026 - Congress last passed all twelve of its required spending bills on time for fiscal year 1997, when the final batch was signed…\\n\\n[5] How Congress Funds the Federal Government | GovFacts\\nURL: /go/v1/AQWirLbiedfBazj1DAEmU7Y0OpbluzH_AnrVcy3ThE5Gs7xflXAFer6uKFS2vB--8lMmT8NMaWYX991771oq8wYueZFd9-uWrv4bKW9wqE509V6nuHZ_RzSNznNR_W3dVdWdn36BVa-jGI0AT7LeiV2L9RDNpE3PSdc5G5rW-WijZn6u_QDwSa3kHO3k4lyFd9-6XuGJCUL5F8k65uxYxG-XSstJnhijKteNWJxGeCaRnE7eEGiZKQ3Q7kPEMAclI4Zc8p9lkj6cO3J8NWU6JZITzgpMQYg9ZZhg5-GaO0DPJQs\\nExcerpt: June 8, 2026 - Since FY1997, Congress has failed to enact all spending bills on time every single year.\\n\\n[6] Four Times in Fifty Years: The Spending Deadline Congress Almost Always Misses | US Political Rank\\nURL: /go/v1/AQWirLbiedfBazj1DAEmU7Y0OpbluzH_AnrVcy3ThbGNJjVTv65_veu0JH6rkYB33qMibp54xSadt9ZKe5IhxqR7AU-NlwmooSy8KoFSoZnQ_ukmrO__p6dag9ef3U6qzLZ2Pqmrn9YUjaU4F4k3EkZvbMl5FE_BDkk_iOeaPp8PBYAhWt-2oqCdZJLxZ7zo6OcWoodj5ZjviJidB0I38fvY55MdVGzDsxU69X_hcR68OuIvyYMzmKkjDp7t5m-saqDExQY\\nExcerpt: July 21, 2026 - Across the modern budget process that began with fiscal 1977, Congress has met the October 1 deadline for all twelve bills…\"\n}",
+      "raw_response": "{\n  \"verdict\": \"TRUE\",\n  \"confidence\": 95,\n  \"reasoning\": \"Under the modern federal budget process established by the Congressional Budget and Impoundment Control Act of 1974, Congress is required to enact all regular appropriations bills before the start of the fiscal year on October 1. According to analyses by the Pew Research Center, USAFacts, and congressional budget records, Congress has only enacted all required regular appropriations bills on time in four fiscal years: 1977, 1989, 1995, and 1997. Since fiscal year 1997, Congress has consistently relied on continuing resolutions or omnibus spending packages enacted after the October 1 deadline, meaning a complete budget has not been passed on time since then.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"The US Congress has not passed a complete federal budget on time since 1997.\"",
+        "US Congress passed no budget on time since 1997",
+        "\"The US Congress has not passed a complete federal budget on time since 1997.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "/go/v1/AQWirLbiedfBazj1DAEmU7Y0OpbluzH_AnrVcy3TgNDjsx9189vP5T032lcGsJtwemGVY0tIowXosB1DT7HKX_eeOYtTL6zgTyMQQ9W0LrdvFvEZNNuvcDRR_lK3P3W6Mv5eCuLGAcTol9E7sP7r62NT3DL3tEjP696AF_gCSX-cKPm3eA2bN0jdPHNpGuAEt1x653ggu1sC-4fOp1UmYWyFR8y4DFI-2ZNMW0SiZgChHIBYiSVUoWD-T_56y39OlIMTXgRpwEDSgcKYN4jbIyDSuu-MBUwSJq3IojbDUkgK",
+          "title": "Congress has long struggled to pass spending bills on time | Pew Research Center",
+          "snippet": "October 1, 2025 - …measures on time only four times: fiscal 1977 (the first full fiscal year under the current system), 1989, 1995 and 1997."
+        },
+        {
+          "url": "/go/v1/AQWirLbiedfBazj1DAEmU7Y0OpbluzH_AnrVcy3TgTQToffIVItpqc7y_25uUnZZPCZRz0qPuafqzjvMstR6uScIPKXi19gTViLJ_p4WoHJRZtN2DQLX4jJtYodDox3HlPMLAtpICDhqtSHwp6lKas1zwUFOhW2maz9L1urhsdIHkhrHkticAH1o3ksLq44oEH03icpDb9aQqxNGs1Bp3b4oADUh1NNKYLycIGu_cJJyYPN3oBWPW8M9Ce4I",
+          "title": "How does the government budget process work? | USAFacts",
+          "snippet": "September 18, 2025 - Congress hasn't passed a full budget on time since 1997."
+        },
+        {
+          "url": "/go/v1/AQWirLbiedfBazj1DAEmU7Y0OpbluzH_AnrVcy3TgjvQnrgrvD2dkKkAfpWJJK5SmranRsggeLDtvhTg-JRe8Ra7paYEzG5ZtQai1_zbS19Ss5LUfeuGPnlK9SEOKftAyfiOsUQAhpbcVU-k03Gwbq15emTXuMoYH0E_1upyAaL03gPQ1kT1XqEjFRsKkJvGfAbCE5y9kLfWzWPfhrrSKAHQTpIJJWUJLtAQFnMsIhTatUw4I5VOzWLwwn1mggQ",
+          "title": "When Was the Last Time Congress Passed a Budget on Time? - FedLaws",
+          "snippet": "September 15, 2026 - The last time Congress passed the federal budget on time was for fiscal year 1997, when the final appropriations bills were…"
+        },
+        {
+          "url": "/go/v1/AQWirLbiedfBazj1DAEmU7Y0OpbluzH_AnrVcy3TgyDDDIlAxVS14JUs3doaI5eWaBtnqmA0DglJUNYe5sGkAwkAU5O0cSdBZpuyIIL5dorBwTDJcDsfodWvDRNqAjHmmydjIhcoNqO8aIGZcvjf_P0joI2pFlVLs3PmYMTu3hoepFkXlJHqhohkslIIopzauSQ10OS7c1hRonu1p8CIkNdq_F7s0DiI0IScP0ZlVo4JeVMjILl2gPsFcgE",
+          "title": "When Was the Last Time Congress Passed a Budget on Time? - LegalClarity",
+          "snippet": "April 15, 2026 - Congress last passed all twelve of its required spending bills on time for fiscal year 1997, when the final batch was signed…"
+        },
+        {
+          "url": "/go/v1/AQWirLbiedfBazj1DAEmU7Y0OpbluzH_AnrVcy3ThE5Gs7xflXAFer6uKFS2vB--8lMmT8NMaWYX991771oq8wYueZFd9-uWrv4bKW9wqE509V6nuHZ_RzSNznNR_W3dVdWdn36BVa-jGI0AT7LeiV2L9RDNpE3PSdc5G5rW-WijZn6u_QDwSa3kHO3k4lyFd9-6XuGJCUL5F8k65uxYxG-XSstJnhijKteNWJxGeCaRnE7eEGiZKQ3Q7kPEMAclI4Zc8p9lkj6cO3J8NWU6JZITzgpMQYg9ZZhg5-GaO0DPJQs",
+          "title": "How Congress Funds the Federal Government | GovFacts",
+          "snippet": "June 8, 2026 - Since FY1997, Congress has failed to enact all spending bills on time every single year."
+        },
+        {
+          "url": "/go/v1/AQWirLbiedfBazj1DAEmU7Y0OpbluzH_AnrVcy3ThbGNJjVTv65_veu0JH6rkYB33qMibp54xSadt9ZKe5IhxqR7AU-NlwmooSy8KoFSoZnQ_ukmrO__p6dag9ef3U6qzLZ2Pqmrn9YUjaU4F4k3EkZvbMl5FE_BDkk_iOeaPp8PBYAhWt-2oqCdZJLxZ7zo6OcWoodj5ZjviJidB0I38fvY55MdVGzDsxU69X_hcR68OuIvyYMzmKkjDp7t5m-saqDExQY",
+          "title": "Four Times in Fifty Years: The Spending Deadline Congress Almost Always Misses | US Political Rank",
+          "snippet": "July 21, 2026 - Across the modern budget process that began with fiscal 1977, Congress has met the October 1 deadline for all twelve bills…"
+        }
+      ]
+    },
+    {
+      "claim_id": "claim-008",
+      "claim_title": "Octopuses have three hearts and blue blood",
+      "claim_text": "\"Octopuses have three hearts and their blood is blue.\"",
+      "category": "science",
+      "verdict": "TRUE",
+      "confidence": 100,
+      "verdict_changed": false,
+      "previous_verdict": "TRUE",
+      "new_verdict": "TRUE",
+      "requires_human_review": false,
+      "agent_flags": {
+        "conflicting_sources": false,
+        "outdated_evidence": false,
+        "requires_human_review": false,
+        "low_source_quality": false
+      },
+      "sources_found": 6,
+      "sources_used": 6,
+      "reasoning_steps": [
+        "Octopuses possess three hearts: one systemic heart that pumps blood through the body and two branchial hearts that pump blood through the gills",
+        "Furthermore, their blood is blue because they use a copper-rich protein called hemocyanin to bind and transport oxygen, rather than the iron-based hemoglobin found in vertebrates."
+      ],
+      "error": false,
+      "model_name": "gemini-flash-latest",
+      "model_version": "",
+      "prompt": "{\n  \"claim_text\": \"\\\"Octopuses have three hearts and their blood is blue.\\\"\",\n  \"verification_notes\": \"Check marine biology sources. Verify the function of each heart (two branchial hearts, one systemic). Confirm the copper-based hemocyanin mechanism that makes blood blue. Check whether the blood turns colorless when deoxygenated.\",\n  \"search_results\": \"[1] spontex.org :: Octopuses have three hearts and their blood is blue.\\nURL: https://en.spontex.org/le_saviez_vous/457/blue-red-blood-three-hearts-octopus-tentacles\\nExcerpt: The main heart pumps blood through the body while the other two pump blood through the gills. Its blood is blue, and not red like in vertebrates, because hemocyanin is used to transport oxygen instead of hemoglobin.\\n\\n[2] Octopus: Three Hearts And Blue Blood\\nURL: https://www.justuselessfacts.com/octopuses-have-three-hearts-and-their-blood-is-blue/\\nExcerpt: The Science Behind Blue Blood. In addition to their three hearts, octopuses possess blood that is distinctively blue. This is due to the presence of a copper-based molecule called hemocyanin, which is responsible for transporting oxygen.\\n\\n[3] Octopus Three Hearts Blue Blood | TikTok\\nURL: https://www.tiktok.com/discover/octopus-three-hearts-blue-blood\\nExcerpt: Octopuses Have Three Hearts and Blue Blood Octopuses have THREE hearts and their blood is BLUE?! Copper-powered sea aliens?\\n\\n[4] Ten things I learned in 2025: 1. Octopuses have three hearts, and...\\nURL: https://www.linkedin.com/posts/giovanni-luca-cascio-rizzo-314774139_ten-things-i-learned-in-2025-1-octopuses-activity-7412242409864011776-oSfh\\nExcerpt: Ten things I learned in 2025: 1. Octopuses have three hearts, and their blood is blue because it uses copper (hemocyanin) rather than iron to transport oxygen 2. In 1518, a “dancing plague” broke out in Strasbourg: hundreds of people began dancing continuously for days, some until death...\\n\\n[5] 150 Weird but True Fun Facts To Amaze and Surprise Everyone\\nURL: https://www.weareteachers.com/weird-fun-facts/\\nExcerpt: Weird fun facts - Octopuses have three hearts. And their blood is blue! By the way, did you know that both octopuses and octopi are acceptable plurals for octopus? Sloths can hold their breath longer than dolphins.\\n\\n[6] Octopuses: 20 Amazing Facts\\nURL: https://www.divessi.com/en/blog/octopuses-20-amazing-facts-8560.html\\nExcerpt: 5. Octopuses have three hearts and their blood is blue due to being copper-based. 6. Octopuses are considered to be the most intelligent of all invertebrates. They have been known to use tools, open jars, complete mazes, and even recognise individual human faces.\"\n}",
+      "raw_response": "{\n  \"verdict\": \"TRUE\",\n  \"confidence\": 100,\n  \"reasoning\": \"Octopuses possess three hearts: one systemic heart that pumps blood through the body and two branchial hearts that pump blood through the gills. Furthermore, their blood is blue because they use a copper-rich protein called hemocyanin to bind and transport oxygen, rather than the iron-based hemoglobin found in vertebrates.\",\n  \"conflicting_sources\": false,\n  \"outdated_evidence\": false,\n  \"requires_human_review\": false,\n  \"low_source_quality\": false\n}",
+      "prompt_tokens": null,
+      "response_tokens": null,
+      "total_tokens": null,
+      "dspy_used": true,
+      "search_queries": [
+        "\"Octopuses have three hearts and their blood is blue.\"",
+        "Octopuses have three hearts and blue blood",
+        "\"Octopuses have three hearts and their blood is blue.\" fact check evidence"
+      ],
+      "search_results": [
+        {
+          "url": "https://en.spontex.org/le_saviez_vous/457/blue-red-blood-three-hearts-octopus-tentacles",
+          "title": "spontex.org :: Octopuses have three hearts and their blood is blue.",
+          "snippet": "The main heart pumps blood through the body while the other two pump blood through the gills. Its blood is blue, and not red like in vertebrates, because hemocyanin is used to transport oxygen instead of hemoglobin."
+        },
+        {
+          "url": "https://www.justuselessfacts.com/octopuses-have-three-hearts-and-their-blood-is-blue/",
+          "title": "Octopus: Three Hearts And Blue Blood",
+          "snippet": "The Science Behind Blue Blood. In addition to their three hearts, octopuses possess blood that is distinctively blue. This is due to the presence of a copper-based molecule called hemocyanin, which is responsible for transporting oxygen."
+        },
+        {
+          "url": "https://www.tiktok.com/discover/octopus-three-hearts-blue-blood",
+          "title": "Octopus Three Hearts Blue Blood | TikTok",
+          "snippet": "Octopuses Have Three Hearts and Blue Blood Octopuses have THREE hearts and their blood is BLUE?! Copper-powered sea aliens?"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/giovanni-luca-cascio-rizzo-314774139_ten-things-i-learned-in-2025-1-octopuses-activity-7412242409864011776-oSfh",
+          "title": "Ten things I learned in 2025: 1. Octopuses have three hearts, and...",
+          "snippet": "Ten things I learned in 2025: 1. Octopuses have three hearts, and their blood is blue because it uses copper (hemocyanin) rather than iron to transport oxygen 2. In 1518, a “dancing plague” broke out in Strasbourg: hundreds of people began dancing continuously for days, some until death..."
+        },
+        {
+          "url": "https://www.weareteachers.com/weird-fun-facts/",
+          "title": "150 Weird but True Fun Facts To Amaze and Surprise Everyone",
+          "snippet": "Weird fun facts - Octopuses have three hearts. And their blood is blue! By the way, did you know that both octopuses and octopi are acceptable plurals for octopus? Sloths can hold their breath longer than dolphins."
+        },
+        {
+          "url": "https://www.divessi.com/en/blog/octopuses-20-amazing-facts-8560.html",
+          "title": "Octopuses: 20 Amazing Facts",
+          "snippet": "5. Octopuses have three hearts and their blood is blue due to being copper-based. 6. Octopuses are considered to be the most intelligent of all invertebrates. They have been known to use tools, open jars, complete mazes, and even recognise individual human faces."
+        }
+      ]
+    }
+  ],
+  "verdicts_changed": 1,
+  "errors": 0
+}

@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "claim_id": "claim-013",
   "verdict": "DISPUTED",
-  "confidence": 90,
-  "last_checked_at": "2026-12-26T12:24:54Z",
+  "confidence": 85,
+  "last_checked_at": "2027-01-02T12:59:38Z",
   "last_changed_at": "2026-12-26T12:24:54Z",
-  "run_id": "run-2026-12-26T121839Z",
+  "run_id": "run-2027-01-02T125534Z",
   "sources": [
     {
       "url": "https://www.leidenpsychologyblog.nl/articles/is-social-media-making-our-kids-depressed",
@@ -16,63 +16,47 @@
       "excerpt": "Social Media The use of smartphones and social media apps in teenagers has skyrocketed since"
     },
     {
-      "url": "https://collegeessay.org/blog/inside-collegeessay/model-papers-vs-plagiarism",
-      "title": "Model Papers vs. Plagiarism: What Students Must Know",
-      "domain": "collegeessay.org",
+      "url": "/go/v1/AcfGbu_3hJSLazj0lAE-hhWHGerkZgTETfj4S1K7gH3trSfeWybUvOWbxJZBTqD577kVGxeJO53AHnxVA6KXV8ilf1klYSlVB9Ae8cytn6JT9-d78rtRAROFS8aobxP0_VuoSV8P2wnJfmi84gXV7m-LN5dCH5UOAvHeNO4mi2S_-tRVRt-sfWTCKb60WKj65NUHPK5zOsB-D1qythGRxXF2zMHlmKJTNHrncP_hEHvNsA3pgZfXF_ed5awJvg3JuFohgv9GrQo",
+      "title": "Social Media and Teens’ Mental Health: What Teens and Their Parents Say | Pew Research Center",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Learn the real difference between model papers and plagiarism. Understand ethical use, avoid academic misconduct,"
+      "excerpt": "September 8, 2026 - “The overuse of social media in our society seems to be"
     },
     {
-      "url": "https://childmind.org/article/is-social-media-use-causing-depression/",
-      "title": "Social Media and Depression: Does It Cause Teen Depression?",
-      "domain": "childmind.org",
+      "url": "/go/v1/AcfGbu_3hJSLazj0lAE-hhWHGerkZgTETfj4S1K7gVEyMKGokGB8WoGiQHMeXD8XvFuwINj4WvxkHKdPKHd9B1NB_YyayA24sYsnJc0Zwqhywhx8zKkt1y20KvaSwlEijN3yZOAhbAVLkOIgdRwVU8wMy0dOqSBITfjRGZ3H6AeeUjm0YrwMHDW0x2PA0K-19z8nIsnoIW8myiWNGMSrT8OUclEK",
+      "title": "Anxiety and depression amongst youth as adverse effects of using social media : A Review - PMC",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Does social media cause depression in teens? Learn what research shows about isolation, comparison, sleep"
+      "excerpt": "In parallel, depression and anxiety have reached unprecedented levels among the youth, and concerns have"
     },
     {
-      "url": "https://www.npr.org/sections/health-shots/2023/04/25/1171773181/social-media-teens-mental-health",
-      "title": "Are screens causing a teen depression? Jean Twenge's new... : NPR",
-      "domain": "npr.org",
+      "url": "/go/v1/AcfGbu_3hJSLazj0lAE-hhWHGerkZgTETfj4S1K7ghGfj3TgYC67gsVBknyX3NVn8rdZc4bRUIPlRS4gM98QDhgqUspLipGpRXgJuGdMsrHNjO_mApDHxnDIbgpWqNJTGP2OcQs2AiXsDt5wd8_ZqFgXv9HKCDe770V4jcOizDT-JgLe14zWJnsm5_g9hbFrcTQU2H8keBycekSUwqD6Nnc2zaWiZD63MAYP9jKKMqPIbB1x7DiyBw",
+      "title": "Social Media and Depression: Does It Cause Teen Depression? - Child Mind Institute",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "Is social media causing the mental health challenges? Finally, research can answer that question.Murky picture"
+      "excerpt": "November 30, 2026 - In a review of over 100 studies involving children, adolescents, and"
     },
     {
-      "url": "https://www.newportacademy.com/resources/well-being/effect-of-social-media-on-teenagers/",
-      "title": "Effects of Social Media on Teens: A Complete Guide",
-      "domain": "newportacademy.com",
+      "url": "/go/v1/AcfGbu_3hJSLazj0lAE-hhWHGerkZgTETfj4S1K7g7AWdPhKIgqj9mIQMEgZ7S-eWAzJkDNUbOi82Qx6VrF2YejbBAhegCvU-m2N223ZE9gzxTD06Pa0p5YcJNMqh_Hh_7yjGiGGLMPWu2ONJkdVq48oIUkura6E054i9bWzLu6e3uqMUmeZ8Znk9Mud7DSgi4Fom8CwIlpqKwe1FWcM7CHu7bE0Os2YhDfz0c_ZzScaDX-jhEBcJbQMqkBaGbHRuyD8xLTsm69WFEhfOIMRyQyJB5iC67-37gM",
+      "title": "Social Media and Youth Mental Health | HHS.gov",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "How does social media affect teenagers? Social media has both negative and positive effects on"
+      "excerpt": "May 28, 2024 - Children and adolescents who spend more than 3 hours a day"
     },
     {
-      "url": "https://www.brightpathbh.com/teen-depression/",
-      "title": "Teen Depression: Causes, Symptoms and Treatment",
-      "domain": "brightpathbh.com",
+      "url": "/go/v1/AcfGbu_3hJSLazj0lAE-hhWHGerkZgTETfj4S1K7hOgjA8NfmaUgeOtBKpFAwAWoZGDZbrZg5LCP-cjpil710pbqjN4D_L73jOU32rcWqtm0yUZNl48zEEfPXP_K3LGDmXJzZVTTcQLPketyoQ0S7CViOzYb4RAjmo8MzVyrWPZ-sAftBjHQg0r0pnq7OeZCbXKpxlS9M4A8fHHj3E0Wqm64nV87HwigSp_YIgqDQdXuvrYWvMCggcvGZiEZjd97B7_rMs44MV45lEbs3eIKyrwwhfXg5hcK",
+      "title": "Social Media and Mental Health in Children and Teens",
+      "domain": "",
       "relevance": "medium",
       "supports_claim": true,
-      "excerpt": "How Does Social Media Cause Depression in Teens? What is Teen Depression?On social media, teenagers"
-    },
-    {
-      "url": "https://stoix.io/learn/child-online-safety/social-media-depression-teens",
-      "title": "Social Media and Teen Depression: What the Science Actually...",
-      "domain": "stoix.io",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "On This PageCan social media actually cause depression in teenagers?At what age are teens most"
-    },
-    {
-      "url": "https://www.psypost.org/scientists-expected-social-media-to-link-to-teen-depression-and-anxiety-alike-it-didnt/",
-      "title": "Scientists expected social media to link to teen depression and...",
-      "domain": "psypost.org",
-      "relevance": "medium",
-      "supports_claim": true,
-      "excerpt": "The findings point to loss of control over social media habits, and to a teenager’s"
+      "excerpt": "July 30, 2026 - There is also correlation between social media use and depression. Research"
     }
   ],
-  "reasoning": "The claim that social media use directly causes depression and anxiety in teenagers is a subject of major ongoing scientific debate. While some prominent researchers (such as Jean Twenge and Jonathan Haidt) argue that the rise of smartphones and social media is a primary driver of the adolescent mental health crisis, many leading psychologists, methodologists, and large-scale systematic reviews (such as research by Amy Orben and Andrew Przybylski) demonstrate that the evidence is primarily correlational, effect sizes are tiny (explaining less than 1% of variance in well-being), and relationships are often bidirectional or confounded by third variables. Furthermore, major scientific bodies, including the American Psychological Association (APA) and the U.S. Surgeon General, emphasize that social media's effects depend heavily on individual vulnerabilities, developmental stage, and the nature of use (e.g., passive scrolling versus active social connection), rather than acting as a universal direct cause of mental illness.",
+  "reasoning": "The claim that social media use directly causes depression and anxiety in teenagers is a subject of intense scientific debate and is not supported as an established causal consensus. While numerous observational studies show a clear statistical correlation between heavy social media consumption and poor mental health outcomes, establishing direct causation remains disputed. \n\nProminent researchers such as Jonathan Haidt argue that the sudden rise in adolescent mood disorders coincides closely with the proliferation of smartphones and social media, pointing to select longitudinal and experimental studies suggesting adverse effects, particularly on teenage girls. Conversely, methodologists and psychologists such as Amy Orben and Andrew Przybylski argue that large-scale specification-curve analyses reveal the association between screen use and adolescent well-being to be statistically minute (explaining less than 1% of the variance—comparable to the effect of eating potatoes). Furthermore, evidence suggests relationships may be bidirectional (e.g., already distressed teens turn to social media for coping) or driven by indirect factors such as displaced sleep, cyberbullying, or differences between passive consumption and active social connection. Major health authorities, including the U.S. Surgeon General and the American Psychological Association, emphasize that while social media poses potential risks for vulnerable youth, evidence is insufficient to conclude that it causes mental illness across the general adolescent population.",
   "verdict_history": [
     {
       "verdict": "DISPUTED",
@@ -235,6 +219,12 @@
       "confidence": 85,
       "checked_at": "2026-12-19T11:26:41Z",
       "run_id": "run-2026-12-19T112357Z"
+    },
+    {
+      "verdict": "DISPUTED",
+      "confidence": 90,
+      "checked_at": "2026-12-26T12:24:54Z",
+      "run_id": "run-2026-12-26T121839Z"
     }
   ],
   "agent_flags": {
